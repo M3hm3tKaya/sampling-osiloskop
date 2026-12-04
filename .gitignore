@@ -27,3 +27,6 @@ __pycache__/
 *-backups/
 .DS_Store
 Thumbs.db
+
+# Claude Code yerel ayarları (bilgisayara özel)
+.claude/settings.local.json
