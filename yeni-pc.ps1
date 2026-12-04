@@ -8,6 +8,7 @@
 $repo = 'https://github.com/M3hm3tKaya/sampling-osiloskop.git'
 $oturum = 'cebea320-f4ca-4f43-98e2-51e534cac539'
 $hedef = if ($env:ETS2G_HEDEF) { $env:ETS2G_HEDEF } else { (Get-Location).Path }
+$ProgressPreference = 'SilentlyContinue'   # Windows PowerShell 5.1'de ilerleme çubuğu indirmeyi çok yavaşlatır
 Write-Host "== ETS-2G kurulumu -> $hedef" -ForegroundColor Cyan
 
 # Eksik araçları winget ile kur (yönetici onayı penceresi çıkabilir); kurulumdan sonra PATH bu pencerede yenilenir

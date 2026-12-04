@@ -2,6 +2,7 @@
 #   powershell -ExecutionPolicy Bypass -File kurulum.ps1
 # Repoda olmayan büyük araçları indirir (Freerouting 2.6.0 + taşınabilir JDK 25) ve gerekli programları denetler.
 $ErrorActionPreference = 'Stop'
+$ProgressPreference = 'SilentlyContinue'   # Windows PowerShell 5.1'de ilerleme çubuğu indirmeyi çok yavaşlatır
 $root = $PSScriptRoot
 Write-Host "== ETS-2G kurulum ($root)"
 
