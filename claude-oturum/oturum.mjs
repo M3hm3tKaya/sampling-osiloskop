@@ -47,6 +47,7 @@ if (cmd === 'disa') {
   }
   const mem = path.join(SRC, 'memory');
   if (fs.existsSync(mem)) for (const f of fs.readdirSync(mem).filter((f) => f.endsWith('.md'))) { fs.copyFileSync(path.join(mem, f), path.join(OUT_M, f)); console.log('bellek', f); }
+  fs.writeFileSync(path.join(OUT_S, 'kaynak.json'), JSON.stringify({ kok: ROOT }, null, 1) + '\n');   // içe aktarmada eski kök → yeni kök
   console.log('Tamam → claude-oturum/ (git add + commit + push ile gönderin)');
 } else if (cmd === 'ice') {
   const DST = SRC; fs.mkdirSync(path.join(DST, 'memory'), { recursive: true });
@@ -54,8 +55,26 @@ if (cmd === 'disa') {
   for (const f of fs.existsSync(OUT_S) ? fs.readdirSync(OUT_S).filter((f) => f.endsWith('.jsonl.gz')) : []) {
     const dst = path.join(DST, f.replace(/\.gz$/, ''));
     if (fs.existsSync(dst) && !force) { console.log('atlandı (zaten var, --uzerine-yaz ile değiştirin):', path.basename(dst)); continue; }
-    fs.writeFileSync(dst, zlib.gunzipSync(fs.readFileSync(path.join(OUT_S, f))));
-    console.log('oturum →', path.basename(dst));
+    let txt = zlib.gunzipSync(fs.readFileSync(path.join(OUT_S, f))).toString('utf8');
+    // her mesajdaki çalışma klasörü ("cwd"): eski proje kökü → bu bilgisayardaki kök (alt klasörler korunur)
+    const cwdRe = /"cwd":"((?:[^"\\]|\\.)*)"/g;
+    let oldRoot = null;
+    try { oldRoot = JSON.parse(fs.readFileSync(path.join(OUT_S, 'kaynak.json'), 'utf8')).kok; } catch { /* eski dışa aktarım */ }
+    if (!oldRoot) {   // kaynak.json yoksa: en sık geçen cwd = kök
+      const cnt = new Map(); for (const m of txt.matchAll(cwdRe)) cnt.set(m[1], (cnt.get(m[1]) || 0) + 1);
+      oldRoot = cnt.size ? JSON.parse('"' + [...cnt.entries()].sort((a, b) => b[1] - a[1])[0][0] + '"') : null;
+    }
+    let nCwd = 0;
+    const norm = (p) => p.replace(/[\\/]+$/, '').toLowerCase();
+    if (oldRoot && norm(oldRoot) !== norm(ROOT)) {
+      txt = txt.replace(cwdRe, (all, v) => {
+        const p = JSON.parse('"' + v + '"');
+        if (!(p.toLowerCase() === oldRoot.toLowerCase() || p.toLowerCase().startsWith(oldRoot.toLowerCase() + path.sep))) return all;
+        nCwd++; return '"cwd":' + JSON.stringify(ROOT + p.slice(oldRoot.length));
+      });
+    }
+    fs.writeFileSync(dst, txt);
+    console.log('oturum →', path.basename(dst), oldRoot && nCwd ? `(çalışma klasörü ${nCwd} mesajda: ${oldRoot} → ${ROOT})` : '');
   }
   for (const f of fs.existsSync(OUT_M) ? fs.readdirSync(OUT_M).filter((f) => f.endsWith('.md')) : []) {
     const dst = path.join(DST, 'memory', f);
