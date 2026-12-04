@@ -1,0 +1,100 @@
+2026-12-04 21:17:42.665 INFO   Freerouting v2.6.0 (build-date: 2026-11-25)
+2026-12-04 21:17:42.941 INFO   Hardware: 12 CPU cores, 595 CPU score, 7976 MB RAM
+2026-12-04 21:17:42.947 WARN   GUI is disabled and you don't have a console available, so the only feedback from Freerouting is in the log.
+2026-12-04 21:17:44.053 WARN   The '-inc' command-line flag is deprecated and will be removed in a future release; use '--router.autorouter.ignore_net_classes' instead.
+2026-12-04 21:17:44.346 INFO   [019057\74A5BA] Loading board file 'ETS-2G_b.dsn'...
+2026-12-04 21:17:44.366 WARN   Non-ansi character 'Ω' found at position 14257 just after '10k 1%'.
+2026-12-04 21:17:44.367 WARN   Non-ansi character 'Ω' found at position 14589 just after '10.0k 0.1%'.
+2026-12-04 21:17:44.367 WARN   Non-ansi character 'Ω' found at position 15446 just after '470µF/25V lowESR'.
+2026-12-04 21:17:44.367 WARN   Non-ansi character 'Ω' found at position 15548 just after '470µF/25V lowESR'.
+2026-12-04 21:17:44.368 WARN   Non-ansi character 'Ω' found at position 15600 just after '470µF/25V lowESR'.
+2026-12-04 21:17:44.368 WARN   Non-ansi character 'Ω' found at position 15651 just after '470µF/25V lowESR'.
+2026-12-04 21:17:44.368 WARN   Non-ansi character 'Ω' found at position 15703 just after '470µF/25V lowESR'.
+2026-12-04 21:17:44.368 WARN   Non-ansi character 'Ω' found at position 15754 just after '470µF/25V lowESR'.
+2026-12-04 21:17:44.368 WARN   Non-ansi character 'Ω' found at position 15806 just after '470µF/25V lowESR'.
+2026-12-04 21:17:44.368 WARN   Non-ansi character 'Ω' found at position 15913 just after '470µF/25V lowESR'.
+2026-12-04 21:17:44.369 WARN   Non-ansi character 'Ω' found at position 16608 just after '470µF/25V lowESR'.
+2026-12-04 21:17:44.369 WARN   Non-ansi character 'Ω' found at position 16946 just after '100Ω 1% 0.25W'.
+2026-12-04 21:17:44.369 WARN   Non-ansi character 'Ω' found at position 16996 just after '100Ω 1% 0.25W'.
+2026-12-04 21:17:44.369 WARN   Non-ansi character 'Ω' found at position 17045 just after '100Ω 1% 0.25W'.
+2026-12-04 21:17:44.369 WARN   Non-ansi character 'Ω' found at position 17096 just after '100Ω 1% 0.25W'.
+2026-12-04 21:17:44.369 WARN   Non-ansi character 'Ω' found at position 17146 just after '100Ω 1% 0.25W'.
+2026-12-04 21:17:44.370 WARN   Non-ansi character 'Ω' found at position 17195 just after '100Ω 1% 0.25W'.
+2026-12-04 21:17:44.370 WARN   Non-ansi character 'Ω' found at position 17245 just after '100Ω 1% 0.25W'.
+2026-12-04 21:17:44.370 WARN   Non-ansi character 'Ω' found at position 17294 just after '100Ω 1% 0.25W'.
+2026-12-04 21:17:44.370 WARN   Non-ansi character 'Ω' found at position 17345 just after '100Ω 1% 0.25W'.
+2026-12-04 21:17:44.371 WARN   Non-ansi character 'Ω' found at position 20150 just after '10nF C0G'.
+2026-12-04 21:17:44.371 WARN   Non-ansi character 'Ω' found at position 20200 just after '10nF C0G'.
+2026-12-04 21:17:44.371 WARN   Non-ansi character 'Ω' found at position 20250 just after '10nF C0G'.
+2026-12-04 21:17:44.371 WARN   Non-ansi character 'Ω' found at position 20362 just after '49.9Ω 1%'.
+2026-12-04 21:17:44.371 WARN   Non-ansi character 'Ω' found at position 20463 just after '49.9Ω 1%'.
+2026-12-04 21:17:44.372 WARN   Non-ansi character 'Ω' found at position 20514 just after '49.9Ω 1%'.
+2026-12-04 21:17:44.372 WARN   Non-ansi character 'Ω' found at position 20564 just after '49.9Ω 1%'.
+2026-12-04 21:17:44.372 WARN   Non-ansi character 'Ω' found at position 20615 just after '49.9Ω 1%'.
+2026-12-04 21:17:44.372 WARN   Non-ansi character 'Ω' found at position 20665 just after '49.9Ω 1%'.
+2026-12-04 21:17:44.372 WARN   Non-ansi character 'Ω' found at position 20715 just after '49.9Ω 1%'.
+2026-12-04 21:17:44.372 WARN   Non-ansi character 'Ω' found at position 20765 just after '49.9Ω 1%'.
+2026-12-04 21:17:44.373 WARN   Non-ansi character 'Ω' found at position 20816 just after '49.9Ω 1%'.
+2026-12-04 21:17:44.373 WARN   Non-ansi character 'Ω' found at position 20867 just after '49.9Ω 1%'.
+2026-12-04 21:17:44.373 WARN   Non-ansi character 'Ω' found at position 24017 just after 'Package_TO_SOT_THT:TO-220-3_Vertical'.
+2026-12-04 21:17:44.560 WARN   Removed 12 board keepout(s) enclosing routable SMD pin center(s) (likely KiCad copper-pour-only keepout exported as generic keepout).
+2026-12-04 21:17:44.600 INFO   4 multi-pin net-tie cluster(s) identified and indexed.
+2026-12-04 21:17:44.603 INFO   Auto-detected differential pair: CK (CK_P, CK_N)
+2026-12-04 21:17:44.603 INFO   Auto-detected differential pair: CLKOUT (CLKOUT_P, CLKOUT_N)
+2026-12-04 21:17:44.603 INFO   Auto-detected differential pair: CLK1 (CLK1_P, CLK1_N)
+2026-12-04 21:17:44.604 INFO   Auto-detected differential pair: CMP (CMP_P, CMP_N)
+2026-12-04 21:17:44.604 INFO   Auto-detected differential pair: CLK0 (CLK0_P, CLK0_N)
+2026-12-04 21:17:44.607 INFO   [019057\74A5BA] Job '019057\74A5BA' started at 2026-12-04T18:17:44.607177700Z.
+2026-12-04 21:17:44.712 WARN   Design Warning: Board has 57 pre-existing clearance violation(s) in the loaded design (before routing):
+  - 57 unfixable violation(s) (cannot be resolved by Freerouting):
+      * 57 fixed trace/via clearance violations (first 5 shown):
+          - U9.25 [net -5V] <-> FixedVia#2272 [net -5V]
+          - U9.25 [net -5V] <-> FixedVia#2271 [net -5V]
+          - U9.25 [net -5V] <-> FixedVia#2270 [net -5V]
+          - U9.25 [net -5V] <-> FixedVia#2269 [net -5V]
+          - U9.25 [net -5V] <-> FixedVia#2268 [net -5V]
+          ... and 52 more
+  - 0 potentially fixable violations
+Notice: Freerouting does not modify component placement, board outlines, or fixed items.
+Resolving these 57 unfixable violation(s) is the responsibility of the board author in their EDA tool (e.g. KiCad).
+2026-12-04 21:17:44.731 INFO   [019057\74A5BA] Exit stubs: 1 fine-pitch pins whose way out meets the clearances exactly get 1 stubs (0 inward to a pad of their net, 0 bent in a fan; U9 1; 1 left out, their ends out of the router's reach), router.autorouter.exit_stubs=true.
+2026-12-04 21:17:44.786 INFO   [019057\74A5BA] Pipeline thread limits: autorouter pass is single-threaded, optimizer.max_threads=6.
+2026-12-04 21:17:44.862 INFO   [019057\74A5BA] Auto-routing stage started on board '955e8d23339dc23ace52434a7bfe1669' with baseline score 162.50 for 363 unrouted items.
+2026-12-04 21:17:46.221 INFO   Necked retry routed net '+5VA' at 250.0 um trace width.
+2026-12-04 21:17:49.064 INFO   [019057\74A5BA] Auto-routing pass #1 on board '955e8d23339dc23ace52434a7bfe1669' was completed in 4.17 seconds with score 516.67 (174 unrouted and 57 violations), using 3.81 CPU seconds and the job allocated 2.80 GB of memory so far.
+2026-12-04 21:17:50.140 INFO   [019057\74A5BA] Auto-routing pass #2 on board 'df29e695a2b08a9b05cbe636f388b1e0' was completed in 1.02 seconds with score 555.56 (160 unrouted and 57 violations), using 4.81 CPU seconds and the job allocated 3.66 GB of memory so far.
+2026-12-04 21:17:50.568 INFO   [019057\74A5BA] Auto-routing pass #3 on board '7f0fdfd1a58c9077a565cd0b264f06f0' was completed in 0.38 seconds with score 563.89 (157 unrouted and 57 violations), using 4.81 CPU seconds and the job allocated 3.66 GB of memory so far.
+2026-12-04 21:17:50.796 INFO   [019057\74A5BA] Auto-routing pass #4 on board 'c08022de537d5cd75d97225d565a006e' was completed in 0.18 seconds with score 569.44 (155 unrouted and 57 violations), using 5.81 CPU seconds and the job allocated 4.55 GB of memory so far.
+2026-12-04 21:17:50.854 INFO   [019057\74A5BA] Auto-routing pass #5 on board '5ca215891945fea5542db3c920d6510c' was completed in 0.02 seconds with score 569.44 (155 unrouted and 57 violations), using 5.81 CPU seconds and the job allocated 4.55 GB of memory so far.
+2026-12-04 21:17:50.899 INFO   [019057\74A5BA] Start necked: 72 connection(s) of nets that needed the neck before routed at the neck width without a class-width search, 1 did not route.
+2026-12-04 21:17:50.973 INFO   [019057\74A5BA] Auto-routing stage completed: started with 363 unrouted nets, completed in 6.16 seconds, final score: 569.44 (155 unrouted and 57 violations), using 5.81 total CPU seconds, 4.55 GB total allocated, and 286.1 MB peak heap usage.
+2026-12-04 21:17:51.100 INFO   [019057\74A5BA] Optimization stage started on board '5ca215891945fea5542db3c920d6510c'. Baseline router score: 569.44, optimizer score: 609.06, incomplete connections: 155, clearance violations: 57.
+2026-12-04 21:17:51.101 INFO   [019057\74A5BA] Optimizer improvement threshold appears to be specified as a fraction (0.0100). Auto-scaling to percentage (1.00%).
+2026-12-04 21:17:52.041 INFO   [019057\74A5BA] Stopping optimization pass #1 early after 12 consecutive items could not be improved.
+2026-12-04 21:17:52.153 INFO   Necked retry routed net '+5VA' at 250.0 um trace width.
+2026-12-04 21:17:52.320 INFO   [019057\74A5BA] Optimizer pass #1 on board 'aece95ec5410fdd35d1b4193d0763c4b' was completed in 1.09 seconds with the score of 609.06 (155 unrouted and 57 violations).
+2026-12-04 21:17:52.344 INFO   [019057\74A5BA] Optimizer pass #1 candidate rejected: OPTIMIZER_SCORE_NOT_IMPROVED. Restoring incumbent (optimizer score 609.06, incomplete connections: 155, clearance violations: 57).
+2026-12-04 21:17:52.423 INFO   [019057\74A5BA] Optimizer pass #1: optimizer score 609.06 -> 609.06 (UNCHANGED, 0.0000%), router score: 569.44, incomplete connections: 155, clearance violations: 57.
+2026-12-04 21:17:53.288 INFO   Necked retry routed net '+5VA' at 250.0 um trace width.
+2026-12-04 21:17:53.977 INFO   Necked retry routed net '+3V3RF' at 250.0 um trace width.
+2026-12-04 21:17:54.183 INFO   Necked retry routed net '+3V3RF' at 250.0 um trace width.
+2026-12-04 21:17:54.366 INFO   Necked retry routed net '+3V3RF' at 250.0 um trace width.
+2026-12-04 21:17:54.452 INFO   Necked retry routed net '+3V3RF' at 250.0 um trace width.
+2026-12-04 21:17:54.580 INFO   Necked retry routed net '+3V3RF' at 250.0 um trace width.
+2026-12-04 21:17:54.729 INFO   Necked retry routed net '+5VA' at 250.0 um trace width.
+2026-12-04 21:17:54.755 INFO   Necked retry routed net '+3V3RF' at 250.0 um trace width.
+2026-12-04 21:17:54.907 INFO   Necked retry routed net '+5VA' at 250.0 um trace width.
+2026-12-04 21:17:54.941 INFO   Necked retry routed net '+5VA' at 250.0 um trace width.
+2026-12-04 21:17:54.948 INFO   Necked retry routed net '+3V3RF' at 250.0 um trace width.
+2026-12-04 21:17:55.170 INFO   Necked retry routed net '+3V3RF' at 250.0 um trace width.
+2026-12-04 21:17:57.294 INFO   Necked retry routed net '+5VA' at 250.0 um trace width.
+2026-12-04 21:17:57.300 INFO   Necked retry routed net '+5VA' at 250.0 um trace width.
+2026-12-04 21:17:59.566 INFO   [019057\74A5BA] Optimizer pass #2 on board '5ed8e3da9394645550cef5cb11286eb4' was completed in 7.04 seconds with the score of 614.09 (155 unrouted and 57 violations).
+2026-12-04 21:17:59.636 INFO   [019057\74A5BA] Optimizer pass #2: optimizer score 609.06 -> 614.09 (IMPROVED, 0.8264%), router score: 569.44, incomplete connections: 155, clearance violations: 57.
+2026-12-04 21:17:59.636 INFO   [019057\74A5BA] Stopping optimizer because the improvement in this pass (0.8264%) is below the threshold (1.00%).
+2026-12-04 21:17:59.708 INFO   [019057\74A5BA] Step slide: 0 of 0 tried moves kept in 0 passes, trace length 3629.88 -> 3629.88 mm, bends 371 -> 371, vias 230 -> 230, incomplete connections 155 -> 155, clearance violations 57 -> 57, in 0.05 seconds using 0.05 CPU seconds.
+2026-12-04 21:17:59.739 INFO   [019057\74A5BA] Optimization stage completed:. Baseline router score: 569.44, baseline optimizer score: 609.06, final router score: 569.44, final optimizer score: 614.09, completed in 8.61 seconds, using 41.23 total CPU seconds, 48.00 GB total allocated, and 1351.5 MB peak heap usage.
+2026-12-04 21:17:59.743 INFO   [019057\74A5BA] Exit stubs: 1 released as ordinary copper, 0 split where routes join them, 1 unused pieces removed; 0 connection(s) of their nets open.
+2026-12-04 21:17:59.755 INFO   [019057\74A5BA] Job '019057\74A5BA' finished with state: COMPLETED (elapsed: 15.15 seconds, finished at UTC: 2026-12-04T18:17:59.754787900Z).
+2026-12-04 21:17:59.812 INFO   Saving output file 'D:\CODE-PROJECTS\sampling_osiloskop\export\pcb\ETS-2G.ses' (SES)...
+2026-12-04 21:17:59.815 INFO   Successfully saved output file 'D:\CODE-PROJECTS\sampling_osiloskop\export\pcb\ETS-2G.ses' (66506 bytes).

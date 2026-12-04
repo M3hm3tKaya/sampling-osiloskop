@@ -1,0 +1,118 @@
+  2 [-        ] 1 | Op-amp | OPA141AIDR | 8-VSSOP / SOIC-8 | x3 | digikey | https://www.digikey.com/en/products/detail/texas-instruments/OPA141AIDR/2353573?s=N4IgTCBcDaIPYAcCGBGALCkBdAvkA 
+  3 [-        ] 2 | Sampling Gate | LMH7322SQ/NOPB | 24-WQFN (4x4) | x2 | digikey | https://www.digikey.com/en/products/detail/texas-instruments/LMH7322SQ-NOPB/1628685?s=N4IgTCBcDaIDYFsAWB2AzGCBdAvkA 
+  4 [-        ] 3 | Delay Line | SY100EP195VTG | 32-TQFP (7x7) | x2 | digikey | https://www.digikey.com/en/products/detail/microchip-technology/SY100EP195VTG/1617383 
+  5 [-        ] 4 | Clock Çoklayıcı | SI53361-B-GM | 16-QFN (3x3) | x3 | digikey | https://www.digikey.com/en/products/detail/skyworks-solutions-inc/SI53361-B-GM/6561470?s=N4IgTCBcDaIM4EsCsBmFA2AjCAugXyA 
+  6 [-        ] 5 | LVTTL/LVCMOS -> LVPECL Çevirici | MC100LVELT20DR2G | 8-SOIC | x2 | digikey | https://www.digikey.com/en/products/detail/onsemi/MC100LVELT20DR2G/1477785?s=N4IgTCBcDaILIGECMAGFAZAagUXQFTBRAF0BfIA 
+  7 [-        ] 6 | LVPECL/LVDS/CML -> LVTTL/LVCMOS Çevirici | MC100EPT21DR2G | 8-SOIC | x2 | digikey | https://www.digikey.com/en/products/detail/onsemi/MC100EPT21DR2G/1477624?s=N4IgTCBcDaILIGECMAGFBRACgFTEkAugL5A 
+  8 [-        ] 7 | 2.048V Vref | MCP1501-20E/SN | 8-SOIC | x5 | digikey | https://www.digikey.com/en/products/detail/microchip-technology/MCP1501-20E-SN/5844595 
+  9 [FFFF0000 ] 8 | mikrokontrolcü | PIC16F18876-I/P | 40-PDIP | x1 | e-komponent | https://www.e-komponent.com/pic16f18876-i-p-microchip-technology-mikrodenetleyici-ic 
+ 10 [-        ] 9 | schmitt buffer | SN74LVC1G17DBVR | SOT-23-5 | x4 | e-komponent | https://www.e-komponent.com/buffer-ic-sn74lvc1g17dbvr 
+ 11 [-        ] 10 | PIC programmer | PG164100 Microchip MPLAB |  | x1 | elektrovadi | https://www.elektrovadi.com/urun/pg164100-microchip-mplab-snap-in-circuit-debugger-programmer-kit?srsltid=AYCX9vJ4hRPglq9WMqVG-1tVPE565Crx3W9zyuQVInesqCAhGLcOouEe4OA 
+ 12 [FFFF0000 ] 11 | 40 pin enterge soketi | 40 pin enterge soketi |  | x7 | elektrovadi | https://www.elektrovadi.com/urun/40li-entegre-soketi 
+ 13 [theme0   ] 12 | 12 bit dac | MCP4921-E/SN | SOIC8 | x2 | özdisan | https://www.ozdisan.com/p/dijitalden-analoga-donusturucu-entegreler-dac-228/microchip-mcp4921-e-sn-361970?tab=productDetails 
+ 14 [FF92D050 ] 13 | single inverter gate | SN74LVC1G04DCKR | SOT353 | x15 | özdisan | https://www.ozdisan.com/p/logic-kapi-ve-cevirici-entegreleri-248/texas-sn74lvc1g04dckr-457687?tab=productDetails 
+ 15 [FF92D050 ] 14 | d flip flop | SN74LVC1G79DCKR | TSSOP5 | x10 | özdisan | https://www.ozdisan.com/p/flip-flop-entegreleri-247/texas-sn74lvc1g79dckr-507272?tab=productDetails 
+ 16 [FF92D050 ] 15 |  -5v 500ma lineer regülatör | MC79M05CDTRKG | TO252-3 (DPAK) | x3 | özdisan | https://www.ozdisan.com/p/lineer-voltaj-regulatorleri-279/ons-mc79m05cdtrkg-355995?s=MC79M05CDTRKG&tab=productDetails 
+ 17 [FF92D050 ] 16 |  5v 500ma lineer regülatör | L78M05ABDT-TR | TO252-3 (DPAK) | x4 | özdisan | https://www.ozdisan.com/p/lineer-voltaj-regulatorleri-279/stm-l78m05abdt-tr-408440?tab=productDetails 
+ 18 [FF92D050 ] 17 | 3.3v 1.35a lineer regülatör | AZ1117CH-3.3TRG1 | SOT223-4 | x10 | özdisan | https://www.ozdisan.com/p/lineer-voltaj-regulatorleri-279/diodes-zetex-az1117ch-3-3trg1-431945?s=AZ1117CH-3.3TRG1&tab=productDetails 
+ 19 [FFFF0000 ] 18 | 3.3v 1a lineer regülatör | AMS1117 3.3V | SOT-223-3 | x5 | robotistan | https://www.robotistan.com/ams1117-33-sot23?_gl=1*yrx2jp*_up*MQ..&gclid=Cj0KCQiAworYBhDoARIsAP5ft3LNCho0DX7G1t5IqKNKhh1MXmbcs7UiRA0X0aOS3ttmHmn8GqFrksoaAq68EALw_wcB&gbraid=0AAAAADlgmJX0gIzJlAFUnAh7epEt9a5vc 
+ 20 [FFFF0000 ] 19 | 5v 1a lineer regülatör | AMS1117-5.0 | SOT223-3 | x5 | robotistan | https://www.robotistan.com/ams1117-50-sot23?_gl=1*1h5ampy*_up*MQ..*_gs*MQ..&gclid=Cj0KCQiAworYBhDoARIsAP5ft3LNCho0DX7G1t5IqKNKhh1MXmbcs7UiRA0X0aOS3ttmHmn8GqFrksoaAq68EALw_wcB&gbraid=0AAAAADlgmJX0gIzJlAFUnAh7epEt9a5vc 
+ 21 [-        ] 20 | mikrokontrolcü | PIC16F1939-I/PT | TQFP44 | x2 | özdisan | https://www.ozdisan.com/p/mikroislemciler-218/microchip-pic16f1939-i-pt-469081?tab=productDetails 
+ 22 [FF92D050 ] 21 | OSCILLATOR 8MHz | CB3LV-3I-8M0000 |  | x2 | özdisan | https://www.ozdisan.com/p/osilatorler-510/sctf-cb3lv-3i-8m0000-476437?catSequenceId=510&tab=productDetails 
+ 23 [FF92D050 ] 22 | 100uh 2.9a | SRI1207-101M |  | x3 | özdisan | https://www.ozdisan.com/p/sabit-induktorler-468/core-master-sri1207-101m-495429?catSequenceId=468&tab=productDetails 
+ 24 [FF92D050 ] 23 | 22uh 3a | SRI1004-220M |  | x3 | özdisan | https://www.ozdisan.com/p/sabit-induktorler-468/core-master-sri1004-220m-527910?catSequenceId=468&tab=productDetails 
+ 25 [FF92D050 ] 24 | 220uf 25v | MRW-025V221MF105-T/R |  | x14 | özdisan | https://www.ozdisan.com/p/aluminyum-kapasitorler-180/koshin-mrw-025v221mf105-t-r-611944?tab=productDetails 
+ 26 [FF92D050 ] 25 | 100uf 35v | MRW-035V101ME077-T/R |  | x20 | özdisan | https://www.ozdisan.com/p/aluminyum-kapasitorler-180/koshin-mrw-035v101me077-t-r-465895?catSequenceId=180&tab=productDetails 
+ 27 [FF92D050 ] 26 | 3a 40v schottky diyot | SS34-MD | DO214AC (SMA) | x10 | özdisan | https://www.ozdisan.com/p/schottky-diyotlar-385/microdiode-ss34-md-961960?catSequenceId=385&tab=productDetails 
+ 28 [FF92D050 ] 27 | 4.7uf 50v | CL21A475KBQNNNE | _0805 | x8 | özdisan | https://www.ozdisan.com/p/smt-smd-ve-mlcc-kapasitorler-184/samsung-cl21a475kbqnnne-360305?catSequenceId=184&tab=productDetails 
+ 29 [FF92D050 ] 28 | step up - step down converter | LM2596DSADJR4G | TO263-5 (D2PAK) | x2 | özdisan | https://www.ozdisan.com/p/dc-dc-voltaj-regulatorleri-275/ons-lm2596dsadjr4g-489608?catSequenceId=275&tab=productDetails 
+ 30 [theme0   ] 29 |  |  |  | x |  |  
+ 31 [theme0   ] 30 |  |  |  | x |  |  
+ 32 [FFFFFF00 ] 31 | SMA EDGE 180° PCB Konnektör |  |  | x3 | rfmarket | https://www.rfmarket.com.tr/urun/sma-edge?srsltid=AYCX9vJCVdGRIwqvGX9f4Q8g6UXV3lVqmT1f9PX_wYT2NnhTIv52Mluy8Z4 
+ 33 [theme0   ] 32 | 0603 kırmızı LED | LTST-C190KRKT | _0603 | x20 | özdisan | https://www.ozdisan.com/p/sinyal-ledler-tek-renkli-361/liteon-ltst-c190krkt-456428?tab=productDetails 
+ 34 [theme0   ] 33 | 0603 yeşil LED | HL-PST-1608U51GC | _0603 | x20 | özdisan | https://www.ozdisan.com/p/sinyal-ledler-tek-renkli-361/honglitronic-hl-pst-1608u51gc-471660?tab=productDetails 
+ 35 [FF92D050 ] 34 | LIN Positive Adjustable 1.25 to 15 V 3A | LM1085ISX-ADJ/NOPB | TO263-3 (D2PAK) | x2 | özdisan | https://www.ozdisan.com/p/lineer-voltaj-regulatorleri-279/texas-lm1085isx-adj-nopb-537331?catSequenceId=279&tab=productDetails 
+ 36 [FF92D050 ] 35 | 120r 1/8w | 0805S8J0121T5E | _0805 | x100 | özdisan | https://www.ozdisan.com/p/smt-smd-ve-cip-direncler-194/royalohm-0805s8j0121t5e-340237?catSequenceId=194&tab=productDetails 
+ 37 [FF92D050 ] 36 | 430r 1/8w | WR08X431 JGL | _0805 | x100 | özdisan | https://www.ozdisan.com/p/smt-smd-ve-cip-direncler-194/walsin-wr08x431-jgl-1211493?catSequenceId=194&tab=productDetails 
+ 38 [FF92D050 ] 37 | 10uf 50v | JCS1H100M063054 |  | x20 | özdisan | https://www.ozdisan.com/p/aluminyum-kapasitorler-180/jb-capacitors-jcs1h100m063054-535090?catSequenceId=180&tab=productDetails 
+ 39 [FF92D050 ] 38 | 22uf 16v | JCS1C220M040054 |  | x15 | özdisan | https://www.ozdisan.com/p/aluminyum-kapasitorler-180/jb-capacitors-jcs1c220m040054-535035?catSequenceId=180&tab=productDetails 
+ 40 [FF92D050 ] 39 | i2c, 2.42inch OLED |  |  | x2 | direncnet | https://www.direnc.net/242-inc-128x64-oled-ekran-ssd1309-7-pin-spi/iic-i2c-seri-beyaz?language=tr&h=c72a86da&utm_source=google&utm_medium=cpc&utm_campaign=0100-pmax-alfa&gad_source=4&gad_campaignid=16802735514&gbraid=0AAAAAD2u3woOT-mCnDRczS8vk_WDwDi2M&gclid=CjwKCAiAt6_YBhA7EiwAeGntHCp745fbLCsH2JbVY3neqcQRlblmCvIDU38wupdZyzkthpvvZ5TH6xoCzToQAvD_BwE 
+ 41 [FF92D050 ] 40 | ferrite bead | BLM18AG102SN1D |  | x20 | özdisan | https://www.ozdisan.com/p/bead-feritler-469/murata-blm18ag102sn1d-430275?catSequenceId=469&tab=productDetails 
+ 42 [FF92D050 ] 41 | 1A 40V schottky diyot | SS14-MD | DO214AC (SMA) | x20 | özdisan | https://www.ozdisan.com/p/schottky-diyotlar-385/microdiode-ss14-md-625875?catSequenceId=385&tab=productDetails 
+ 43 [theme0   ] 42 |  |  |  | x |  |  
+ 44 [theme0   ] 43 |  |  |  | x |  |  
+ 45 [FF92D050 ] 44 | DIODE TVS 600W 15V | SMBJ15A-HT | DO214AA (SMB) | x6 | özdisan | https://www.ozdisan.com/p/tvs-diyotlar-386/hottech-smbj15a-ht-503592?catSequenceId=386&tab=productDetails 
+ 46 [theme0   ] 45 |  |  |  | x |  |  
+ 47 [theme0   ] 46 |  |  |  | x |  |  
+ 48 [FF92D050 ] 47 | DIODE TVS 600W 13V | SMBJ13A/TR7 | DO214AA (SMB) | x6 | özdisan | https://www.ozdisan.com/p/tvs-diyotlar-386/yageo-smbj13a-tr7-977789?catSequenceId=386&tab=productDetails 
+ 49 [FF92D050 ] 48 |  PTC RESETTABLE FUSE 1.1A 33V  | FSMD110-33R | _1812 | x4 | özdisan | https://www.ozdisan.com/p/ptc-sigortalar-845/fuzetec-fsmd110-33r-537037?catSequenceId=845&tab=productDetails 
+ 50 [FF92D050 ] 49 |  PTC RESETTABLE FUSE 1.5A 24V | FSMD150-24R | _1812 | x4 | özdisan | https://www.ozdisan.com/p/ptc-sigortalar-845/fuzetec-fsmd150-24r-631868?catSequenceId=845&tab=productDetails 
+ 51 [FF92D050 ] 50 | SCHOTTKY 1A 40V | B5819W | SOD123 | x30 | özdisan | https://www.ozdisan.com/p/schottky-diyotlar-385/hottech-b5819w-469437?catSequenceId=385&tab=productDetails 
+ 52 [FF92D050 ] 51 | 22uh 920ma | KCD43-220M |  | x10 | özdisan | https://www.ozdisan.com/p/sabit-induktorler-468/galaxy-kcd43-220m-606723?catSequenceId=468&tab=productDetails 
+ 53 [FF92D050 ] 52 | 6x6mm tactile switch | L-KLS7-TS6604-5.5-180-B |  | x20 | özdisan | https://www.ozdisan.com/p/tact-sivicler-485/kls-electronic-l-kls7-ts6604-5-5-180-b-500198?catSequenceId=485&tab=productDetails 
+ 54 [FF92D050 ] 53 | 100nf 50v | CL21B104KBCNNNC | _0805 | x30 | özdisan | https://www.ozdisan.com/p/smt-smd-ve-mlcc-kapasitorler-184/samsung-cl21b104kbcnnnc-14777?catSequenceId=184&tab=productDetails 
+ 55 [FF92D050 ] 54 | 1k 75v  1/10w | 0603SAJ0102T5E | _0603 | x200 | özdisan | https://www.ozdisan.com/p/smt-smd-ve-cip-direncler-194/royalohm-0603saj0102t5e-336234?catSequenceId=194&tab=productDetails 
+ 56 [FF92D050 ] 55 | 2.2k 75v 1/10w | 0603SAJ0222T5E | _0603 | x200 | özdisan | https://www.ozdisan.com/p/smt-smd-ve-cip-direncler-194/royalohm-0603saj0222t5e-336237?catSequenceId=194&tab=productDetails 
+ 57 [FF92D050 ] 56 | 330nf 50v  | CL21B334KBFNNNE | _0805 | x30 | özdisan | https://www.ozdisan.com/p/smt-smd-ve-mlcc-kapasitorler-184/samsung-cl21b334kbfnnne-40669?catSequenceId=184&tab=productDetails 
+ 58 [FF92D050 ] 57 | 5.6k 75v 1/10w | RM06JTN562 | _0603 | x100 | özdisan | https://www.ozdisan.com/p/smt-smd-ve-cip-direncler-194/tai-tech-rm06jtn562-534949?catSequenceId=194&tab=productDetails 
+ 59 [FF92D050 ] 58 | 2.2uf 16v  | 0603YD225KAT2A | _0603 | x15 | özdisan | https://www.ozdisan.com/p/smt-smd-ve-mlcc-kapasitorler-184/kyocera-avx-0603yd225kat2a-515621?catSequenceId=184&tab=productDetails 
+ 60 [FF92D050 ] 59 | 100nf 25v  | GRT155R71E104KE01D | _0402 | x60 | özdisan | https://www.ozdisan.com/p/smt-smd-ve-mlcc-kapasitorler-184/murata-grt155r71e104ke01d-1074547?catSequenceId=184&tab=productDetails 
+ 61 [FF92D050 ] 60 | 330pf 50v | CL10B331KB8NNNC | _0603 | x40 | özdisan | https://www.ozdisan.com/p/smt-smd-ve-mlcc-kapasitorler-184/samsung-cl10b331kb8nnnc-15508?catSequenceId=184&tab=productDetails 
+ 62 [FF92D050 ] 61 | 20k 75v 1/10w | 0603SAJ0203T5E | _0603 | x200 | özdisan | https://www.ozdisan.com/p/smt-smd-ve-cip-direncler-194/royalohm-0603saj0203t5e-349000?catSequenceId=194&tab=productDetails 
+ 63 [FF92D050 ] 62 | 10k 75v 1/10w | 0603SAJ0103T5E | _0603 | x200 | özdisan | https://www.ozdisan.com/p/smt-smd-ve-cip-direncler-194/royalohm-0603saj0103t5e-336243?catSequenceId=194&tab=productDetails 
+ 64 [FF92D050 ] 63 | 100pf 50v | CC0603JRNPO9BN101 | _0603 | x40 | özdisan | https://www.ozdisan.com/p/smt-smd-ve-mlcc-kapasitorler-184/yageo-cc0603jrnpo9bn101-535129?catSequenceId=184&tab=productDetails 
+ 65 [FF92D050 ] 64 | 100nf 16v  | MCF03KTB160104 | _0603 | x100 | özdisan | https://www.ozdisan.com/p/smt-smd-ve-mlcc-kapasitorler-184/viking-mcf03ktb160104-1057186?catSequenceId=184&tab=productDetails 
+ 66 [FF92D050 ] 65 | 10uf 10v | CL10A106MP8NNNC | _0603 | x20 | özdisan | https://www.ozdisan.com/p/smt-smd-ve-mlcc-kapasitorler-184/samsung-cl10a106mp8nnnc-522145?catSequenceId=184&tab=productDetails 
+ 67 [FF92D050 ] 66 | 100r 50v 1/16w %5 | CQ02WGJ0101TCE | _0402 | x200 | özdisan | https://www.ozdisan.com/p/smt-smd-ve-cip-direncler-194/royalohm-cq02wgj0101tce-587864?catSequenceId=194&tab=productDetails 
+ 68 [FF92D050 ] 67 | 100r 75v 1/10w %5 | 0603SAJ0101T5E | _0603 | x200 | özdisan | https://www.ozdisan.com/p/smt-smd-ve-cip-direncler-194/royalohm-0603saj0101t5e-336226?catSequenceId=194&tab=productDetails 
+ 69 [FF92D050 ]  | 10nf 25v  | GRM155R71E103KA01D | _0402 | x50 | özdisan | https://www.ozdisan.com/p/smt-smd-ve-mlcc-kapasitorler-184/murata-grm155r71e103ka01d-494621?catSequenceId=184&tab=productDetails 
+ 70 [FF92D050 ]  | 10nf 50v | 0603B103J500CT | _0603 | x60 | özdisan | https://www.ozdisan.com/p/smt-smd-ve-mlcc-kapasitorler-184/walsin-0603b103j500ct-1211419?catSequenceId=184&tab=productDetails 
+ 71 [FF92D050 ]  | 1uf 25v  | CL10A105KA8NNNC | _0603 | x40 | özdisan | https://www.ozdisan.com/p/smt-smd-ve-mlcc-kapasitorler-184/samsung-cl10a105ka8nnnc-475327?catSequenceId=184&tab=productDetails 
+ 72 [FF92D050 ]  | 10k 50v 1/16w | 0402WGJ0103TCE | _0402 | x400 | özdisan | https://www.ozdisan.com/p/smt-smd-ve-cip-direncler-194/royalohm-0402wgj0103tce-362331?catSequenceId=194&tab=productDetails 
+ 73 [FF92D050 ]  | 130r 150v 1/8w %5 | 0805S8J0131T5E | _0805 | x100 | özdisan | https://www.ozdisan.com/p/smt-smd-ve-cip-direncler-194/royalohm-0805s8j0131t5e-479088?catSequenceId=194&tab=productDetails 
+ 74 [FF92D050 ]  | 130r 75v 1/10w %1 | 0603SAF1300T5E | _0603 | x200 | özdisan | https://www.ozdisan.com/p/smt-smd-ve-cip-direncler-194/royalohm-0603saf1300t5e-351081?catSequenceId=194&tab=productDetails 
+ 75 [FF92D050 ]  | 130r 150v 1/8w %1 | 0805S8F1300T5E | _0805 | x100 | özdisan | https://www.ozdisan.com/p/smt-smd-ve-cip-direncler-194/royalohm-0805s8f1300t5e-505382?catSequenceId=194&tab=productDetails 
+ 76 [FF92D050 ]  | 82r 150v 1/8w %5 | 0805S8J0820T5E | _0805 | x100 | özdisan | https://www.ozdisan.com/p/smt-smd-ve-cip-direncler-194/royalohm-0805s8j0820t5e-341837?catSequenceId=194&tab=productDetails 
+ 77 [FF92D050 ]  | 82r 75v 1/10w %1 | CRCW060382R0FKEA | _0603 | x40 | özdisan | https://www.ozdisan.com/p/smt-smd-ve-cip-direncler-194/vishay-crcw060382r0fkea-459061?catSequenceId=194&tab=productDetails 
+ 78 [FF92D050 ]  | 243r 75v 1/10w %1 | 0603SAF2430T5E | _0603 | x100 | özdisan | https://www.ozdisan.com/p/smt-smd-ve-cip-direncler-194/royalohm-0603saf2430t5e-505792?catSequenceId=194&tab=productDetails 
+ 79 [FF92D050 ]  | 249r 75v 1/10w %1 | CRCW0603249RFKEA | _0603 | x20 | özdisan | https://www.ozdisan.com/p/smt-smd-ve-cip-direncler-194/vishay-crcw0603249rfkea-627452?catSequenceId=194&tab=productDetails 
+ 80 [FF92D050 ]  | 61.9r 75v 1/10w %1 | ERJ3EKF61R9V | _0603 | x40 | özdisan | https://www.ozdisan.com/p/smt-smd-ve-cip-direncler-194/panasoniceurope-erj3ekf61r9v-622976?catSequenceId=194&tab=productDetails 
+ 81 [FF92D050 ]  | 240r 50v  1/4w %1 | PS03W4F2400T5E | _0603 | x40 | özdisan | https://www.ozdisan.com/p/smt-smd-ve-cip-direncler-194/royalohm-ps03w4f2400t5e-622108?catSequenceId=194&tab=productDetails 
+ 82 [FF92D050 ]  | 120r 50v  1/4w %1 | PS03W4F1200T5E | _0603 | x40 | özdisan | https://www.ozdisan.com/p/smt-smd-ve-cip-direncler-194/royalohm-ps03w4f1200t5e-622105?catSequenceId=194&tab=productDetails 
+ 83 [FF92D050 ]  | 100r 150v 1/10w %1 | WR06X1000FGL | _0603 | x200 | özdisan | https://www.ozdisan.com/p/smt-smd-ve-cip-direncler-194/walsin-wr06x1000fgl-1211172?catSequenceId=194&tab=productDetails 
+ 84 [FF92D050 ]  | 1uf 16v  | CL21B105KOFNNNE | _0805 | x20 | özdisan | https://www.ozdisan.com/p/smt-smd-ve-mlcc-kapasitorler-184/samsung-cl21b105kofnnne-29632?catSequenceId=184&tab=productDetails 
+ 85 [FF92D050 ]  | 22r 75v 1/10w %1 | RC0603FR-22R | _0603 | x100 | özdisan | https://www.ozdisan.com/p/smt-smd-ve-cip-direncler-194/hitano-rc0603fr-22r-1599365?catSequenceId=194&tab=productDetails 
+ 86 [FF92D050 ]  | 22.1r 50v 1/16w %1  | 0402WGF221JTCE | _0402 | x200 | özdisan | https://www.ozdisan.com/p/smt-smd-ve-cip-direncler-194/royalohm-0402wgf221jtce-506071?catSequenceId=194&tab=productDetails 
+ 87 [FF92D050 ]  | 4.7uf 10v  | MCF03KTX100475 | _0603 | x20 | özdisan | https://www.ozdisan.com/p/smt-smd-ve-mlcc-kapasitorler-184/viking-mcf03ktx100475-1057184?catSequenceId=184&tab=productDetails 
+ 88 [FF92D050 ]  | 4.7k 75v 1/10w %1 | 0603SAF4701T5E | _0603 | x100 | özdisan | https://www.ozdisan.com/p/smt-smd-ve-cip-direncler-194/royalohm-0603saf4701t5e-341796?catSequenceId=194&tab=productDetails 
+ 89 [FF92D050 ]  | 4.7k 50v 1/16w %1 | 0402WGF4701TCE | _0402 | x200 | özdisan | https://www.ozdisan.com/p/smt-smd-ve-cip-direncler-194/royalohm-0402wgf4701tce-431731?catSequenceId=194&tab=productDetails 
+ 90 [FF92D050 ]  | 10k 150v 1/8w %1 | 0805S8F1002T5E | _0805 | x100 | özdisan | https://www.ozdisan.com/p/smt-smd-ve-cip-direncler-194/royalohm-0805s8f1002t5e-30240?catSequenceId=194&tab=productDetails 
+ 91 [FF92D050 ]  | 27r 75v 1/10w %1 | 0603SAF270JT5E | _0603 | x100 | özdisan | https://www.ozdisan.com/p/smt-smd-ve-cip-direncler-194/royalohm-0603saf270jt5e-352302?catSequenceId=194&tab=productDetails 
+ 92 [FF92D050 ]  | 220r 50v 1/16w %1  | 0402WGF2200TCE | _0402 | x200 | özdisan | https://www.ozdisan.com/p/smt-smd-ve-cip-direncler-194/royalohm-0402wgf2200tce-359840?catSequenceId=194&tab=productDetails 
+ 93 [FF92D050 ]  | 220r 75v 1/10w %1 | 0603SAF2200T5E | _0603 | x100 | özdisan | https://www.ozdisan.com/p/smt-smd-ve-cip-direncler-194/royalohm-0603saf2200t5e-341792?catSequenceId=194&tab=productDetails 
+ 94 [FF92D050 ]  | 33r 50v 1/16w %1  | CQ02WGF330JTCE | _0402 | x200 | özdisan | https://www.ozdisan.com/p/smt-smd-ve-cip-direncler-194/royalohm-cq02wgf330jtce-587890?catSequenceId=194&tab=productDetails 
+ 95 [FF92D050 ]  | 33r 75v 1/10w %1 | 0603SAF330JT5E | _0603 | x100 | özdisan | https://www.ozdisan.com/p/smt-smd-ve-cip-direncler-194/royalohm-0603saf330jt5e-342697?catSequenceId=194&tab=productDetails 
+ 96 [FF92D050 ]  | 33r 150v 1/3w %1 | HP05W3F330JT5E | _0805 | x20 | özdisan | https://www.ozdisan.com/p/smt-smd-ve-cip-direncler-194/royalohm-hp05w3f330jt5e-604177?catSequenceId=194&tab=productDetails 
+ 97 [FF92D050 ]  | 27r 150v 1/8w %1 | 0805S8F270JT5E | _0805 | x100 | özdisan | https://www.ozdisan.com/p/smt-smd-ve-cip-direncler-194/royalohm-0805s8f270jt5e-342011?catSequenceId=194&tab=productDetails 
+ 98 [FF92D050 ]  | 0R 1206 1/4 SMD Direnç |  | _1206 | x50 | direncnet | https://www.direnc.net/0r-1206-kilif-direnc-100-adet 
+ 99 [FF92D050 ]  | 0R 805 1/8 SMD Direnç |  | _0805 | x50 | direncnet | https://www.direnc.net/0r-805-kilif-direnc-100-adet 
+100 [FF92D050 ]  | 0R 5% 1W 2512 SMD Direnç |  | _2512 | x20 | direncnet | https://www.direnc.net/0r-5-1w-2512-smd-direnc-4000-adet 
+101 [FF92D050 ]  | 0R 1/10W-S %5 603 SMD Direnç |  | _0603 | x100 | direncnet | https://www.direnc.net/0r-5-110w-s-603-smd-direnc-5000-adet 
+102 [FF92D050 ]  | LM2596S-ADJ (SMD) 3A |  | D2PAK | x3 | direncnet | https://www.direnc.net/lm2596-adj-smd-d2pak--75a-switching-regulator-173khz-switching-freq-max 
+103 [FF92D050 ]  | CP2102 USB 2.0 UART TTL HW-598 |  |  | x1 | direncnet | https://www.direnc.net/cp2102-4-pin-usb-20-uart-ttl-seri-donusturucu-arduino-modul 
+104 [FF92D050 ]  | MCP4921-E/P DAC |  | DIP-8 | x1 | direncnet | https://www.direnc.net/mcp4921-ep-dip8-dijital-analog-cevirici-entegre 
+105 [FF92D050 ]  | 10uF 50V SMD Elektrolitik Kondansatör |  |  | x6 | direncnet | https://www.direnc.net/uye-siparisleri 
+106 [FF92D050 ]  | 22uF 16V SMD Elektrolitik Kondansatör |  |  | x8 | direncnet | https://www.direnc.net/22uf16v-4x5-smd 
+107 [FF92D050 ]  | 100uF 35V SMD Elektrolitik Kondansatör |  |  | x6 | direncnet | https://www.direnc.net/100uf-35v-63x77-smd 
+108 [FF92D050 ]  | 4.7uF 50V SMD Elektrolitik Kondansatör |  |  | x10 | direncnet | https://www.direnc.net/4u7-50v-5x52-105c-2000hrs-smd-elektrolitik-kondansator-xxx 
+109 [-        ]  |  |  |  | x |  |  
+110 [theme0   ]  |  |  |  | x |  |  
+111 [-        ]  |  |  |  | x |  |  
+112 [theme0   ]  |  |  |  | x |  |  
+113 [-        ]  |  |  |  | x |  |  
+114 [theme0   ]  |  |  |  | x |  |  
+115 [-        ]  |  |  |  | x |  |  
+116 [theme0   ]  |  |  |  | x |  |  
+117 [-        ]  |  |  |  | x |  |  
+118 [theme0   ]  |  |  |  | x |  |  
+119 [FFE6EEF5 ] TOPLAM |  |  |  | x=SUM(E2:E118) |  |  

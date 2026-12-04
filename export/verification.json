@@ -1,0 +1,126 @@
+{
+  "time": "05.12.2026 00:57:14",
+  "items": [
+    {
+      "name": "Tasarım kontrolleri (ERC + seviye + güç + zamanlama)",
+      "ok": true,
+      "detail": "90 OK, 2 uyarı, 0 hata, 4 bilgi"
+    },
+    {
+      "name": "Şema motoru (tel/etiket kısa devresi, sarkık uç)",
+      "ok": true,
+      "detail": "6 sayfa, 209 sembol, 0 hata"
+    },
+    {
+      "name": "KiCad 6 şema dosyası (EasyEDA Pro uyumlu)",
+      "ok": true,
+      "detail": "ETS-2G.kicad_sch"
+    },
+    {
+      "name": "KiCad netlisti ↔ tasarım netlisti (pin pin)",
+      "ok": true,
+      "detail": "KiCad 105 net / tasarım 105 net, 551 pin — birebir eşleşme"
+    },
+    {
+      "name": "KiCad ERC",
+      "ok": true,
+      "detail": "0 mesaj, 0 hata, 0 uyarı"
+    },
+    {
+      "name": "Şema PDF",
+      "ok": true,
+      "detail": "ETS-2G_sema.pdf"
+    },
+    {
+      "name": "PCB yerleşim (KiCad pcbnew, resmi footprint'ler)",
+      "ok": true,
+      "detail": "courtyard çakışması: 0"
+    },
+    {
+      "name": "Ön-yönlendirme (RF zinciri, VTH, LE çifti + Thevenin, LMH7322 EP, GND fanout, B.Cu koridoru) + DSN",
+      "ok": true,
+      "detail": "GND fanout 129, başarısız []"
+    },
+    {
+      "name": "Güç katı izlerini kilitle (DSN-A)",
+      "ok": true,
+      "detail": "103 iz kilitlendi, ECLTOP alt kat/via 0, 0 B.Cu koridoru, daralmış güç izi 0"
+    },
+    {
+      "name": "ECL çift izlerini kilitle (DSN-B)",
+      "ok": true,
+      "detail": "35 iz kilitlendi, ECLTOP alt kat/via 0, 0 B.Cu koridoru, daralmış güç izi 0"
+    },
+    {
+      "name": "Yönlendirme ↔ hazırlık kartı tutarlılığı (parmak izi)",
+      "ok": true,
+      "detail": "eşleşiyor (2536466f8a631bf4)"
+    },
+    {
+      "name": "SES içe aktarma + GND dökümü + via çiti + dikiş viaları",
+      "ok": true,
+      "detail": "via çiti 22, dikiş 1628"
+    },
+    {
+      "name": "KiCad DRC (döküm yeniden doldurularak + şema eşliği)",
+      "ok": true,
+      "detail": "0 hata (bağlanmamış 0), 0 uyarı, şema eşliği sorunları 0 · "
+    },
+    {
+      "name": "Gerber + delik dosyaları",
+      "ok": true,
+      "detail": "10 dosya → ETS-2G_gerber.zip"
+    },
+    {
+      "name": "Dizgi (pick-and-place) dosyası",
+      "ok": true,
+      "detail": "ETS-2G_pos.csv"
+    },
+    {
+      "name": "3B: kart STEP + GLB + görüntüler (KiCad modelleri) + EasyEDA model tablosu",
+      "ok": true,
+      "detail": "STEP 15.3 MB, GLB 6.1 MB, 3 görüntü · 37 farklı ayak izi tablosu · modelsiz: U26/U27 (Alps RK09K, KiCad kütüphanesinde yok)"
+    },
+    {
+      "name": "BOM CSV",
+      "ok": true,
+      "detail": "77 kalem"
+    },
+    {
+      "name": "EasyEDA Pro / KiCad proje paketi (zip)",
+      "ok": true,
+      "detail": "ETS-2G.kicad_pcb, ETS-2G.kicad_pro, ETS-2G.kicad_sch, ETS-2G_BOM.csv, ETS-2G_sema.pdf, ETS2G.kicad_sym, ETS2G.pretty, fp-lib-table, sym-lib-table"
+    },
+    {
+      "name": "EasyEDA Pro içe aktarma testi (EasyEDA dönüştürücüsü) + .epro",
+      "ok": true,
+      "detail": "hata 0 · PCB: 209/209 parça, 1983/1983 via, 1192/1192 iz, 3 döküm · şema 369 tel · kodlanamayan sembol şekli 6 (PWR_FLAG, yalnız KiCad ERC) → ETS-2G.epro"
+    }
+  ],
+  "files": [
+    "build_log.txt",
+    "drc.json",
+    "drc_now.json",
+    "DUZELTME_RAPORU.md",
+    "EasyEDA_3B_model_tablosu.md",
+    "erc.rpt",
+    "ETS-2G.epro",
+    "ETS-2G.kicad_pcb",
+    "ETS-2G.kicad_prl",
+    "ETS-2G.kicad_pro",
+    "ETS-2G.kicad_sch",
+    "ETS-2G.net",
+    "ETS-2G_3B.glb",
+    "ETS-2G_3B.step",
+    "ETS-2G_BOM.csv",
+    "ETS-2G_EasyEDA_KiCad_proje.zip",
+    "ETS-2G_gerber.zip",
+    "ETS-2G_pos.csv",
+    "ETS-2G_sema.pdf",
+    "ETS2G.kicad_sym",
+    "fp-lib-table",
+    "pcb_place.pdf",
+    "sym-lib-table",
+    "verification.json"
+  ]
+}

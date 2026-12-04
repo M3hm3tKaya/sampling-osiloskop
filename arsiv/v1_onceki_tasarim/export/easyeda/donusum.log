@@ -1,0 +1,32 @@
+argsMap {
+  cmd: 'conversion',
+  'params-path': 'D:\\CODE-PROJECTS\\sampling_osiloskop\\export\\easyeda\\params.json'
+}
+[convert start] -1
+conversion-params {
+  decodingOptions: {
+    decodingType: 'kicad',
+    decodingFilePath: 'D:/CODE-PROJECTS/sampling_osiloskop/export/ETS-2G_EasyEDA_KiCad_proje.zip'
+  },
+  encodingOptions: {
+    encodingType: 'easyeda-pro',
+    savingDirPath: 'D:/CODE-PROJECTS/sampling_osiloskop/export/easyeda',
+    savingFileName: 'ETS-2G'
+  }
+}
+[convert end] -1
+conversion {
+  success: true,
+  message: '',
+  code: 'success',
+  result: {
+    filePath: 'D:\\CODE-PROJECTS\\sampling_osiloskop\\export\\easyeda\\ETS-2G.epro'
+  },
+  workerId: undefined
+}
+Symbol shape ID not encoded 87954e245535c30d
+Symbol shape ID not encoded 87954e245535c30d
+Symbol shape ID not encoded 87954e245535c30d
+Symbol shape ID not encoded 87954e245535c30d
+Symbol shape ID not encoded 87954e245535c30d
+Symbol shape ID not encoded 87954e245535c30d

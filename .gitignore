@@ -1,0 +1,29 @@
+# Yeniden indirilebilen araçlar (kurulum.ps1 indirir)
+tools/jdk/
+tools/bin/*.jar
+
+# Datasheet klasörünün zip'li kopyası (klasörün kendisi repoda)
+sampling/sampling_datasheets.zip
+
+# Derleme ara çıktıları (npm run all yeniden üretir)
+export/easyeda/
+export/_paket/
+export/*.kicad_prl
+export/fp-info-cache
+export/pcb/*_err.log
+export/pcb/*_out.log
+export/drc_now.json
+
+# Doğrulama ekran görüntüleri / tarayıcı otomasyonu
+.playwright-mcp/
+/sch1.png
+/sim_rev2.png
+
+# Genel
+node_modules/
+__pycache__/
+*.pyc
+*.lck
+*-backups/
+.DS_Store
+Thumbs.db

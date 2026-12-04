@@ -1,0 +1,652 @@
+(session "ETS-2G_a"
+  (base_design "ETS-2G_a")
+  (placement
+    (resolution um 10)
+    (component "Button_Switch_SMD:SW_SPST_PTS645Sx43SMTR92"
+      (place SW1 1460000 -870000 front 0)
+    )
+    (component "Capacitor_SMD:C_0805_2012Metric"
+      (place C3 960000 -510000 front 0)
+      (place C4 1045000 -510000 front 0)
+    )
+    (component "Resistor_SMD:R_0603_1608Metric"
+      (place R1 1386000 -549000 front 0)
+      (place R10 1080000 -940000 front 0)
+      (place R11 1030000 -920000 front 0)
+      (place R12 1030000 -940000 front 0)
+      (place R16 397250 -600000 front 0)
+      (place R2 1384500 -567500 front 0)
+      (place R26 365750 -783650 front 0)
+      (place R27 425000 -742000 front 0)
+      (place R28 482249.990000000050000000000000000000 -796349.990000000000000000000000 front 0)
+      (place R29 448250 -372500 front 0)
+      (place R3 1386000 -668499.990000000000000000000000 front 0)
+      (place R4 1353500 -680500 front 0)
+      (place R5 640000 -1230000 front 0)
+      (place R6 700000 -1230000 front 0)
+      (place R62 1155000 -915000 front 0)
+      (place R63 1430000 -820000 front 0)
+      (place R64 1400000 -1000000 front 0)
+      (place R65 1400000 -1020000 front 0)
+      (place R7 760000 -1230000 front 0)
+      (place R8 820000 -1230000 front 0)
+      (place R9 1080000 -920000 front 0)
+    )
+    (component "Capacitor_SMD:CP_Elec_8x10"
+      (place C1 1190000 -390000 front 0)
+      (place C14 1430000 -725000 front 0)
+      (place C16 1120000 -720000 front 0)
+      (place C20 985000 -720000 front 0)
+    )
+    (component "Resistor_SMD:R_0402_1005Metric"
+      (place R20 535000 -661100 front 270)
+      (place R21 524000 -661100 front 270)
+      (place R36 604500 -452600 front 270)
+      (place R37 615500 -452600 front 270)
+      (place R46 606000 -483100 front 270)
+      (place R47 591299.990000000000000000000000 -534600 front 270)
+      (place R51 616500 -635600 front 270)
+      (place R52 627500 -635600 front 270)
+      (place R56 656500 -541600 front 270)
+      (place R57 667500 -541600 front 270)
+    )
+    (component "Capacitor_SMD:C_0603_1608Metric"
+      (place C2 1230000 -455000 front 90)
+      (place C42 510000 -895000 front 90)
+      (place C43 340000 -860000 front 90)
+      (place C47 472000 -768000 front 90)
+      (place C68 1295000 -1026000 front 90)
+      (place C7 1145000 -515000 front 90)
+      (place C71 1535000 -1145000 front 90)
+      (place C72 1339000 -1115500 front 90)
+      (place C73 1450000 -1185000 front 90)
+      (place C74 1451000 -1152500 front 90)
+    )
+    (component "Resistor_SMD:R_0603_1608Metric::1"
+      (place R15 374000 -608250 front 270)
+      (place R17 422000 -608250 front 270)
+      (place R30 440000 -428250 front 270)
+    )
+    (component "Capacitor_SMD:C_0603_1608Metric::1"
+      (place C49 440000 -395750 front 270)
+    )
+    (component "Resistor_SMD:R_0402_1005Metric::1"
+      (place R22 540600 -574500 front 0)
+      (place R33 499100 -459500 front 0)
+      (place R34 1120000 -1100000 front 0)
+      (place R48 628100 -529500 front 0)
+      (place R53 734000 -606000 front 0)
+      (place R58 757100 -513700 front 0)
+      (place R59 846000 -516000 front 0)
+      (place R60 854000 -604000 front 0)
+      (place R61 854000 -576000 front 0)
+    )
+    (component "Capacitor_SMD:C_0402_1005Metric"
+      (place C54 508000 -441000 front 90)
+      (place C55 496000 -478500 front 90)
+      (place C57 496000 -504000 front 90)
+      (place C58 809500 -439200 front 90)
+      (place C63 778000 -518000 front 90)
+    )
+    (component "Capacitor_SMD:C_0402_1005Metric::1"
+      (place C28 496200 -579500 front 180)
+      (place C50 475600 -427500 front 180)
+    )
+    (component "Capacitor_SMD:C_0402_1005Metric::2"
+      (place C30 558300 -589500 front 0)
+      (place C31 560800 -615000 front 0)
+      (place C32 560800 -627000 front 0)
+      (place C38 514800 -677500 front 0)
+      (place C51 514800 -404000 front 0)
+      (place C53 706000 -332000 front 0)
+      (place C60 607800 -529500 front 0)
+      (place C61 700000 -574000 front 0)
+      (place C62 756800 -501000 front 0)
+      (place C64 810000 -474000 front 0)
+      (place C65 810000 -556000 front 0)
+      (place C66 1100000 -1020000 front 0)
+      (place C67 1105000 -1075000 front 0)
+    )
+    (component "Diode_SMD:D_SMB"
+      (place D2 1285000 -430000 front 0)
+    )
+    (component "Capacitor_SMD:C_0805_2012Metric::1"
+      (place C17 1185000 -710000 front 90)
+      (place C35 465500 -673500 front 90)
+      (place C36 491500 -688500 front 90)
+      (place C37 576000 -660000 front 90)
+      (place C46 500000 -760000 front 90)
+      (place C56 468000 -510000 front 90)
+      (place C59 794000 -434500 front 90)
+      (place C6 1125000 -515000 front 90)
+      (place C69 1315000 -1026000 front 90)
+      (place C70 1515000 -1145000 front 90)
+    )
+    (component "TestPoint:TestPoint_2Pads_Pitch2.54mm_Drill0.8mm"
+      (place TP10 390000 -520000 front 0)
+      (place TP11 340000 -960000 front 0)
+      (place TP12 540000 -940000 front 0)
+      (place TP13 440000 -1160000 front 0)
+      (place TP14 520000 -1160000 front 0)
+      (place TP15 600000 -1160000 front 0)
+      (place TP16 680000 -1160000 front 0)
+      (place TP17 760000 -1160000 front 0)
+      (place TP18 840000 -1160000 front 0)
+      (place TP2 440000 -705000 front 0)
+      (place TP6 760000 -650000 front 0)
+      (place TP7 880000 -530000 front 0)
+      (place TP8 1040000 -1100000 front 0)
+      (place TP9 750000 -400000 front 0)
+    )
+    (component "Resistor_SMD:R_0402_1005Metric::2"
+      (place R18 483000 -594899.990000000000000000000000 front 90)
+      (place R23 535500 -558900 front 90)
+      (place R24 502500 -560900 front 90)
+      (place R25 513500 -566900 front 90)
+      (place R35 706000 -402000 front 90)
+      (place R38 598500 -421900 front 90)
+      (place R39 588000 -418900 front 90)
+      (place R40 577000 -417900 front 90)
+      (place R41 566000 -417900 front 90)
+      (place R42 530000 -420900 front 90)
+      (place R43 541000 -420900 front 90)
+      (place R49 616500 -590400 front 90)
+      (place R50 627500 -590400 front 90)
+      (place R54 656500 -498400 front 90)
+      (place R55 667500 -498400 front 90)
+    )
+    (component "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A"
+      (place C11 635000 -745000 front 90)
+      (place C22 1000000 -650000 front 90)
+      (place C8 1000000 -830000 front 90)
+      (place C9 1120000 -830000 front 90)
+    )
+    (component "Capacitor_SMD:C_0603_1608Metric::2"
+      (place C10 1122500 -870000 front 0)
+      (place C13 740000 -780000 front 0)
+      (place C18 1394500 -585000 front 0)
+      (place C19 1386000 -650000 front 0)
+      (place C24 930000 -665000 front 0)
+      (place C25 1080000 -960000 front 0)
+      (place C26 1030000 -960000 front 0)
+      (place C27 1080000 -980000 front 0)
+      (place C41 473349.990000000050000000000000000000 -866000 front 0)
+      (place C44 365000 -854000 front 0)
+      (place C48 386000 -828500 front 0)
+      (place C5 1045000 -530000 front 0)
+    )
+    (component "LED_SMD:LED_0603_1608Metric"
+      (place LED1 640000 -1260000 front 0)
+      (place LED2 700000 -1260000 front 0)
+      (place LED3 760000 -1260000 front 0)
+      (place LED4 820000 -1260000 front 0)
+    )
+    (component "Package_TO_SOT_SMD:SOT-23-5"
+      (place U10 469000 -450000 front 0)
+      (place U16 810000 -505000 front 0)
+    )
+    (component "Capacitor_SMD:C_1206_3216Metric"
+      (place C15 1365000 -610000 front 90)
+      (place C21 1052500 -710000 front 90)
+    )
+    (component "Resistor_SMD:R_0603_1608Metric::2"
+      (place R13 530000 -775000 front 90)
+      (place R14 530000 -815000 front 90)
+      (place R44 663000 -432000 front 90)
+      (place R45 645999.990000000000000000000000 -432000 front 90)
+      (place R66 1490000 -1080000 front 90)
+      (place R67 1510000 -1080000 front 90)
+      (place R68 1358500 -1115000 front 90)
+      (place R69 1383500 -1115000 front 90)
+      (place R70 1408500 -1115000 front 90)
+    )
+    (component "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
+      (place H1 345000 -345000 front 0)
+      (place H2 1555000 -345000 front 0)
+      (place H3 345000 -1255000 front 0)
+      (place H4 1555000 -1255000 front 0)
+    )
+    (component "Diode_SMD:D_SMA"
+      (place D1 1285000 -380000 front 0)
+      (place D3 1430000 -520000 front 0)
+      (place D4 1310000 -710000 front 0)
+      (place D5 1235000 -735000 front 0)
+    )
+    (component "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+      (place U12 534000 -370000 front 180)
+    )
+    (component "Package_TO_SOT_THT:TO-220-3_Vertical"
+      (place U1 980000 -475000 front 0)
+      (place U5 900000 -615000 front 0)
+    )
+    (component "ETS2G:TP_RF_GND"
+      (place TP4 600000 -595500 front 180)
+    )
+    (component "Inductor_SMD:L_0805_2012Metric"
+      (place FB1 1090000 -515000 front 0)
+    )
+    (component "Connector_Coaxial:SMA_Amphenol_132289_EdgeMount"
+      (place J2 328900 -600000 front 180)
+    )
+    (component "Connector_BarrelJack:BarrelJack_CUI_PJ-102AH_Horizontal"
+      (place J1 1438000 -450000 front 90)
+    )
+    (component "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm::1"
+      (place U11 670000 -613000 front 0)
+      (place U13 660000 -370000 front 0)
+      (place U15 710000 -520000 front 0)
+      (place U7 395000 -900000 front 0)
+      (place U8 425000 -790000 front 0)
+    )
+    (component "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm"
+      (place Y1 1130000 -1045000 front 90)
+    )
+    (component "Package_DFN_QFN:WQFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm"
+      (place U9 519400 -612500 front 270)
+    )
+    (component "Capacitor_SMD:C_0402_1005Metric::3"
+      (place C29 511900 -654800 front 270)
+      (place C33 484500 -658799.990000000000000000000000 front 270)
+      (place C34 496000 -658799.990000000000000000000000 front 270)
+      (place C39 472000 -624800 front 270)
+      (place C40 484000 -624800 front 270)
+    )
+    (component "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
+      (place U14 562000 -485000 front 90)
+    )
+    (component "Package_TO_SOT_SMD:TO-263-5_TabPin3"
+      (place U4 1225000 -600000 front 180)
+    )
+    (component "Inductor_SMD:L_Bourns_SRR1260"
+      (place L1 1505000 -610000 front 0)
+    )
+    (component "Connector_Coaxial:SMA_Amphenol_132289_EdgeMount::1"
+      (place J3 440000 -328900 front 90)
+      (place J4 820000 -328900 front 90)
+    )
+    (component "Capacitor_Tantalum_SMD:CP_EIA-3528-21_Kemet-B"
+      (place C12 765000 -745000 front 90)
+    )
+    (component "Fuse:Fuse_1812_4532Metric"
+      (place F1 1360000 -380000 front 0)
+    )
+    (component "Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm"
+      (place SW2 1280000 -1180000 front 0)
+    )
+    (component "ETS2G:TP_RF_GND::1"
+      (place TP1 452000 -600000 front 0)
+    )
+    (component "Package_SO:SSOP-8_2.95x2.8mm_P0.65mm"
+      (place U17 810000 -590000 front 0)
+    )
+    (component "ETS2G:TP_RF_GND::2"
+      (place TP3 556000 -566000 front 90)
+    )
+    (component "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical"
+      (place J5 1570000 -760000 front 0)
+      (place J6 1570000 -940000 front 0)
+    )
+    (component "Package_TO_SOT_SMD:SOT-23"
+      (place D6 381000 -474000 front 0)
+      (place U6 475000 -895000 front 0)
+    )
+    (component "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A::1"
+      (place C23 880000 -665000 front 0)
+    )
+    (component "Resistor_SMD:R_0603_1608Metric::3"
+      (place R31 417750 -436000 front 180)
+      (place R32 417750 -454000 front 180)
+    )
+    (component "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
+      (place J7 1570000 -1120000 front 0)
+    )
+    (component "Capacitor_SMD:C_0603_1608Metric::3"
+      (place C45 393000 -751500 front 180)
+    )
+    (component "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
+      (place U2 1060000 -840000 front 0)
+      (place U3 700000 -725000 front 0)
+    )
+    (component "Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm"
+      (place U18 1220000 -1020000 front 0)
+    )
+    (component "ETS2G:TP_RF_GND::3"
+      (place TP5 645999.990000000000000000000000 -503500 front 270)
+    )
+    (component "Inductor_SMD:L_Bourns-SRN4018"
+      (place L2 1050000 -650000 front 0)
+    )
+  )
+  (was_is
+  )
+  (routes 
+    (resolution um 10)
+    (parser
+      (host_cad "KiCad's Pcbnew")
+      (host_version "10.0.8")
+    )
+    (library_out 
+      (padstack "Via[0-1]_600:300_um"
+        (shape
+          (circle F.Cu 6000 0 0)
+        )
+        (shape
+          (circle B.Cu 6000 0 0)
+        )
+        (attach off)
+      )
+      (padstack "Via[0-1]_800:400_um"
+        (shape
+          (circle F.Cu 8000 0 0)
+        )
+        (shape
+          (circle B.Cu 8000 0 0)
+        )
+        (attach off)
+      )
+      (padstack "Via[0-1]_500:250_um"
+        (shape
+          (circle F.Cu 5000 0 0)
+        )
+        (shape
+          (circle B.Cu 5000 0 0)
+        )
+        (attach off)
+      )
+    )
+    (network_out 
+      (net LE
+        (wire
+          (path F.Cu 3000
+            535500 -564000
+            535500 -574500
+          )
+        )
+        (wire
+          (path F.Cu 3000
+            556000 -566000
+            547983 -566000
+          )
+        )
+        (wire
+          (path F.Cu 3000
+            542382 -563799
+            535701 -563799
+            535500 -564000
+          )
+        )
+        (wire
+          (path F.Cu 3000
+            547983 -566000
+            545782 -563799
+            542382 -563799
+          )
+        )
+        (wire
+          (path F.Cu 3000
+            539250 -513625
+            539250 -533242
+            542382 -536374
+            542382 -563799
+          )
+        )
+        (wire
+          (path F.Cu 2498
+            526900 -593125
+            527025 -593125
+          )
+        )
+        (wire
+          (path F.Cu 3000
+            527025 -593125
+            527025 -591321
+          )
+        )
+        (wire
+          (path F.Cu 3000
+            527498 -585232
+            535500 -577230
+            535500 -574500
+          )
+        )
+        (wire
+          (path F.Cu 2498
+            527498 -585232
+            527498 -587750
+          )
+        )
+        (wire
+          (path F.Cu 2250
+            527025 -591321
+            527498 -590848
+            527498 -587750
+          )
+        )
+      )
+      (net "LE_N"
+        (wire
+          (path F.Cu 3000
+            513500 -572000
+            508500 -572000
+            502500 -566000
+          )
+        )
+        (wire
+          (path F.Cu 3000
+            521668 -572000
+            521668 -592893
+            521900 -593125
+          )
+        )
+        (wire
+          (path F.Cu 3000
+            532750 -513625
+            521668 -524707
+            521668 -572000
+          )
+        )
+        (wire
+          (path F.Cu 3000
+            521668 -572000
+            513500 -572000
+          )
+        )
+      )
+      (net "CLK1_N"
+        (wire
+          (path F.Cu 3000
+            541000 -426000
+            552250 -437250
+            552250 -456375
+          )
+        )
+        (wire
+          (path F.Cu 3000
+            541000 -426000
+            530000 -426000
+          )
+        )
+        (wire
+          (path F.Cu 3000
+            545482 -383428
+            545482 -402482
+            548121 -405121
+            548121 -418879
+            541000 -426000
+          )
+        )
+        (wire
+          (path F.Cu 2250
+            548000 -379419
+            548000 -380910
+            545482 -383428
+          )
+        )
+        (wire
+          (path F.Cu 3000
+            558750 -376350
+            555681 -379419
+            548000 -379419
+          )
+        )
+      )
+      (net "CLK1_P"
+        (wire
+          (path F.Cu 3000
+            566000 -423000
+            559144 -416144
+            559144 -402815
+            564444 -397515
+            567399 -397515
+            572124 -392790
+            572124 -372187
+            563587 -363650
+            558750 -363650
+          )
+        )
+        (wire
+          (path F.Cu 3000
+            558750 -456375
+            558750 -430250
+            566000 -423000
+          )
+        )
+        (wire
+          (path F.Cu 3000
+            566000 -423000
+            577000 -423000
+          )
+        )
+      )
+      (net "CMP_P"
+        (wire
+          (path F.Cu 3000
+            627500 -595500
+            616500 -595500
+          )
+        )
+        (wire
+          (path F.Cu 3000
+            600000 -595500
+            616500 -595500
+          )
+        )
+        (wire
+          (path F.Cu 3000
+            645250 -606650
+            638650 -606650
+            627500 -595500
+          )
+        )
+        (wire
+          (path F.Cu 3000
+            600000 -595500
+            591983 -595500
+          )
+        )
+        (wire
+          (path F.Cu 3000
+            538775 -600000
+            587483 -600000
+            591983 -595500
+          )
+        )
+      )
+      (net "CMP_N"
+        (wire
+          (path F.Cu 3000
+            627500 -630500
+            616500 -630500
+          )
+        )
+        (wire
+          (path F.Cu 3000
+            616500 -619350
+            645250 -619350
+          )
+        )
+        (wire
+          (path F.Cu 3000
+            538775 -605189
+            602339 -605189
+            616500 -619350
+          )
+        )
+        (wire
+          (path F.Cu 3000
+            616500 -619350
+            616500 -630500
+          )
+        )
+        (wire
+          (path F.Cu 2498
+            538775 -605000
+            538775 -605189
+          )
+        )
+      )
+      (net "CLK0_P"
+        (wire
+          (path F.Cu 3000
+            598054 -437920
+            619126 -416848
+            619126 -387502
+            630278 -376350
+            635250 -376350
+          )
+        )
+        (wire
+          (path F.Cu 3000
+            578250 -456375
+            578250 -447762
+            588092 -437920
+            598054 -437920
+          )
+        )
+        (wire
+          (path F.Cu 3000
+            604500 -447500
+            598054 -441054
+            598054 -437920
+          )
+        )
+        (wire
+          (path F.Cu 3000
+            615500 -447500
+            604500 -447500
+          )
+        )
+      )
+      (net "CLK0_N"
+        (wire
+          (path F.Cu 3000
+            588000 -427000
+            571750 -443250
+            571750 -456375
+          )
+        )
+        (wire
+          (path F.Cu 3000
+            588000 -424000
+            588000 -427000
+          )
+        )
+        (wire
+          (path F.Cu 3000
+            588000 -427000
+            598500 -427000
+          )
+        )
+        (wire
+          (path F.Cu 3000
+            635250 -363650
+            630911 -363650
+            607996 -386565
+            607996 -417504
+            598500 -427000
+          )
+        )
+      )
+    )
+  )
+)

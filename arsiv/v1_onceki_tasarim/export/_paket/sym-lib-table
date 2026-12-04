@@ -1,0 +1,3 @@
+(sym_lib_table
+  (lib (name "ETS2G")(type "KiCad")(uri "${KIPRJMOD}/ETS2G.kicad_sym")(options "")(descr "ETS-2G proje sembolleri"))
+)

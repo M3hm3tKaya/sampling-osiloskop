@@ -1,0 +1,453 @@
+2026-12-04 20:15:02.126 INFO   Freerouting v2.6.0 (build-date: 2026-11-25)
+2026-12-04 20:15:02.396 INFO   Hardware: 12 CPU cores, 608 CPU score, 7976 MB RAM
+2026-12-04 20:15:02.401 WARN   GUI is disabled and you don't have a console available, so the only feedback from Freerouting is in the log.
+2026-12-04 20:15:03.507 WARN   The '-inc' command-line flag is deprecated and will be removed in a future release; use '--router.autorouter.ignore_net_classes' instead.
+2026-12-04 20:15:03.799 INFO   [32F09A\810E21] Loading board file 'ETS-2G.dsn'...
+2026-12-04 20:15:03.814 WARN   Non-ansi character 'Ω' found at position 3286 just after '1.1 A hold'.
+2026-12-04 20:15:03.815 WARN   Non-ansi character 'Ω' found at position 3337 just after '1.1 A hold'.
+2026-12-04 20:15:03.815 WARN   Non-ansi character 'Ω' found at position 3388 just after '1.1 A hold'.
+2026-12-04 20:15:03.815 WARN   Non-ansi character 'Ω' found at position 3500 just after '49.9Ω 1%'.
+2026-12-04 20:15:03.815 WARN   Non-ansi character 'Ω' found at position 3550 just after '49.9Ω 1%'.
+2026-12-04 20:15:03.816 WARN   Non-ansi character 'Ω' found at position 3600 just after '49.9Ω 1%'.
+2026-12-04 20:15:03.816 WARN   Non-ansi character 'Ω' found at position 3700 just after '49.9Ω 1%'.
+2026-12-04 20:15:03.816 WARN   Non-ansi character 'Ω' found at position 3750 just after '49.9Ω 1%'.
+2026-12-04 20:15:03.816 WARN   Non-ansi character 'Ω' found at position 3800 just after '49.9Ω 1%'.
+2026-12-04 20:15:03.816 WARN   Non-ansi character 'Ω' found at position 3851 just after '49.9Ω 1%'.
+2026-12-04 20:15:03.817 WARN   Non-ansi character 'Ω' found at position 3902 just after '49.9Ω 1%'.
+2026-12-04 20:15:03.817 WARN   Non-ansi character 'Ω' found at position 3952 just after '49.9Ω 1%'.
+2026-12-04 20:15:03.817 WARN   Non-ansi character 'Ω' found at position 4003 just after '49.9Ω 1%'.
+2026-12-04 20:15:03.817 WARN   Non-ansi character 'Ω' found at position 4693 just after '66.5Ω 1% 0.25W'.
+2026-12-04 20:15:03.817 WARN   Non-ansi character 'Ω' found at position 5225 just after '6.34k 1%'.
+2026-12-04 20:15:03.817 WARN   Non-ansi character 'Ω' found at position 6794 just after '27pF C0G'.
+2026-12-04 20:15:03.818 WARN   Non-ansi character 'Ω' found at position 6843 just after '27pF C0G'.
+2026-12-04 20:15:03.818 WARN   Non-ansi character 'Ω' found at position 6894 just after '27pF C0G'.
+2026-12-04 20:15:03.818 WARN   Non-ansi character 'Ω' found at position 6944 just after '27pF C0G'.
+2026-12-04 20:15:03.818 WARN   Non-ansi character 'Ω' found at position 6995 just after '27pF C0G'.
+2026-12-04 20:15:03.818 WARN   Non-ansi character 'Ω' found at position 7045 just after '27pF C0G'.
+2026-12-04 20:15:03.818 WARN   Non-ansi character 'Ω' found at position 7095 just after '27pF C0G'.
+2026-12-04 20:15:03.819 WARN   Non-ansi character 'Ω' found at position 7144 just after '27pF C0G'.
+2026-12-04 20:15:03.819 WARN   Non-ansi character 'Ω' found at position 7194 just after '27pF C0G'.
+2026-12-04 20:15:03.819 WARN   Non-ansi character 'Ω' found at position 7358 just after '27pF C0G'.
+2026-12-04 20:15:03.819 WARN   Non-ansi character 'Ω' found at position 7410 just after '27pF C0G'.
+2026-12-04 20:15:03.819 WARN   Non-ansi character 'Ω' found at position 7461 just after '27pF C0G'.
+2026-12-04 20:15:03.820 WARN   Non-ansi character 'Ω' found at position 7513 just after '27pF C0G'.
+2026-12-04 20:15:03.820 WARN   Non-ansi character 'Ω' found at position 7564 just after '27pF C0G'.
+2026-12-04 20:15:03.820 WARN   Non-ansi character 'Ω' found at position 7666 just after '27pF C0G'.
+2026-12-04 20:15:03.820 WARN   Non-ansi character 'Ω' found at position 7718 just after '27pF C0G'.
+2026-12-04 20:15:03.821 WARN   Non-ansi character 'Ω' found at position 7770 just after '27pF C0G'.
+2026-12-04 20:15:03.822 WARN   Non-ansi character 'Ω' found at position 9657 just after '100Ω 1%'.
+2026-12-04 20:15:03.822 WARN   Non-ansi character 'Ω' found at position 13645 just after 'MCP4921-E/SN'.
+2026-12-04 20:15:04.028 INFO   4 multi-pin net-tie cluster(s) identified and indexed.
+2026-12-04 20:15:04.033 INFO   Auto-detected differential pair: CLK1 (CLK1_P, CLK1_N)
+2026-12-04 20:15:04.033 INFO   Auto-detected differential pair: CLKOUT (CLKOUT_P, CLKOUT_N)
+2026-12-04 20:15:04.033 INFO   Auto-detected differential pair: CMP (CMP_P, CMP_N)
+2026-12-04 20:15:04.034 INFO   Auto-detected differential pair: CLK0 (CLK0_P, CLK0_N)
+2026-12-04 20:15:04.034 INFO   Auto-detected differential pair: CK (CK_P, CK_N)
+2026-12-04 20:15:04.037 INFO   [32F09A\810E21] Job '32F09A\810E21' started at 2026-12-04T17:15:04.037199500Z.
+2026-12-04 20:15:04.129 WARN   Design Warning: Board has 55 pre-existing clearance violation(s) in the loaded design (before routing):
+  - 55 unfixable violation(s) (cannot be resolved by Freerouting):
+      * 55 fixed trace/via clearance violations (first 5 shown):
+          - U9.25 [net -5V] <-> FixedVia#2147 [net -5V]
+          - U9.25 [net -5V] <-> FixedVia#2146 [net -5V]
+          - U9.25 [net -5V] <-> FixedVia#2145 [net -5V]
+          - U9.25 [net -5V] <-> FixedVia#2144 [net -5V]
+          - U9.25 [net -5V] <-> FixedVia#2143 [net -5V]
+          ... and 50 more
+  - 0 potentially fixable violations
+Notice: Freerouting does not modify component placement, board outlines, or fixed items.
+Resolving these 55 unfixable violation(s) is the responsibility of the board author in their EDA tool (e.g. KiCad).
+2026-12-04 20:15:04.195 INFO   [32F09A\810E21] Pipeline thread limits: autorouter pass is single-threaded, optimizer.max_threads=6.
+2026-12-04 20:15:04.259 INFO   [32F09A\810E21] Auto-routing stage started on board 'f73d4987ec8a83b904a889f670609181' with baseline score 72.22 for 428 unrouted items.
+2026-12-04 20:15:11.660 INFO   [32F09A\810E21] Auto-routing pass #1 on board 'f73d4987ec8a83b904a889f670609181' was completed in 7.37 seconds with score 508.33 (177 unrouted and 55 violations), using 6.77 CPU seconds and the job allocated 5.48 GB of memory so far.
+2026-12-04 20:15:14.634 INFO   [32F09A\810E21] Auto-routing pass #2 on board '4b2371d60c18efb957850e7c34e2262e' was completed in 2.92 seconds with score 547.22 (163 unrouted and 55 violations), using 9.77 CPU seconds and the job allocated 8.44 GB of memory so far.
+2026-12-04 20:15:18.057 INFO   [32F09A\810E21] Auto-routing pass #3 on board 'c9849aee887a8ef199333d68ab6c9e26' was completed in 3.38 seconds with score 538.89 (166 unrouted and 55 violations), using 12.70 CPU seconds and the job allocated 11.45 GB of memory so far.
+2026-12-04 20:15:22.094 INFO   [32F09A\810E21] Auto-routing pass #4 on board '431771e5f448354fcb7ab61fbedcbcd1' was completed in 4.00 seconds with score 555.56 (160 unrouted and 55 violations), using 16.67 CPU seconds and the job allocated 15.67 GB of memory so far.
+2026-12-04 20:15:25.329 INFO   [32F09A\810E21] Auto-routing pass #5 on board '639bc499b48778c10986be7583362e47' was completed in 3.20 seconds with score 536.11 (167 unrouted and 55 violations), using 20.70 CPU seconds and the job allocated 20.13 GB of memory so far.
+2026-12-04 20:15:28.758 INFO   [32F09A\810E21] Auto-routing pass #6 on board '91619e276ca66c39d8f03270ab4aeb01' was completed in 3.39 seconds with score 555.56 (160 unrouted and 55 violations), using 23.66 CPU seconds and the job allocated 23.10 GB of memory so far.
+2026-12-04 20:15:31.314 INFO   [32F09A\810E21] Auto-routing pass #7 on board '97bafbd72865ce82358a7fcef1326ef7' was completed in 2.52 seconds with score 550.00 (162 unrouted and 55 violations), using 26.63 CPU seconds and the job allocated 26.26 GB of memory so far.
+2026-12-04 20:15:34.335 INFO   [32F09A\810E21] Auto-routing pass #8 on board '0cc31c7b218617deeaf63eb9cf0ebd7a' was completed in 2.98 seconds with score 555.56 (160 unrouted and 55 violations), using 29.61 CPU seconds and the job allocated 29.44 GB of memory so far.
+2026-12-04 20:15:36.872 INFO   [32F09A\810E21] Auto-routing pass #9 on board '164fcab3c659211bfdd9c7d70bff743d' was completed in 2.50 seconds with score 550.00 (162 unrouted and 55 violations), using 31.63 CPU seconds and the job allocated 31.78 GB of memory so far.
+2026-12-04 20:15:39.292 INFO   [32F09A\810E21] Auto-routing pass #10 on board 'bfb99dee4c65181cebd8a29964ebdebb' was completed in 2.39 seconds with score 555.56 (160 unrouted and 55 violations), using 33.59 CPU seconds and the job allocated 34.17 GB of memory so far.
+2026-12-04 20:15:40.906 INFO   [32F09A\810E21] Auto-routing pass #11 on board 'fdd084e50e20c51cffaa774ab36fc67f' was completed in 1.58 seconds with score 555.56 (160 unrouted and 55 violations), using 35.63 CPU seconds and the job allocated 36.47 GB of memory so far.
+2026-12-04 20:15:42.941 INFO   [32F09A\810E21] Auto-routing pass #12 on board 'b50ebb7299f9a8c91c7ad159edc0eddf' was completed in 2.00 seconds with score 558.33 (159 unrouted and 55 violations), using 37.63 CPU seconds and the job allocated 38.80 GB of memory so far.
+2026-12-04 20:15:44.430 INFO   [32F09A\810E21] Auto-routing pass #13 on board 'e36f6fb29faaa8d29fcc16392fda1ea1' was completed in 1.45 seconds with score 555.56 (160 unrouted and 55 violations), using 39.59 CPU seconds and the job allocated 41.05 GB of memory so far.
+2026-12-04 20:15:46.471 INFO   [32F09A\810E21] Auto-routing pass #14 on board 'e0633d699719fb03176999f3e54d4890' was completed in 2.00 seconds with score 558.33 (159 unrouted and 55 violations), using 41.61 CPU seconds and the job allocated 43.37 GB of memory so far.
+2026-12-04 20:15:47.928 INFO   [32F09A\810E21] Auto-routing pass #15 on board '719308865cd45dbed43d086469908dfb' was completed in 1.42 seconds with score 555.56 (160 unrouted and 55 violations), using 42.56 CPU seconds and the job allocated 44.53 GB of memory so far.
+2026-12-04 20:15:49.945 INFO   [32F09A\810E21] Auto-routing pass #16 on board 'e589f93e203e3f137d61175cfefc2a25' was completed in 1.98 seconds with score 558.33 (159 unrouted and 55 violations), using 44.56 CPU seconds and the job allocated 46.88 GB of memory so far.
+2026-12-04 20:15:51.416 INFO   [32F09A\810E21] Auto-routing pass #17 on board '755475bcc3887491bfe08c195dee0a14' was completed in 1.44 seconds with score 555.56 (160 unrouted and 55 violations), using 45.55 CPU seconds and the job allocated 47.98 GB of memory so far.
+2026-12-04 20:15:53.801 INFO   [32F09A\810E21] Auto-routing pass #18 on board 'f85af9b83974dace7534917317cecccc' was completed in 2.34 seconds with score 558.33 (159 unrouted and 55 violations), using 48.55 CPU seconds and the job allocated 51.10 GB of memory so far.
+2026-12-04 20:15:55.616 INFO   [32F09A\810E21] Auto-routing pass #19 on board 'c15b4baf75b972b9e9c6aec1c54a4d80' was completed in 1.77 seconds with score 555.56 (160 unrouted and 55 violations), using 50.56 CPU seconds and the job allocated 52.97 GB of memory so far.
+2026-12-04 20:15:58.090 INFO   [32F09A\810E21] Auto-routing pass #20 on board 'ea4c1521a489e55c5a37cf27fc931717' was completed in 2.43 seconds with score 558.33 (159 unrouted and 55 violations), using 52.53 CPU seconds and the job allocated 54.92 GB of memory so far.
+2026-12-04 20:15:59.906 INFO   [32F09A\810E21] Auto-routing pass #21 on board '74d06c03ba578f4d82b70c02fd592abb' was completed in 1.77 seconds with score 555.56 (160 unrouted and 55 violations), using 54.53 CPU seconds and the job allocated 56.71 GB of memory so far.
+2026-12-04 20:16:02.345 INFO   [32F09A\810E21] Auto-routing pass #22 on board '6726d574c4ead2220dbe44e5e22e2ab2' was completed in 2.40 seconds with score 558.33 (159 unrouted and 55 violations), using 56.48 CPU seconds and the job allocated 58.63 GB of memory so far.
+2026-12-04 20:16:02.360 INFO   [32F09A\810E21] The router's score (558.33) has not improved by more than 0.5 points in the last 10 passes (159 items still unconnected). Stopping the auto-router.
+The following connections could not be routed -- please review your design (e.g. check pad clearances, trace width rules, and available routing space):
+  Net 'GND' (155 unrouted connections):
+    - J2-2  ->  J2-2@1
+    - J2-2@2  ->  J2-2@3
+    - J3-2  ->  J3-2@1
+    - J3-2@3  ->  J3-2@2
+    - J4-2@1  ->  J4-2
+    - J4-2@3  ->  J4-2@2
+    - C33-2  ->  C34-2
+    - C40-2  ->  C39-2
+    - C31-2  ->  C32-2
+    - C28-2  ->  R18-2
+    - C34-2  ->  C36-2
+    - C29-2  ->  C34-2
+    - C35-2  ->  C33-2
+    - C18-2  ->  R2-2
+    - C27-2  ->  C25-2
+    - C25-2  ->  R10-2
+    - C4-2  ->  C5-2
+    - C7-2  ->  C6-2
+    - C68-2  ->  C69-2
+    - C70-2  ->  C71-2
+    - C62-2  ->  C63-2
+    - C63-2  ->  U16-3
+    - C30-2  ->  C31-2
+    - R39-2  ->  R41-2
+    - Y1-4  ->  C67-2
+    - U13-5  ->  R35-2
+    - R23-2  ->  R25-2
+    - U14-11  ->  R37-2
+    - C51-2  ->  R43-2
+    - SW2-S2  ->  C73-2
+    - R43-2  ->  R41-2
+    - TP5-2  ->  R46-2
+    - C55-2  ->  C57-2
+    - TP3-2  ->  TP4-2
+    - C42-2  ->  U6-3
+    - TP3-2  ->  C30-2
+    - R48-2  ->  TP5-2
+    - Y1-4  ->  Y1-2
+    - C57-2  ->  C56-2
+    - R25-2  ->  C28-2
+    - C8-2  ->  U2-1
+    - C41-2  ->  U6-3
+    - R50-2  ->  TP4-2
+    - C32-2  ->  C37-2
+    - C46-2  ->  C47-2
+    - R17-2  ->  TP1-2
+    - R47-2  ->  TP3-2
+    - R37-2  ->  R46-2
+    - C74-2  ->  C73-2
+    - J3-2@1  ->  H1-1@8
+    - C43-2  ->  C44-2
+    - C48-2  ->  C44-2
+    - C40-2  ->  TP1-2
+    - D5-1  ->  C17-1
+    - C40-2  ->  C33-2
+    - C51-2  ->  C54-2
+    - C50-2  ->  U10-3
+    - J3-2@2  ->  U12-5
+    - C21-1  ->  C16-1
+    - Y1-2  ->  U18-8
+    - C66-2  ->  Y1-2
+    - TP2-2  ->  C36-2
+    - U14-19  ->  C54-2
+    - C54-2  ->  C50-2
+    - R57-2  ->  R48-2
+    - J7-1  ->  C71-2
+    - R32-2  ->  D6-1
+    - C55-2  ->  C54-2
+    - R18-2  ->  C40-2
+    - R23-2  ->  TP3-2
+    - U14-11  ->  R39-2
+    - R47-2  ->  R48-2
+    - C27-2  ->  C66-2
+    - U16-3  ->  C64-2
+    - C68-2  ->  U18-19
+    - U16-3  ->  C65-2
+    - C11-2  ->  U3-1
+    - R45-2  ->  R37-2
+    - U15-5  ->  C61-2
+    - C61-2  ->  R57-2
+    - C62-2  ->  U15-5
+    - R17-2  ->  R15-2
+    - R32-2  ->  U10-3
+    - C65-2  ->  U17-4
+    - C3-2  ->  U1-2
+    - U17-4  ->  TP6-2
+    - C67-2  ->  TP8-2
+    - U13-5  ->  R45-2
+    - J2-2@1  ->  R15-2
+    - C37-2  ->  R52-2
+    - C12-2  ->  C13-2
+    - R55-2  ->  R57-2
+    - C26-2  ->  C27-2
+    - C51-2  ->  U12-5
+    - C9-2  ->  C10-2
+    - TP2-2  ->  C47-2
+    - J1-2  ->  J1-3
+    - TP10-2  ->  C56-2
+    - R29-2  ->  C50-2
+    - C1-2  ->  C2-2
+    - C61-2  ->  U11-5
+    - LED1-1  ->  LED2-1
+    - LED2-1  ->  LED3-1
+    - U5-1  ->  C23-1
+    - U1-2  ->  C4-2
+    - C44-2  ->  U7-7
+    - C24-2  ->  C22-1
+    - U5-1  ->  C24-2
+    - C53-2  ->  U13-5
+    - U7-7  ->  U6-3
+    - C74-2  ->  C70-2
+    - C53-2  ->  J4-2
+    - TP7-2  ->  C3-2
+    - R35-2  ->  TP9-2
+    - C4-2  ->  C6-2
+    - R29-2  ->  J3-2@1
+    - U3-1  ->  R52-2
+    - LED3-1  ->  LED4-2
+    - C42-2  ->  TP12-2
+    - C2-2  ->  D2-2
+    - SW1-2@1  ->  SW1-2
+    - TP14-2  ->  TP13-2
+    - TP15-2  ->  TP14-2
+    - TP16-2  ->  TP15-2
+    - TP17-2  ->  TP16-2
+    - TP17-2  ->  TP18-2
+    - H2-1@2  ->  J1-3
+    - C10-2  ->  R10-2
+    - C12-2  ->  TP6-2
+    - C23-1  ->  TP6-2
+    - J2-2@3  ->  J2-2@1
+    - J4-2@2  ->  J4-2
+    - U5-1  ->  TP7-2
+    - U7-7  ->  TP11-2
+    - C72-2  ->  U18-19
+    - C21-1  ->  U2-1
+    - C71-2  ->  H4-1@3
+    - U18-19  ->  U18-8
+    - C16-1  ->  C17-1
+    - C21-1  ->  C20-1
+    - TP16-2  ->  LED2-1
+    - C16-1  ->  C9-2
+    - C20-1  ->  C23-1
+    - C47-2  ->  C48-2
+    - C2-2  ->  C7-2
+    - SW2-S2  ->  C72-2
+    - SW2-C  ->  C72-2
+    - J6-1  ->  J5-3
+    - H3-1@6  ->  TP13-2
+    - L1-2  ->  C18-2
+    - R2-2  ->  J1-2
+    - R2-2  ->  D2-2
+    - SW1-2  ->  C69-2
+    - J7-1  ->  J6-1
+    - TP18-2  ->  TP8-2
+  Net '+3V3RF' (3 unrouted connections):
+    - U14-20  ->  U14-18
+    - U9-21  ->  U9-18
+    - R21-2  ->  via
+  Net 'VTH' (1 unrouted connection):
+    - C40-1  ->  U9-8
+2026-12-04 20:16:02.415 INFO   [32F09A\810E21] Routing fallback: the default configuration stopped at stagnation with 159 unrouted, 0 new violations (55 total), score 558.33; trying 1 alternative strategy.
+2026-12-04 20:16:02.499 INFO   [32F09A\810E21] Pipeline thread limits: autorouter pass is single-threaded, optimizer.max_threads=6.
+2026-12-04 20:16:02.527 INFO   [32F09A\810E21] Auto-routing stage started on board 'f73d4987ec8a83b904a889f670609181' with baseline score 72.22 for 428 unrouted items.
+2026-12-04 20:16:03.253 INFO   Necked retry routed net '+5VA' at 150.0 um trace width.
+2026-12-04 20:16:03.706 INFO   Necked retry routed net 'VTH' at 150.0 um trace width.
+2026-12-04 20:16:04.517 INFO   Necked retry routed net '+3V3RF' at 150.0 um trace width.
+2026-12-04 20:16:05.318 INFO   Necked retry routed net 'VIN_SW' at 150.0 um trace width.
+2026-12-04 20:16:06.176 INFO   [32F09A\810E21] Auto-routing pass #1 [continue-auto-neck] on board 'f73d4987ec8a83b904a889f670609181' was completed in 3.63 seconds with score 500.00 (180 unrouted and 55 violations), using 60.41 CPU seconds and the job allocated 62.94 GB of memory so far.
+2026-12-04 20:16:07.086 INFO   Necked retry routed net 'SW_N' at 150.0 um trace width.
+2026-12-04 20:16:07.317 INFO   [32F09A\810E21] Auto-routing pass #2 [continue-auto-neck] on board '14e261eb581f0089fd2107c67b955225' was completed in 1.10 seconds with score 544.44 (164 unrouted and 55 violations), using 61.41 CPU seconds and the job allocated 64.15 GB of memory so far.
+2026-12-04 20:16:08.338 INFO   Necked retry routed net 'CMP_N' at 150.0 um trace width.
+2026-12-04 20:16:08.381 INFO   [32F09A\810E21] Auto-routing pass #3 [continue-auto-neck] on board 'ca3fb7108d140a7e9aed5d5721d8c931' was completed in 1.04 seconds with score 558.33 (159 unrouted and 55 violations), using 62.42 CPU seconds and the job allocated 65.38 GB of memory so far.
+2026-12-04 20:16:08.573 INFO   [32F09A\810E21] Auto-routing pass #4 [continue-auto-neck] on board '42a23b42fb97c1376993327679c2a894' was completed in 0.15 seconds with score 566.67 (156 unrouted and 55 violations), using 62.42 CPU seconds and the job allocated 65.38 GB of memory so far.
+2026-12-04 20:16:08.636 INFO   [32F09A\810E21] Auto-routing pass #5 [continue-auto-neck] on board 'a103fc640b769e20d6f5043598ff1e71' was completed in 0.04 seconds with score 563.89 (157 unrouted and 55 violations), using 62.42 CPU seconds and the job allocated 65.38 GB of memory so far.
+2026-12-04 20:16:08.710 INFO   [32F09A\810E21] Auto-routing pass #6 [continue-auto-neck] on board 'a356dc3d23a24247fdf1ca72e68d3c0b' was completed in 0.05 seconds with score 563.89 (157 unrouted and 55 violations), using 63.44 CPU seconds and the job allocated 66.51 GB of memory so far.
+2026-12-04 20:16:08.768 INFO   [32F09A\810E21] Auto-routing pass #7 [continue-auto-neck] on board 'a356dc3d23a24247fdf1ca72e68d3c0b' was completed in 0.04 seconds with score 563.89 (157 unrouted and 55 violations), using 63.44 CPU seconds and the job allocated 66.51 GB of memory so far.
+2026-12-04 20:16:08.832 INFO   [32F09A\810E21] Auto-routing pass #8 [continue-auto-neck] on board 'a356dc3d23a24247fdf1ca72e68d3c0b' was completed in 0.05 seconds with score 563.89 (157 unrouted and 55 violations), using 63.44 CPU seconds and the job allocated 66.51 GB of memory so far.
+2026-12-04 20:16:08.902 INFO   [32F09A\810E21] Auto-routing pass #9 [continue-auto-neck] on board 'a356dc3d23a24247fdf1ca72e68d3c0b' was completed in 0.05 seconds with score 563.89 (157 unrouted and 55 violations), using 63.44 CPU seconds and the job allocated 66.51 GB of memory so far.
+2026-12-04 20:16:08.960 INFO   [32F09A\810E21] Auto-routing pass #10 [continue-auto-neck] on board 'a356dc3d23a24247fdf1ca72e68d3c0b' was completed in 0.04 seconds with score 563.89 (157 unrouted and 55 violations), using 63.44 CPU seconds and the job allocated 66.51 GB of memory so far.
+2026-12-04 20:16:09.011 INFO   [32F09A\810E21] Auto-routing pass #11 [continue-auto-neck] on board 'a356dc3d23a24247fdf1ca72e68d3c0b' was completed in 0.04 seconds with score 563.89 (157 unrouted and 55 violations), using 63.44 CPU seconds and the job allocated 66.51 GB of memory so far.
+2026-12-04 20:16:09.066 INFO   [32F09A\810E21] Auto-routing pass #12 [continue-auto-neck] on board 'a356dc3d23a24247fdf1ca72e68d3c0b' was completed in 0.04 seconds with score 563.89 (157 unrouted and 55 violations), using 63.44 CPU seconds and the job allocated 66.51 GB of memory so far.
+2026-12-04 20:16:09.122 INFO   [32F09A\810E21] Auto-routing pass #13 [continue-auto-neck] on board 'a356dc3d23a24247fdf1ca72e68d3c0b' was completed in 0.04 seconds with score 563.89 (157 unrouted and 55 violations), using 63.44 CPU seconds and the job allocated 66.51 GB of memory so far.
+2026-12-04 20:16:09.179 INFO   [32F09A\810E21] Auto-routing pass #14 [continue-auto-neck] on board 'a356dc3d23a24247fdf1ca72e68d3c0b' was completed in 0.04 seconds with score 563.89 (157 unrouted and 55 violations), using 63.44 CPU seconds and the job allocated 66.51 GB of memory so far.
+2026-12-04 20:16:09.226 INFO   [32F09A\810E21] Auto-routing pass #15 [continue-auto-neck] on board 'a356dc3d23a24247fdf1ca72e68d3c0b' was completed in 0.03 seconds with score 563.89 (157 unrouted and 55 violations), using 63.44 CPU seconds and the job allocated 66.51 GB of memory so far.
+2026-12-04 20:16:09.272 INFO   [32F09A\810E21] Auto-routing pass #16 [continue-auto-neck] on board 'a356dc3d23a24247fdf1ca72e68d3c0b' was completed in 0.03 seconds with score 563.89 (157 unrouted and 55 violations), using 63.44 CPU seconds and the job allocated 66.51 GB of memory so far.
+2026-12-04 20:16:09.326 INFO   [32F09A\810E21] Auto-routing pass #17 [continue-auto-neck] on board 'a356dc3d23a24247fdf1ca72e68d3c0b' was completed in 0.04 seconds with score 563.89 (157 unrouted and 55 violations), using 63.44 CPU seconds and the job allocated 66.51 GB of memory so far.
+2026-12-04 20:16:09.371 INFO   [32F09A\810E21] Auto-routing pass #18 [continue-auto-neck] on board 'a356dc3d23a24247fdf1ca72e68d3c0b' was completed in 0.03 seconds with score 563.89 (157 unrouted and 55 violations), using 63.44 CPU seconds and the job allocated 66.51 GB of memory so far.
+2026-12-04 20:16:09.382 INFO   [32F09A\810E21] The router's score (563.89) has not improved by more than 0.5 points in the last 10 passes (157 items still unconnected). Stopping the auto-router.
+The following connections could not be routed -- please review your design (e.g. check pad clearances, trace width rules, and available routing space):
+  Net '-5V' (2 unrouted connections):
+    - C33-1  ->  C34-1
+    - C34-1  ->  conductionarea
+  Net 'GND' (155 unrouted connections):
+    - J2-2  ->  J2-2@1
+    - J2-2@2  ->  J2-2@3
+    - J3-2  ->  J3-2@1
+    - J3-2@3  ->  J3-2@2
+    - J4-2@1  ->  J4-2
+    - J4-2@3  ->  J4-2@2
+    - C33-2  ->  C34-2
+    - C40-2  ->  C39-2
+    - C31-2  ->  C32-2
+    - C28-2  ->  R18-2
+    - C34-2  ->  C36-2
+    - C29-2  ->  C34-2
+    - C35-2  ->  C33-2
+    - C18-2  ->  R2-2
+    - C27-2  ->  C25-2
+    - C25-2  ->  R10-2
+    - C4-2  ->  C5-2
+    - C7-2  ->  C6-2
+    - C68-2  ->  C69-2
+    - C70-2  ->  C71-2
+    - C62-2  ->  C63-2
+    - C63-2  ->  U16-3
+    - C30-2  ->  C31-2
+    - R39-2  ->  R41-2
+    - Y1-4  ->  C67-2
+    - U13-5  ->  R35-2
+    - R23-2  ->  R25-2
+    - U14-11  ->  R37-2
+    - C51-2  ->  R43-2
+    - SW2-S2  ->  C73-2
+    - R43-2  ->  R41-2
+    - TP5-2  ->  R46-2
+    - C55-2  ->  C57-2
+    - TP3-2  ->  TP4-2
+    - C42-2  ->  U6-3
+    - TP3-2  ->  C30-2
+    - R48-2  ->  TP5-2
+    - Y1-4  ->  Y1-2
+    - C57-2  ->  C56-2
+    - R25-2  ->  C28-2
+    - C8-2  ->  U2-1
+    - C41-2  ->  U6-3
+    - R50-2  ->  TP4-2
+    - C32-2  ->  C37-2
+    - C46-2  ->  C47-2
+    - R17-2  ->  TP1-2
+    - R47-2  ->  TP3-2
+    - R37-2  ->  R46-2
+    - C74-2  ->  C73-2
+    - J3-2@1  ->  H1-1@8
+    - C43-2  ->  C44-2
+    - C48-2  ->  C44-2
+    - C40-2  ->  TP1-2
+    - D5-1  ->  C17-1
+    - C40-2  ->  C33-2
+    - C51-2  ->  C54-2
+    - C50-2  ->  U10-3
+    - J3-2@2  ->  U12-5
+    - C21-1  ->  C16-1
+    - Y1-2  ->  U18-8
+    - C66-2  ->  Y1-2
+    - TP2-2  ->  C36-2
+    - U14-19  ->  C54-2
+    - C54-2  ->  C50-2
+    - R57-2  ->  R48-2
+    - J7-1  ->  C71-2
+    - R32-2  ->  D6-1
+    - C55-2  ->  C54-2
+    - R18-2  ->  C40-2
+    - R23-2  ->  TP3-2
+    - U14-11  ->  R39-2
+    - R47-2  ->  R48-2
+    - C27-2  ->  C66-2
+    - U16-3  ->  C64-2
+    - C68-2  ->  U18-19
+    - U16-3  ->  C65-2
+    - C11-2  ->  U3-1
+    - R45-2  ->  R37-2
+    - U15-5  ->  C61-2
+    - C61-2  ->  R57-2
+    - C62-2  ->  U15-5
+    - R17-2  ->  R15-2
+    - R32-2  ->  U10-3
+    - C65-2  ->  U17-4
+    - C3-2  ->  U1-2
+    - U17-4  ->  TP6-2
+    - C67-2  ->  TP8-2
+    - U13-5  ->  R45-2
+    - J2-2@1  ->  R15-2
+    - C37-2  ->  R52-2
+    - C12-2  ->  C13-2
+    - R55-2  ->  R57-2
+    - C26-2  ->  C27-2
+    - C51-2  ->  U12-5
+    - C9-2  ->  C10-2
+    - TP2-2  ->  C47-2
+    - J1-2  ->  J1-3
+    - TP10-2  ->  C56-2
+    - R29-2  ->  C50-2
+    - C1-2  ->  C2-2
+    - C61-2  ->  U11-5
+    - LED1-1  ->  LED2-1
+    - LED2-1  ->  LED3-1
+    - U5-1  ->  C23-1
+    - U1-2  ->  C4-2
+    - C44-2  ->  U7-7
+    - C24-2  ->  C22-1
+    - U5-1  ->  C24-2
+    - C53-2  ->  U13-5
+    - U7-7  ->  U6-3
+    - C74-2  ->  C70-2
+    - C53-2  ->  J4-2
+    - TP7-2  ->  C3-2
+    - R35-2  ->  TP9-2
+    - C4-2  ->  C6-2
+    - R29-2  ->  J3-2@1
+    - U3-1  ->  R52-2
+    - LED3-1  ->  LED4-2
+    - C42-2  ->  TP12-2
+    - C2-2  ->  D2-2
+    - SW1-2@1  ->  SW1-2
+    - TP14-2  ->  TP13-2
+    - TP15-2  ->  TP14-2
+    - TP16-2  ->  TP15-2
+    - TP17-2  ->  TP16-2
+    - TP17-2  ->  TP18-2
+    - H2-1@2  ->  J1-3
+    - C10-2  ->  R10-2
+    - C12-2  ->  TP6-2
+    - C23-1  ->  TP6-2
+    - J2-2@3  ->  J2-2@1
+    - J4-2@2  ->  J4-2
+    - U5-1  ->  TP7-2
+    - U7-7  ->  TP11-2
+    - C72-2  ->  U18-19
+    - C21-1  ->  U2-1
+    - C71-2  ->  H4-1@3
+    - U18-19  ->  U18-8
+    - C16-1  ->  C17-1
+    - C21-1  ->  C20-1
+    - TP16-2  ->  LED2-1
+    - C16-1  ->  C9-2
+    - C20-1  ->  C23-1
+    - C47-2  ->  C48-2
+    - C2-2  ->  C7-2
+    - SW2-S2  ->  C72-2
+    - SW2-C  ->  C72-2
+    - J6-1  ->  J5-3
+    - H3-1@6  ->  TP13-2
+    - L1-2  ->  C18-2
+    - R2-2  ->  J1-2
+    - R2-2  ->  D2-2
+    - SW1-2  ->  C69-2
+    - J7-1  ->  J6-1
+    - TP18-2  ->  TP8-2
+2026-12-04 20:16:09.496 INFO   [32F09A\810E21] Start necked: 89 connection(s) of nets that needed the neck before routed at the neck width without a class-width search, 22 did not route.
+2026-12-04 20:16:09.541 INFO   [32F09A\810E21] Routing fallback 'continue-auto-neck': 156 unrouted, 0 new violations (55 total), score 566.67 after stagnation.
+2026-12-04 20:16:09.545 INFO   [32F09A\810E21] Routing fallback chose 'continue-auto-neck': 156 unrouted, 0 new violations (55 total), score 566.67.
+2026-12-04 20:16:09.545 WARN   [32F09A\810E21] Fallback auto-neckdown (neck_width_um=150.0) was used because routing remained incomplete with no explicit neck_width_um configured.
+2026-12-04 20:16:09.562 INFO   [32F09A\810E21] Auto-routing stage completed: started with 428 unrouted nets, completed in 7.05 seconds, final score: 566.67 (156 unrouted and 55 violations), using 63.44 total CPU seconds, 66.51 GB total allocated, and 453.9 MB peak heap usage.
+2026-12-04 20:16:09.655 INFO   [32F09A\810E21] Optimization stage started on board 'a103fc640b769e20d6f5043598ff1e71'. Baseline router score: 566.67, optimizer score: 600.25, incomplete connections: 156, clearance violations: 55.
+2026-12-04 20:16:09.656 INFO   [32F09A\810E21] Optimizer improvement threshold appears to be specified as a fraction (0.0100). Auto-scaling to percentage (1.00%).
+2026-12-04 20:16:10.532 INFO   [32F09A\810E21] Stopping optimization pass #1 early after 12 consecutive items could not be improved.
+2026-12-04 20:16:10.786 INFO   [32F09A\810E21] Optimizer pass #1 on board 'ed3ff22c4845246cbbc91e444639c7f7' was completed in 1.01 seconds with the score of 598.99 (155 unrouted and 55 violations).
+2026-12-04 20:16:10.806 INFO   [32F09A\810E21] Optimizer pass #1 candidate rejected: OPTIMIZER_SCORE_NOT_IMPROVED. Restoring incumbent (optimizer score 600.25, incomplete connections: 156, clearance violations: 55).
+2026-12-04 20:16:10.897 INFO   [32F09A\810E21] Optimizer pass #1: optimizer score 600.25 -> 598.99 (REGRESSED, -0.2096%), router score: 569.44, incomplete connections: 155, clearance violations: 55.
+2026-12-04 20:16:26.539 INFO   [32F09A\810E21] Optimizer pass #2 on board 'bef9107c003870cf24d337014c6f714d' was completed in 15.52 seconds with the score of 602.77 (155 unrouted and 55 violations).
+2026-12-04 20:16:26.599 INFO   [32F09A\810E21] Optimizer pass #2: optimizer score 600.25 -> 602.77 (IMPROVED, 0.4193%), router score: 569.44, incomplete connections: 155, clearance violations: 55.
+2026-12-04 20:16:26.599 INFO   [32F09A\810E21] Stopping optimizer because the improvement in this pass (0.4193%) is below the threshold (1.00%).
+2026-12-04 20:16:26.644 INFO   [32F09A\810E21] Step slide: 0 of 0 tried moves kept in 0 passes, trace length 3610.80 -> 3610.80 mm, bends 406 -> 406, vias 234 -> 234, incomplete connections 155 -> 155, clearance violations 55 -> 55, in 0.03 seconds using 0.03 CPU seconds.
+2026-12-04 20:16:26.663 INFO   [32F09A\810E21] Optimization stage completed:. Baseline router score: 566.67, baseline optimizer score: 600.25, final router score: 569.44, final optimizer score: 602.77, completed in 16.99 seconds, using 88.91 total CPU seconds, 112.18 GB total allocated, and 1072.2 MB peak heap usage.
+2026-12-04 20:16:26.674 INFO   [32F09A\810E21] Job '32F09A\810E21' finished with state: COMPLETED (elapsed: 1 minute 22.64 seconds, finished at UTC: 2026-12-04T17:16:26.673109900Z).
+2026-12-04 20:16:26.719 INFO   Saving output file 'D:\CODE-PROJECTS\sampling_osiloskop\export\pcb\ETS-2G.ses' (SES)...
+2026-12-04 20:16:26.720 INFO   Successfully saved output file 'D:\CODE-PROJECTS\sampling_osiloskop\export\pcb\ETS-2G.ses' (81980 bytes).

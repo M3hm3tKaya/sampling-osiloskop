@@ -1,0 +1,285 @@
+2026-12-04 19:13:14.795 INFO   Freerouting v2.1.0 (build-date: 2025-04-12)
+2026-12-04 19:13:14.862 WARN   No default constructor found for field: currentLocale
+2026-12-04 19:13:14.863 INFO   Settings were loaded from freerouting.json
+2026-12-04 19:13:14.866 WARN   GUI is disabled and you don't have a console available, so the only feedback from Freerouting is in the log.
+2026-12-04 19:13:16.341 WARN   Non-ansi character 'Ω' found at position 2004 just after 'R37'.
+2026-12-04 19:13:16.342 WARN   Non-ansi character 'Ω' found at position 2059 just after 'R38'.
+2026-12-04 19:13:16.342 WARN   Non-ansi character 'Ω' found at position 2109 just after 'R43'.
+2026-12-04 19:13:16.342 WARN   Non-ansi character 'Ω' found at position 2160 just after 'R36'.
+2026-12-04 19:13:16.344 WARN   Non-ansi character 'Ω' found at position 2211 just after 'R40'.
+2026-12-04 19:13:16.344 WARN   Non-ansi character 'Ω' found at position 2322 just after 'R39'.
+2026-12-04 19:13:16.344 WARN   Non-ansi character 'Ω' found at position 2422 just after 'R41'.
+2026-12-04 19:13:16.345 WARN   Non-ansi character 'Ω' found at position 2473 just after 'R42'.
+2026-12-04 19:13:16.346 WARN   Non-ansi character 'Ω' found at position 3543 just after 'R65'.
+2026-12-04 19:13:16.346 WARN   Non-ansi character 'Ω' found at position 3982 just after 'R63'.
+2026-12-04 19:13:16.347 WARN   Non-ansi character 'Ω' found at position 4222 just after 'R47'.
+2026-12-04 19:13:16.347 WARN   Non-ansi character 'Ω' found at position 4275 just after 'R52'.
+2026-12-04 19:13:16.348 WARN   Non-ansi character 'Ω' found at position 4325 just after 'R56'.
+2026-12-04 19:13:16.348 WARN   Non-ansi character 'Ω' found at position 4375 just after 'R58'.
+2026-12-04 19:13:16.349 WARN   Non-ansi character 'Ω' found at position 4425 just after 'R49'.
+2026-12-04 19:13:16.349 WARN   Non-ansi character 'Ω' found at position 4475 just after 'R46'.
+2026-12-04 19:13:16.350 WARN   Non-ansi character 'Ω' found at position 4524 just after 'R23'.
+2026-12-04 19:13:16.350 WARN   Non-ansi character 'Ω' found at position 4574 just after 'R61'.
+2026-12-04 19:13:16.350 WARN   Non-ansi character 'Ω' found at position 4623 just after 'R57'.
+2026-12-04 19:13:16.352 WARN   Non-ansi character 'Ω' found at position 4673 just after 'R54'.
+2026-12-04 19:13:16.352 WARN   Non-ansi character 'Ω' found at position 4724 just after 'R34'.
+2026-12-04 19:13:16.352 WARN   Non-ansi character 'Ω' found at position 4773 just after 'R53'.
+2026-12-04 19:13:16.352 WARN   Non-ansi character 'Ω' found at position 4823 just after 'R51'.
+2026-12-04 19:13:16.353 WARN   Non-ansi character 'Ω' found at position 4872 just after 'R59'.
+2026-12-04 19:13:16.353 WARN   Non-ansi character 'Ω' found at position 4921 just after 'R50'.
+2026-12-04 19:13:16.354 WARN   Non-ansi character 'Ω' found at position 4970 just after 'R33'.
+2026-12-04 19:13:16.354 WARN   Non-ansi character 'Ω' found at position 5020 just after 'R22'.
+2026-12-04 19:13:16.355 WARN   Non-ansi character 'Ω' found at position 5070 just after 'R60'.
+2026-12-04 19:13:16.355 WARN   Non-ansi character 'Ω' found at position 5125 just after 'R48'.
+2026-12-04 19:13:16.356 WARN   Non-ansi character 'Ω' found at position 5174 just after 'R55'.
+2026-12-04 19:13:16.357 WARN   Non-ansi character 'Ω' found at position 11132 just after 'R30'.
+2026-12-04 19:13:16.357 WARN   Non-ansi character 'Ω' found at position 14398 just after 'FB1'.
+2026-12-04 19:13:16.358 WARN   Non-ansi character 'Ω' found at position 14606 just after 'R25'.
+2026-12-04 19:13:16.358 WARN   Non-ansi character 'Ω' found at position 14658 just after 'R24'.
+2026-12-04 19:13:16.488 INFO   [C58B7B\CA3120] Job 'C58B7B\CA3120' started at 2026-12-04T16:13:16.488479600Z
+2026-12-04 19:13:16.568 INFO   New version available: v2.6.0
+2026-12-04 19:13:39.777 INFO   [C58B7B\CA3120] Auto-router pass #1 on board '84950ccac9c2ad4e886b296d4a9bbdc7' was completed in 23,14 seconds with the score of 830,73 (194 unrouted), using 271,80 CPU seconds and 24283 MB memory.
+2026-12-04 19:13:49.103 INFO   [C58B7B\CA3120] Auto-router pass #2 on board '8f706feb01c8334c28cdbd8580fdb61e' was completed in 9,27 seconds with the score of 850,84 (175 unrouted), using 521,30 CPU seconds and 34012 MB memory.
+2026-12-04 19:13:57.464 INFO   [C58B7B\CA3120] Auto-router pass #3 on board '8ec6c1c7f4d73ae97ce789b53a6358f5' was completed in 8,31 seconds with the score of 850,39 (175 unrouted), using 811,31 CPU seconds and 42642 MB memory.
+2026-12-04 19:14:17.085 INFO   [C58B7B\CA3120] Auto-router pass #4 on board '90b9c0e56043ff493c911f250ce154c4' was completed in 19,57 seconds with the score of 893,64 (132 unrouted), using 1813,41 CPU seconds and 61980 MB memory.
+2026-12-04 19:14:24.138 INFO   [C58B7B\CA3120] Auto-router pass #5 on board '4dd4f907c449e21b047c509a7275920b' was completed in 7,00 seconds with the score of 893,64 (132 unrouted), using 2258,03 CPU seconds and 69157 MB memory.
+2026-12-04 19:14:31.079 INFO   [C58B7B\CA3120] Auto-router pass #6 on board '207b0bc05504f05eb00f7182ad0d6c16' was completed in 6,89 seconds with the score of 894,58 (131 unrouted), using 2677,81 CPU seconds and 75296 MB memory.
+2026-12-04 19:14:37.967 INFO   [C58B7B\CA3120] Auto-router pass #7 on board '4e288a36a4b263011b55656999d1938f' was completed in 6,84 seconds with the score of 894,12 (131 unrouted), using 3212,31 CPU seconds and 82561 MB memory.
+2026-12-04 19:14:46.504 INFO   [C58B7B\CA3120] Restoring an earlier board that has the score of 894,58 (131 unrouted).
+2026-12-04 19:14:46.505 INFO   [C58B7B\CA3120] Auto-router pass #8 on board '391ed2ccf788f74ef951d3076e1b7c4f' was completed in 8,49 seconds with the score of 893,97 (131 unrouted), using 3971,34 CPU seconds and 91800 MB memory.
+2026-12-04 19:14:57.631 INFO   [C58B7B\CA3120] Auto-router pass #9 on board '4e288a36a4b263011b55656999d1938f' was completed in 11,11 seconds with the score of 946,87 (68 unrouted), using 5008,41 CPU seconds and 103725 MB memory.
+2026-12-04 19:15:02.411 INFO   [C58B7B\CA3120] Auto-router pass #10 on board '5497d68b7d58e2c1cfef443ced42b298' was completed in 4,73 seconds with the score of 948,08 (66 unrouted), using 5415,12 CPU seconds and 107966 MB memory.
+2026-12-04 19:15:06.898 INFO   [C58B7B\CA3120] Auto-router pass #11 on board 'f98dd0782ece33881fe05b7b7d09b693' was completed in 4,44 seconds with the score of 948,73 (65 unrouted), using 5945,80 CPU seconds and 113649 MB memory.
+2026-12-04 19:15:23.916 INFO   [C58B7B\CA3120] Auto-router pass #12 on board 'b49805fae6f1770c1ff2c57e9d3ed9d3' was completed in 16,97 seconds with the score of 957,75 (53 unrouted), using 7932,55 CPU seconds and 129553 MB memory.
+2026-12-04 19:15:28.582 INFO   [C58B7B\CA3120] Auto-router pass #13 on board 'ba44f3b2e524518b488c761dc9af101b' was completed in 4,62 seconds with the score of 957,83 (52 unrouted), using 8441,12 CPU seconds and 134052 MB memory.
+2026-12-04 19:15:32.347 INFO   [C58B7B\CA3120] Auto-router pass #14 on board '32e371ba2ecb6fd297665f2e8531a568' was completed in 3,71 seconds with the score of 958,40 (51 unrouted), using 8965,66 CPU seconds and 138755 MB memory.
+2026-12-04 19:15:35.798 INFO   [C58B7B\CA3120] Auto-router pass #15 on board '28bc8073cb5ad26fa9334a0fd98dc3b0' was completed in 3,40 seconds with the score of 958,40 (51 unrouted), using 9506,08 CPU seconds and 143413 MB memory.
+2026-12-04 19:15:40.570 INFO   [C58B7B\CA3120] Restoring an earlier board that has the score of 958,40 (51 unrouted).
+2026-12-04 19:15:40.571 INFO   [C58B7B\CA3120] Auto-router pass #16 on board 'f583e9e119ab5aa6ebad4377be60d1a2' was completed in 4,72 seconds with the score of 958,09 (51 unrouted), using 10062,58 CPU seconds and 147778 MB memory.
+2026-12-04 19:15:46.686 INFO   [C58B7B\CA3120] Auto-router pass #17 on board '28bc8073cb5ad26fa9334a0fd98dc3b0' was completed in 6,09 seconds with the score of 962,34 (46 unrouted), using 10926,94 CPU seconds and 154314 MB memory.
+2026-12-04 19:15:50.179 INFO   [C58B7B\CA3120] Auto-router pass #18 on board '93ae28ca5f42fe33642865880b551753' was completed in 3,44 seconds with the score of 960,83 (47 unrouted), using 11522,84 CPU seconds and 159082 MB memory.
+2026-12-04 19:15:53.681 INFO   [C58B7B\CA3120] Auto-router pass #19 on board '41755106edf00a593a52d81587c7ee94' was completed in 3,45 seconds with the score of 961,07 (47 unrouted), using 11980,16 CPU seconds and 162633 MB memory.
+2026-12-04 19:16:09.819 INFO   [C58B7B\CA3120] Auto-router pass #20 on board '5339b78500d72819d0dbc80d6bc810d4' was completed in 16,09 seconds with the score of 966,95 (38 unrouted), using 14568,06 CPU seconds and 178590 MB memory.
+2026-12-04 19:16:13.464 INFO   [C58B7B\CA3120] Auto-router pass #21 on board 'c36d74438beaa7bcd086c7341080b93b' was completed in 3,60 seconds with the score of 967,57 (37 unrouted), using 15254,55 CPU seconds and 182830 MB memory.
+2026-12-04 19:16:17.453 INFO   [C58B7B\CA3120] Auto-router pass #22 on board '3a195a34c871452d4d466b1286c0d84e' was completed in 3,95 seconds with the score of 967,98 (36 unrouted), using 15957,06 CPU seconds and 187151 MB memory.
+2026-12-04 19:16:20.218 INFO   [C58B7B\CA3120] Auto-router pass #23 on board '3b96ee37912c1c15e7d6b59246ae37c4' was completed in 2,72 seconds with the score of 967,74 (36 unrouted), using 16494,28 CPU seconds and 190617 MB memory.
+2026-12-04 19:16:25.237 INFO   [C58B7B\CA3120] Auto-router pass #24 on board '517f409f28cea69baae65c3721e131f9' was completed in 4,97 seconds with the score of 968,59 (35 unrouted), using 17409,47 CPU seconds and 196009 MB memory.
+2026-12-04 19:16:28.303 INFO   [C58B7B\CA3120] Auto-router pass #25 on board 'a7b1a89c712cc6a78483e21da91a6850' was completed in 3,02 seconds with the score of 968,66 (35 unrouted), using 17970,47 CPU seconds and 199323 MB memory.
+2026-12-04 19:16:31.371 INFO   [C58B7B\CA3120] Auto-router pass #26 on board 'f95eac951e36d09182a80bc461b7693f' was completed in 3,02 seconds with the score of 968,19 (36 unrouted), using 18540,17 CPU seconds and 202750 MB memory.
+2026-12-04 19:16:34.590 INFO   [C58B7B\CA3120] Auto-router pass #27 on board '91067c45d9d394df16ce8ac2cd83211a' was completed in 3,16 seconds with the score of 968,65 (35 unrouted), using 19118,78 CPU seconds and 206102 MB memory.
+2026-12-04 19:16:39.619 INFO   [C58B7B\CA3120] Restoring an earlier board that has the score of 968,66 (35 unrouted).
+2026-12-04 19:16:39.621 INFO   [C58B7B\CA3120] Auto-router pass #28 on board '827c9e179d55e6f6df9a6090f920ac14' was completed in 4,98 seconds with the score of 968,42 (35 unrouted), using 20103,17 CPU seconds and 211567 MB memory.
+2026-12-04 19:16:51.751 INFO   [C58B7B\CA3120] Auto-router pass #29 on board 'f95eac951e36d09182a80bc461b7693f' was completed in 12,11 seconds with the score of 970,31 (33 unrouted), using 22567,41 CPU seconds and 225365 MB memory.
+2026-12-04 19:16:55.932 INFO   [C58B7B\CA3120] Auto-router pass #30 on board '837fab3a9ceb0c9b24fa9c736f4eca08' was completed in 4,14 seconds with the score of 970,99 (31 unrouted), using 23420,81 CPU seconds and 229645 MB memory.
+2026-12-04 19:16:58.769 INFO   [C58B7B\CA3120] Auto-router pass #31 on board '3a1c2511d66f2369922e11c91cf31595' was completed in 2,79 seconds with the score of 970,92 (31 unrouted), using 24071,41 CPU seconds and 232991 MB memory.
+2026-12-04 19:17:17.018 INFO   [C58B7B\CA3120] Auto-router pass #32 on board 'fa788c5af1048361c5c2a26acf738a0f' was completed in 18,20 seconds with the score of 972,84 (28 unrouted), using 28163,09 CPU seconds and 252864 MB memory.
+2026-12-04 19:17:19.816 INFO   [C58B7B\CA3120] Auto-router pass #33 on board '01ad3cdc044e5229d82f07735010ca41' was completed in 2,74 seconds with the score of 972,88 (28 unrouted), using 28876,55 CPU seconds and 255983 MB memory.
+2026-12-04 19:17:22.567 INFO   [C58B7B\CA3120] Auto-router pass #34 on board '48bc1cd03748aae44019fcdc4875c4b7' was completed in 2,70 seconds with the score of 972,83 (28 unrouted), using 29357,22 CPU seconds and 258102 MB memory.
+2026-12-04 19:17:25.307 INFO   [C58B7B\CA3120] Auto-router pass #35 on board 'a592bb89b50b269c77d062c2bec9fa58' was completed in 2,69 seconds with the score of 972,83 (28 unrouted), using 30085,80 CPU seconds and 261361 MB memory.
+2026-12-04 19:17:32.021 INFO   [C58B7B\CA3120] Restoring an earlier board that has the score of 972,88 (28 unrouted).
+2026-12-04 19:17:32.022 INFO   [C58B7B\CA3120] Auto-router pass #36 on board 'aa35e424be2e5270aea167e36030a189' was completed in 6,67 seconds with the score of 972,68 (28 unrouted), using 31820,64 CPU seconds and 268570 MB memory.
+2026-12-04 19:17:39.769 INFO   [C58B7B\CA3120] Auto-router pass #37 on board '48bc1cd03748aae44019fcdc4875c4b7' was completed in 7,72 seconds with the score of 973,44 (27 unrouted), using 33604,27 CPU seconds and 276245 MB memory.
+2026-12-04 19:17:42.477 INFO   [C58B7B\CA3120] Auto-router pass #38 on board 'a69a263e885abde64344c09ce22b0e24' was completed in 2,65 seconds with the score of 973,56 (27 unrouted), using 34383,47 CPU seconds and 279283 MB memory.
+2026-12-04 19:17:44.956 INFO   [C58B7B\CA3120] Auto-router pass #39 on board 'e50222923f929cffd81d73c898d9184b' was completed in 2,43 seconds with the score of 973,66 (27 unrouted), using 35171,58 CPU seconds and 282751 MB memory.
+2026-12-04 19:17:55.600 INFO   [C58B7B\CA3120] Restoring an earlier board that has the score of 973,66 (27 unrouted).
+2026-12-04 19:17:55.601 INFO   [C58B7B\CA3120] Auto-router pass #40 on board 'cb4a75c6f3a9ab5590681d58855ec7d6' was completed in 10,59 seconds with the score of 973,50 (27 unrouted), using 37863,14 CPU seconds and 292586 MB memory.
+2026-12-04 19:18:03.389 INFO   [C58B7B\CA3120] Auto-router pass #41 on board 'cb4a75c6f3a9ab5590681d58855ec7d6' was completed in 7,76 seconds with the score of 971,09 (31 unrouted), using 40087,66 CPU seconds and 300965 MB memory.
+2026-12-04 19:18:08.565 INFO   [C58B7B\CA3120] Auto-router pass #42 on board '670254dd4a081c4986518e1d73f2bf51' was completed in 5,12 seconds with the score of 973,02 (28 unrouted), using 41509,98 CPU seconds and 306583 MB memory.
+2026-12-04 19:18:12.665 INFO   [C58B7B\CA3120] Auto-router pass #43 on board 'c687ea95ec11aee11c9afb5acdfb17b8' was completed in 4,06 seconds with the score of 971,71 (30 unrouted), using 42665,59 CPU seconds and 311153 MB memory.
+2026-12-04 19:18:29.080 INFO   [C58B7B\CA3120] Auto-router pass #44 on board 'fda49739979967e2e568565d904362ee' was completed in 16,37 seconds with the score of 974,71 (25 unrouted), using 47446,41 CPU seconds and 326772 MB memory.
+2026-12-04 19:18:31.936 INFO   [C58B7B\CA3120] Auto-router pass #45 on board '6db2a239ad7de45702d329819280fdf3' was completed in 2,80 seconds with the score of 973,61 (27 unrouted), using 48370,94 CPU seconds and 330071 MB memory.
+2026-12-04 19:18:36.346 INFO   [C58B7B\CA3120] Auto-router pass #46 on board '06a8e47123ec9a3fa956f4fa3cb680f4' was completed in 4,35 seconds with the score of 973,17 (28 unrouted), using 49931,72 CPU seconds and 335068 MB memory.
+2026-12-04 19:18:42.196 INFO   [C58B7B\CA3120] Auto-router pass #47 on board 'ecd6a7206f3871d8aa84e540b5ae182a' was completed in 5,80 seconds with the score of 970,80 (32 unrouted), using 51517,28 CPU seconds and 339922 MB memory.
+2026-12-04 19:18:48.176 INFO   [C58B7B\CA3120] Restoring an earlier board that has the score of 974,71 (25 unrouted).
+2026-12-04 19:18:48.178 INFO   [C58B7B\CA3120] Auto-router pass #48 on board '80c7584ca239f67f63f30ce58a0ec8a8' was completed in 5,93 seconds with the score of 971,93 (30 unrouted), using 53452,78 CPU seconds and 345991 MB memory.
+2026-12-04 19:18:54.656 INFO   [C58B7B\CA3120] Auto-router pass #49 on board '6db2a239ad7de45702d329819280fdf3' was completed in 6,46 seconds with the score of 974,21 (26 unrouted), using 55755,97 CPU seconds and 353005 MB memory.
+2026-12-04 19:18:59.386 INFO   [C58B7B\CA3120] Auto-router pass #50 on board 'c3b420643d147cbbe48ddd403c27a2f0' was completed in 4,68 seconds with the score of 974,05 (26 unrouted), using 57093,84 CPU seconds and 357034 MB memory.
+2026-12-04 19:19:01.970 INFO   [C58B7B\CA3120] Auto-router pass #51 on board 'a149952b16ad323409e47f45d6dfafe4' was completed in 2,53 seconds with the score of 973,79 (26 unrouted), using 58107,67 CPU seconds and 360425 MB memory.
+2026-12-04 19:19:15.126 INFO   [C58B7B\CA3120] Restoring an earlier board that has the score of 974,71 (25 unrouted).
+2026-12-04 19:19:15.127 INFO   [C58B7B\CA3120] Auto-router pass #52 on board 'ab83674f07f98ed3ae58b9952da4fcbd' was completed in 13,10 seconds with the score of 973,58 (27 unrouted), using 62603,62 CPU seconds and 373589 MB memory.
+2026-12-04 19:19:20.180 INFO   [C58B7B\CA3120] Auto-router pass #53 on board '6db2a239ad7de45702d329819280fdf3' was completed in 5,03 seconds with the score of 973,89 (26 unrouted), using 64377,09 CPU seconds and 378813 MB memory.
+2026-12-04 19:19:23.776 INFO   [C58B7B\CA3120] Auto-router pass #54 on board '30313fa43f028c6d8c231cb5e825bade' was completed in 3,54 seconds with the score of 974,68 (25 unrouted), using 65452,83 CPU seconds and 381932 MB memory.
+2026-12-04 19:19:26.034 INFO   [C58B7B\CA3120] Auto-router pass #55 on board 'a1bbd89f28bd4758146687eaac2ee4c4' was completed in 2,21 seconds with the score of 974,49 (25 unrouted), using 66537,47 CPU seconds and 385243 MB memory.
+2026-12-04 19:19:39.613 INFO   [C58B7B\CA3120] Auto-router pass #56 on board 'dd31608f2c96ab683691b3ee897e69db' was completed in 13,53 seconds with the score of 974,87 (24 unrouted), using 71339,77 CPU seconds and 397078 MB memory.
+2026-12-04 19:19:42.077 INFO   [C58B7B\CA3120] Auto-router pass #57 on board '653a2e1f0a73823c01f08cab15fc081a' was completed in 2,41 seconds with the score of 974,90 (24 unrouted), using 72471,52 CPU seconds and 400419 MB memory.
+2026-12-04 19:19:44.474 INFO   [C58B7B\CA3120] Auto-router pass #58 on board 'b0d5c3fdb6e60267ccb3b6bb3786d78b' was completed in 2,35 seconds with the score of 974,50 (25 unrouted), using 73231,03 CPU seconds and 402666 MB memory.
+2026-12-04 19:19:48.333 INFO   [C58B7B\CA3120] Auto-router pass #59 on board '6f86aa42b99cab80cf3b121afbccffe1' was completed in 3,80 seconds with the score of 974,33 (25 unrouted), using 74761,75 CPU seconds and 406803 MB memory.
+2026-12-04 19:19:51.899 INFO   [C58B7B\CA3120] Restoring an earlier board that has the score of 974,90 (24 unrouted).
+2026-12-04 19:19:51.900 INFO   [C58B7B\CA3120] Auto-router pass #60 on board '72585860fe418db1fe4cdb0dc051a812' was completed in 3,52 seconds with the score of 974,41 (25 unrouted), using 75920,12 CPU seconds and 409951 MB memory.
+2026-12-04 19:19:57.789 INFO   [C58B7B\CA3120] Auto-router pass #61 on board 'b0d5c3fdb6e60267ccb3b6bb3786d78b' was completed in 5,87 seconds with the score of 976,01 (22 unrouted), using 78263,33 CPU seconds and 416035 MB memory.
+2026-12-04 19:19:59.927 INFO   [C58B7B\CA3120] Auto-router pass #62 on board 'c2a11078c4cc659defda68dc99b76a40' was completed in 2,08 seconds with the score of 975,68 (23 unrouted), using 79052,11 CPU seconds and 418205 MB memory.
+2026-12-04 19:20:02.312 INFO   [C58B7B\CA3120] Auto-router pass #63 on board '564c2e70f8d3d43b51ffa6555d1c96e2' was completed in 2,33 seconds with the score of 975,68 (23 unrouted), using 80242,69 CPU seconds and 421530 MB memory.
+2026-12-04 19:20:13.848 INFO   [C58B7B\CA3120] Auto-router pass #64 on board '437d7bb3081cf3928bc850b64cb934c1' was completed in 11,48 seconds with the score of 976,28 (22 unrouted), using 84682,91 CPU seconds and 432102 MB memory.
+2026-12-04 19:20:15.960 INFO   [C58B7B\CA3120] Auto-router pass #65 on board '0dd61190cf41478d9b6153cd7d4a6ed6' was completed in 2,06 seconds with the score of 975,65 (23 unrouted), using 85502,98 CPU seconds and 434436 MB memory.
+2026-12-04 19:20:17.986 INFO   [C58B7B\CA3120] Auto-router pass #66 on board '626570c7dfafff2878cca080b441c0e9' was completed in 1,97 seconds with the score of 975,46 (23 unrouted), using 86327,06 CPU seconds and 436713 MB memory.
+2026-12-04 19:20:20.413 INFO   [C58B7B\CA3120] Auto-router pass #67 on board '398d3d77fc625de6b1828259745db137' was completed in 2,37 seconds with the score of 975,46 (23 unrouted), using 87570,61 CPU seconds and 439993 MB memory.
+2026-12-04 19:20:26.775 INFO   [C58B7B\CA3120] Restoring an earlier board that has the score of 976,28 (22 unrouted).
+2026-12-04 19:20:26.776 INFO   [C58B7B\CA3120] Auto-router pass #68 on board 'a84adacc2e9e58b46903c9b5abc12872' was completed in 6,31 seconds with the score of 975,69 (23 unrouted), using 90084,59 CPU seconds and 445820 MB memory.
+2026-12-04 19:20:32.373 INFO   [C58B7B\CA3120] Auto-router pass #69 on board '0dd61190cf41478d9b6153cd7d4a6ed6' was completed in 5,57 seconds with the score of 976,33 (22 unrouted), using 92633,52 CPU seconds and 451825 MB memory.
+2026-12-04 19:20:34.798 INFO   [C58B7B\CA3120] Auto-router pass #70 on board 'e9e24d3c19fe6a55d5fff999d05a7165' was completed in 2,36 seconds with the score of 975,67 (23 unrouted), using 93490,92 CPU seconds and 453968 MB memory.
+2026-12-04 19:20:37.147 INFO   [C58B7B\CA3120] Auto-router pass #71 on board '87345f727f0cee1f64f1470b5cfc31ad' was completed in 2,29 seconds with the score of 975,54 (23 unrouted), using 94352,34 CPU seconds and 456282 MB memory.
+2026-12-04 19:20:46.444 INFO   [C58B7B\CA3120] Auto-router pass #72 on board '5a345763b90401b6418000b00cb79cdb' was completed in 9,25 seconds with the score of 976,80 (21 unrouted), using 98277,38 CPU seconds and 465178 MB memory.
+2026-12-04 19:20:49.738 INFO   [C58B7B\CA3120] Auto-router pass #73 on board '9b586f8a2c1cc9676dce9ca91431b6fd' was completed in 3,25 seconds with the score of 976,25 (22 unrouted), using 100047,64 CPU seconds and 469285 MB memory.
+2026-12-04 19:20:52.109 INFO   [C58B7B\CA3120] Auto-router pass #74 on board '88ad1879bc312e434346cfd0f45b6599' was completed in 2,32 seconds with the score of 976,84 (21 unrouted), using 100938,75 CPU seconds and 471494 MB memory.
+2026-12-04 19:20:54.300 INFO   [C58B7B\CA3120] Auto-router pass #75 on board '3a3e534ecc415c40be95d28289f5864d' was completed in 2,15 seconds with the score of 976,78 (21 unrouted), using 101833,78 CPU seconds and 473659 MB memory.
+2026-12-04 19:20:57.153 INFO   [C58B7B\CA3120] Auto-router pass #76 on board '9d37e3909e3c73644b58cea97f9246cc' was completed in 2,80 seconds with the score of 977,21 (20 unrouted), using 103183,73 CPU seconds and 476909 MB memory.
+2026-12-04 19:20:59.086 INFO   [C58B7B\CA3120] Auto-router pass #77 on board 'ac249e714e20de67bff858de3fc38644' was completed in 1,88 seconds with the score of 976,84 (21 unrouted), using 104088,66 CPU seconds and 479257 MB memory.
+2026-12-04 19:21:01.313 INFO   [C58B7B\CA3120] Auto-router pass #78 on board 'e3c0f243ae483acd8e8b4a7554fba467' was completed in 2,17 seconds with the score of 976,82 (21 unrouted), using 104997,52 CPU seconds and 481425 MB memory.
+2026-12-04 19:21:03.586 INFO   [C58B7B\CA3120] Auto-router pass #79 on board '3c1f825122e62bba186a46b067e27d10' was completed in 2,22 seconds with the score of 976,99 (21 unrouted), using 106368,25 CPU seconds and 484748 MB memory.
+2026-12-04 19:21:06.806 INFO   [C58B7B\CA3120] Restoring an earlier board that has the score of 977,21 (20 unrouted).
+2026-12-04 19:21:06.807 INFO   [C58B7B\CA3120] Auto-router pass #80 on board 'bebfe2a3204abd1c01c934480a974147' was completed in 3,16 seconds with the score of 976,82 (21 unrouted), using 107747,97 CPU seconds and 487893 MB memory.
+2026-12-04 19:21:12.241 INFO   [C58B7B\CA3120] Auto-router pass #81 on board 'ac249e714e20de67bff858de3fc38644' was completed in 5,41 seconds with the score of 977,49 (20 unrouted), using 110067,12 CPU seconds and 492845 MB memory.
+2026-12-04 19:21:14.230 INFO   [C58B7B\CA3120] Auto-router pass #82 on board '187c4bfd1a496e4ba9045942cd7ec9ff' was completed in 1,93 seconds with the score of 977,45 (20 unrouted), using 111001,64 CPU seconds and 495043 MB memory.
+2026-12-04 19:21:17.517 INFO   [C58B7B\CA3120] Auto-router pass #83 on board 'fd4e1593e17c454ee6feece1a3d4376e' was completed in 3,24 seconds with the score of 977,19 (20 unrouted), using 112410,84 CPU seconds and 498244 MB memory.
+2026-12-04 19:21:27.842 INFO   [C58B7B\CA3120] Auto-router pass #84 on board '727bee9f13dc7a65e2029d971def21a2' was completed in 10,27 seconds with the score of 978,80 (18 unrouted), using 117653,58 CPU seconds and 509205 MB memory.
+2026-12-04 19:21:30.100 INFO   [C58B7B\CA3120] Auto-router pass #85 on board '2fcf032312bd7e7d728010be07d1f18e' was completed in 2,20 seconds with the score of 978,13 (19 unrouted), using 118619,64 CPU seconds and 511412 MB memory.
+2026-12-04 19:21:32.419 INFO   [C58B7B\CA3120] Auto-router pass #86 on board '6587cc7044ce5e028bd06627ed0bf5ab' was completed in 2,27 seconds with the score of 978,04 (19 unrouted), using 119589,64 CPU seconds and 513460 MB memory.
+2026-12-04 19:21:34.657 INFO   [C58B7B\CA3120] Auto-router pass #87 on board 'bf5fcc7608c1ffcd2ccb220835aba4e6' was completed in 2,19 seconds with the score of 977,92 (19 unrouted), using 120563,50 CPU seconds and 515724 MB memory.
+2026-12-04 19:21:41.988 INFO   [C58B7B\CA3120] Auto-router pass #88 on board '6bab50acc1ef585a7f57113f87527176' was completed in 7,28 seconds with the score of 979,20 (17 unrouted), using 124498,59 CPU seconds and 523596 MB memory.
+2026-12-04 19:21:43.846 INFO   [C58B7B\CA3120] Auto-router pass #89 on board '587e1d910a9b89f8b569bfd361dcfd85' was completed in 1,81 seconds with the score of 978,65 (18 unrouted), using 124994,97 CPU seconds and 524716 MB memory.
+2026-12-04 19:21:46.091 INFO   [C58B7B\CA3120] Auto-router pass #90 on board 'e5706e8930d27ba3ba8983dcf978f26f' was completed in 2,19 seconds with the score of 978,51 (18 unrouted), using 126490,17 CPU seconds and 527952 MB memory.
+2026-12-04 19:21:48.054 INFO   [C58B7B\CA3120] Auto-router pass #91 on board 'a3dc785309181b98e2737a0ec5939dff' was completed in 1,91 seconds with the score of 978,51 (18 unrouted), using 127491,97 CPU seconds and 530053 MB memory.
+2026-12-04 19:21:51.405 INFO   [C58B7B\CA3120] Restoring an earlier board that has the score of 979,20 (17 unrouted).
+2026-12-04 19:21:51.406 INFO   [C58B7B\CA3120] Auto-router pass #92 on board 'fdcf92af76de4f0f65af33d348fca657' was completed in 3,30 seconds with the score of 979,08 (17 unrouted), using 129002,03 CPU seconds and 533049 MB memory.
+2026-12-04 19:21:56.628 INFO   [C58B7B\CA3120] Auto-router pass #93 on board '587e1d910a9b89f8b569bfd361dcfd85' was completed in 5,20 seconds with the score of 978,05 (19 unrouted), using 131538,44 CPU seconds and 538188 MB memory.
+2026-12-04 19:22:00.044 INFO   [C58B7B\CA3120] Auto-router pass #94 on board 'eec66f19dce71b6193f8f486369c034d' was completed in 3,37 seconds with the score of 978,06 (19 unrouted), using 133072,17 CPU seconds and 541106 MB memory.
+2026-12-04 19:22:02.339 INFO   [C58B7B\CA3120] Auto-router pass #95 on board 'f3e8c357126738bc05e7fcbc5e1e1b8d' was completed in 2,24 seconds with the score of 977,99 (19 unrouted), using 134614,86 CPU seconds and 544235 MB memory.
+2026-12-04 19:22:14.293 INFO   [C58B7B\CA3120] Restoring an earlier board that has the score of 979,20 (17 unrouted).
+2026-12-04 19:22:14.294 INFO   [C58B7B\CA3120] Auto-router pass #96 on board '3b6c28507638a2870a8c054330c9ef26' was completed in 11,91 seconds with the score of 977,84 (19 unrouted), using 140874,16 CPU seconds and 555708 MB memory.
+2026-12-04 19:22:20.657 INFO   [C58B7B\CA3120] Auto-router pass #97 on board '587e1d910a9b89f8b569bfd361dcfd85' was completed in 6,34 seconds with the score of 976,44 (22 unrouted), using 144056,89 CPU seconds and 561727 MB memory.
+2026-12-04 19:22:24.926 INFO   [C58B7B\CA3120] Auto-router pass #98 on board 'e96c3c2f91d3f0d7211639d2c67fbdae' was completed in 4,22 seconds with the score of 978,51 (19 unrouted), using 146198,42 CPU seconds and 566028 MB memory.
+2026-12-04 19:22:27.356 INFO   [C58B7B\CA3120] Auto-router pass #99 on board '26a8f5700c7c81e687a8ba48bd631a32' was completed in 2,38 seconds with the score of 978,62 (19 unrouted), using 147275,09 CPU seconds and 568248 MB memory.
+2026-12-04 19:22:38.678 INFO   [C58B7B\CA3120] Restoring an earlier board that has the score of 979,20 (17 unrouted).
+2026-12-04 19:22:38.679 INFO   [C58B7B\CA3120] Auto-router pass #100 on board 'fb7489c794b87d4016cf12d991f6b401' was completed in 11,27 seconds with the score of 976,61 (22 unrouted), using 153817,33 CPU seconds and 580035 MB memory.
+2026-12-04 19:22:42.823 INFO   [C58B7B\CA3120] Auto-router pass #101 on board '587e1d910a9b89f8b569bfd361dcfd85' was completed in 4,12 seconds with the score of 979,84 (16 unrouted), using 156029,45 CPU seconds and 584212 MB memory.
+2026-12-04 19:22:47.149 INFO   [C58B7B\CA3120] Auto-router pass #102 on board '7feae7bc14851fb91871a026b005ec45' was completed in 4,27 seconds with the score of 978,75 (18 unrouted), using 158257,50 CPU seconds and 587882 MB memory.
+2026-12-04 19:22:49.285 INFO   [C58B7B\CA3120] Auto-router pass #103 on board '500f80cc41d3e536dbcaa536abe1a96f' was completed in 2,09 seconds with the score of 978,26 (19 unrouted), using 159377,53 CPU seconds and 590154 MB memory.
+2026-12-04 19:22:58.576 INFO   [C58B7B\CA3120] Restoring an earlier board that has the score of 979,84 (16 unrouted).
+2026-12-04 19:22:58.577 INFO   [C58B7B\CA3120] Auto-router pass #104 on board '3778397e0ed9bbdddcba606f9b178fbf' was completed in 9,23 seconds with the score of 977,38 (20 unrouted), using 164465,84 CPU seconds and 599034 MB memory.
+2026-12-04 19:23:02.770 INFO   [C58B7B\CA3120] Auto-router pass #105 on board '7feae7bc14851fb91871a026b005ec45' was completed in 4,17 seconds with the score of 979,31 (17 unrouted), using 167326,61 CPU seconds and 604144 MB memory.
+2026-12-04 19:23:04.892 INFO   [C58B7B\CA3120] Auto-router pass #106 on board '9aa97ed2fa2d9f9f83124a846de33ad7' was completed in 2,08 seconds with the score of 979,20 (17 unrouted), using 168477,81 CPU seconds and 606259 MB memory.
+2026-12-04 19:23:06.890 INFO   [C58B7B\CA3120] Auto-router pass #107 on board '1d2f2d1e8f67c968221f6357beaed582' was completed in 1,94 seconds with the score of 979,36 (17 unrouted), using 169632,94 CPU seconds and 608472 MB memory.
+2026-12-04 19:23:15.489 INFO   [C58B7B\CA3120] Restoring an earlier board that has the score of 979,84 (16 unrouted).
+2026-12-04 19:23:15.490 INFO   [C58B7B\CA3120] Auto-router pass #108 on board 'aeb77ec4a27a4e6b9562726a37d9f072' was completed in 8,55 seconds with the score of 978,86 (18 unrouted), using 174292,52 CPU seconds and 616324 MB memory.
+2026-12-04 19:23:18.791 INFO   [C58B7B\CA3120] Auto-router pass #109 on board '7feae7bc14851fb91871a026b005ec45' was completed in 3,28 seconds with the score of 978,79 (18 unrouted), using 176056,05 CPU seconds and 619541 MB memory.
+2026-12-04 19:23:20.951 INFO   [C58B7B\CA3120] Auto-router pass #110 on board '5504660577f287417d378a43cdda4cab' was completed in 2,10 seconds with the score of 978,61 (18 unrouted), using 177828,41 CPU seconds and 622785 MB memory.
+2026-12-04 19:23:24.210 INFO   [C58B7B\CA3120] Auto-router pass #111 on board '6a66266bb225445da075d32a4a06d28b' was completed in 3,21 seconds with the score of 978,00 (19 unrouted), using 179609,83 CPU seconds and 625682 MB memory.
+2026-12-04 19:23:36.215 INFO   [C58B7B\CA3120] Restoring an earlier board that has the score of 979,84 (16 unrouted).
+2026-12-04 19:23:36.216 INFO   [C58B7B\CA3120] Auto-router pass #112 on board '724a2377f0a4b14d7416fea6695a3b0e' was completed in 11,95 seconds with the score of 978,71 (18 unrouted), using 186824,09 CPU seconds and 637421 MB memory.
+2026-12-04 19:23:40.842 INFO   [C58B7B\CA3120] Auto-router pass #113 on board '7feae7bc14851fb91871a026b005ec45' was completed in 4,60 seconds with the score of 979,24 (17 unrouted), using 189260,28 CPU seconds and 641422 MB memory.
+2026-12-04 19:23:43.690 INFO   [C58B7B\CA3120] Auto-router pass #114 on board '6732f416e21698881dd0365b23ebd368' was completed in 2,79 seconds with the score of 979,16 (17 unrouted), using 191097,83 CPU seconds and 644371 MB memory.
+2026-12-04 19:23:45.719 INFO   [C58B7B\CA3120] Auto-router pass #115 on board '1b9ae4f8b4059fadf0a38604866bcb09' was completed in 1,98 seconds with the score of 979,18 (17 unrouted), using 192327,89 CPU seconds and 646482 MB memory.
+2026-12-04 19:23:52.466 INFO   [C58B7B\CA3120] Restoring an earlier board that has the score of 979,84 (16 unrouted).
+2026-12-04 19:23:52.467 INFO   [C58B7B\CA3120] Auto-router pass #116 on board '6b70630791594b9260cdf1f835367045' was completed in 6,70 seconds with the score of 978,63 (18 unrouted), using 196663,77 CPU seconds and 653534 MB memory.
+2026-12-04 19:23:55.790 INFO   [C58B7B\CA3120] Auto-router pass #117 on board '7feae7bc14851fb91871a026b005ec45' was completed in 3,31 seconds with the score of 978,79 (18 unrouted), using 198536,67 CPU seconds and 656716 MB memory.
+2026-12-04 19:23:57.994 INFO   [C58B7B\CA3120] Auto-router pass #118 on board '0798f7f4cf4563ce7d01bbe064cb5cb9' was completed in 2,15 seconds with the score of 977,51 (20 unrouted), using 199790,25 CPU seconds and 658974 MB memory.
+2026-12-04 19:24:00.054 INFO   [C58B7B\CA3120] Auto-router pass #119 on board '03b0e9d9423c1749f698278a08578223' was completed in 2,01 seconds with the score of 978,04 (19 unrouted), using 201047,84 CPU seconds and 661225 MB memory.
+2026-12-04 19:24:11.829 INFO   [C58B7B\CA3120] Restoring an earlier board that has the score of 979,36 (17 unrouted).
+2026-12-04 19:24:11.829 INFO   [C58B7B\CA3120] Auto-router pass #120 on board '33c8bc9d1d1e75a4822e706c60a0826f' was completed in 11,72 seconds with the score of 977,46 (20 unrouted), using 208676,22 CPU seconds and 672836 MB memory.
+2026-12-04 19:24:16.328 INFO   [C58B7B\CA3120] Auto-router pass #121 on board 'aeb77ec4a27a4e6b9562726a37d9f072' was completed in 4,48 seconds with the score of 979,38 (17 unrouted), using 211250,62 CPU seconds and 677089 MB memory.
+2026-12-04 19:24:18.132 INFO   [C58B7B\CA3120] Auto-router pass #122 on board '49e9251be7688feb79d42e5af4fa3899' was completed in 1,75 seconds with the score of 979,38 (17 unrouted), using 212543,70 CPU seconds and 679217 MB memory.
+2026-12-04 19:24:20.257 INFO   [C58B7B\CA3120] Auto-router pass #123 on board '732f48d1e6c458dde76aea2cac823a24' was completed in 2,07 seconds with the score of 979,29 (17 unrouted), using 213840,67 CPU seconds and 681435 MB memory.
+2026-12-04 19:24:29.609 INFO   [C58B7B\CA3120] Auto-router pass #124 on board 'af6be2d1792470553e735b516003c4c0' was completed in 9,30 seconds with the score of 979,86 (16 unrouted), using 220384,25 CPU seconds and 691122 MB memory.
+2026-12-04 19:24:31.853 INFO   [C58B7B\CA3120] Auto-router pass #125 on board '331c91c798efd4c299ba2661fc41addf' was completed in 2,18 seconds with the score of 979,86 (16 unrouted), using 221704,72 CPU seconds and 693207 MB memory.
+2026-12-04 19:24:33.991 INFO   [C58B7B\CA3120] Auto-router pass #126 on board 'bd1cb95b78e782ec55e0fda29098c421' was completed in 2,08 seconds with the score of 979,29 (17 unrouted), using 223029,19 CPU seconds and 695291 MB memory.
+2026-12-04 19:24:37.190 INFO   [C58B7B\CA3120] Auto-router pass #127 on board 'bef020ba5ff613cd5c8418e8f7730464' was completed in 3,15 seconds with the score of 979,25 (17 unrouted), using 225023,23 CPU seconds and 698226 MB memory.
+2026-12-04 19:24:40.120 INFO   [C58B7B\CA3120] Restoring an earlier board that has the score of 979,86 (16 unrouted).
+2026-12-04 19:24:40.121 INFO   [C58B7B\CA3120] Auto-router pass #128 on board 'f2bae656776cd30489681ed61406839f' was completed in 2,88 seconds with the score of 979,81 (16 unrouted), using 227026,31 CPU seconds and 701389 MB memory.
+2026-12-04 19:24:45.307 INFO   [C58B7B\CA3120] Auto-router pass #129 on board '331c91c798efd4c299ba2661fc41addf' was completed in 5,17 seconds with the score of 979,25 (17 unrouted), using 230384,59 CPU seconds and 706449 MB memory.
+2026-12-04 19:24:47.417 INFO   [C58B7B\CA3120] Auto-router pass #130 on board 'c9a10f58ea55a920049b0a5978b02ac6' was completed in 2,05 seconds with the score of 979,25 (17 unrouted), using 231734,69 CPU seconds and 708360 MB memory.
+2026-12-04 19:24:49.603 INFO   [C58B7B\CA3120] Auto-router pass #131 on board 'ce105462e96290b863ebb504336e56aa' was completed in 2,13 seconds with the score of 979,25 (17 unrouted), using 233088,73 CPU seconds and 710462 MB memory.
+2026-12-04 19:24:55.901 INFO   [C58B7B\CA3120] Restoring an earlier board that has the score of 979,86 (16 unrouted).
+2026-12-04 19:24:55.902 INFO   [C58B7B\CA3120] Auto-router pass #132 on board 'd2fc5524796e41c615d6b2589d4c7eda' was completed in 6,24 seconds with the score of 979,27 (17 unrouted), using 237858,88 CPU seconds and 717449 MB memory.
+2026-12-04 19:25:00.100 INFO   [C58B7B\CA3120] Auto-router pass #133 on board '331c91c798efd4c299ba2661fc41addf' was completed in 4,17 seconds with the score of 979,29 (17 unrouted), using 240606,20 CPU seconds and 721586 MB memory.
+2026-12-04 19:25:02.330 INFO   [C58B7B\CA3120] Auto-router pass #134 on board '9cd4862f9f71a07926e736b82b6883cd' was completed in 2,17 seconds with the score of 979,29 (17 unrouted), using 241985,75 CPU seconds and 723603 MB memory.
+2026-12-04 19:25:04.371 INFO   [C58B7B\CA3120] Auto-router pass #135 on board '3a7e1832e2815c4cbb873664611edc62' was completed in 1,99 seconds with the score of 979,29 (17 unrouted), using 243369,28 CPU seconds and 725776 MB memory.
+2026-12-04 19:25:14.185 INFO   [C58B7B\CA3120] Auto-router pass #136 on board 'ab23b76b22d93eec35515d239699d327' was completed in 9,76 seconds with the score of 979,88 (16 unrouted), using 250346,02 CPU seconds and 735527 MB memory.
+2026-12-04 19:25:16.319 INFO   [C58B7B\CA3120] Auto-router pass #137 on board '36997738adb7e2c630265395a35e19f3' was completed in 2,08 seconds with the score of 979,29 (17 unrouted), using 251753,16 CPU seconds and 737655 MB memory.
+2026-12-04 19:25:18.057 INFO   [C58B7B\CA3120] Auto-router pass #138 on board '289435151e350cc292e530cecf1b9d5f' was completed in 1,68 seconds with the score of 979,29 (17 unrouted), using 253164,30 CPU seconds and 739830 MB memory.
+2026-12-04 19:25:19.785 INFO   [C58B7B\CA3120] Auto-router pass #139 on board 'ed55e4165db5abb9e9da67272221a30a' was completed in 1,67 seconds with the score of 979,29 (17 unrouted), using 253871,36 CPU seconds and 740926 MB memory.
+2026-12-04 19:25:22.903 INFO   [C58B7B\CA3120] Restoring an earlier board that has the score of 979,88 (16 unrouted).
+2026-12-04 19:25:22.904 INFO   [C58B7B\CA3120] Auto-router pass #140 on board '2faf27204dd212d5536f802d234537e4' was completed in 3,06 seconds with the score of 979,86 (16 unrouted), using 255998,58 CPU seconds and 744099 MB memory.
+2026-12-04 19:25:27.025 INFO   [C58B7B\CA3120] Auto-router pass #141 on board '36997738adb7e2c630265395a35e19f3' was completed in 4,10 seconds with the score of 979,32 (17 unrouted), using 258848,83 CPU seconds and 748346 MB memory.
+2026-12-04 19:25:29.209 INFO   [C58B7B\CA3120] Auto-router pass #142 on board 'e7fde679bcd3b0c9915d2e2b9ef6502d' was completed in 2,12 seconds with the score of 979,29 (17 unrouted), using 260996,84 CPU seconds and 751364 MB memory.
+2026-12-04 19:25:30.976 INFO   [C58B7B\CA3120] Auto-router pass #143 on board '4b90a42b20770f8c778009341d64100c' was completed in 1,72 seconds with the score of 979,29 (17 unrouted), using 261714,83 CPU seconds and 752507 MB memory.
+2026-12-04 19:25:44.299 INFO   [C58B7B\CA3120] Restoring an earlier board that has the score of 979,88 (16 unrouted).
+2026-12-04 19:25:44.300 INFO   [C58B7B\CA3120] Auto-router pass #144 on board '6b6a7b9ce6eeb23789ded04f607b0256' was completed in 13,27 seconds with the score of 978,13 (19 unrouted), using 271871,00 CPU seconds and 766151 MB memory.
+2026-12-04 19:25:49.320 INFO   [C58B7B\CA3120] Auto-router pass #145 on board '36997738adb7e2c630265395a35e19f3' was completed in 5,00 seconds with the score of 977,00 (21 unrouted), using 275544,88 CPU seconds and 770877 MB memory.
+2026-12-04 19:25:53.650 INFO   [C58B7B\CA3120] Auto-router pass #146 on board '1d51cf127b9df1a6660e9683b63d9686' was completed in 4,28 seconds with the score of 975,78 (23 unrouted), using 278501,69 CPU seconds and 775022 MB memory.
+2026-12-04 19:25:56.646 INFO   [C58B7B\CA3120] Auto-router pass #147 on board '2b42e184cbc67272185de7b5d171fba8' was completed in 2,95 seconds with the score of 975,55 (23 unrouted), using 280729,56 CPU seconds and 778286 MB memory.
+2026-12-04 19:26:09.303 INFO   [C58B7B\CA3120] Restoring an earlier board that has the score of 979,88 (16 unrouted).
+2026-12-04 19:26:09.304 INFO   [C58B7B\CA3120] Auto-router pass #148 on board '22321f69ca7f6841fc8e2fdf05264f63' was completed in 12,60 seconds with the score of 976,31 (22 unrouted), using 289730,31 CPU seconds and 789810 MB memory.
+2026-12-04 19:26:14.963 INFO   [C58B7B\CA3120] Auto-router pass #149 on board '36997738adb7e2c630265395a35e19f3' was completed in 5,64 seconds with the score of 979,25 (17 unrouted), using 294283,91 CPU seconds and 795609 MB memory.
+2026-12-04 19:26:16.632 INFO   [C58B7B\CA3120] Auto-router pass #150 on board 'c2544a2c7139f4bedc61b8859ff12d08' was completed in 1,62 seconds with the score of 979,27 (17 unrouted), using 295809,69 CPU seconds and 797824 MB memory.
+2026-12-04 19:26:18.647 INFO   [C58B7B\CA3120] Auto-router pass #151 on board '5aea3f5b45a1086bc60e938f2269b71a' was completed in 1,97 seconds with the score of 979,27 (17 unrouted), using 297339,44 CPU seconds and 800036 MB memory.
+2026-12-04 19:26:27.087 INFO   [C58B7B\CA3120] Restoring an earlier board that has the score of 979,88 (16 unrouted).
+2026-12-04 19:26:27.088 INFO   [C58B7B\CA3120] Auto-router pass #152 on board '2dbbc904309e48f1d00a42c89cf486cb' was completed in 8,38 seconds with the score of 979,83 (16 unrouted), using 303497,56 CPU seconds and 807991 MB memory.
+2026-12-04 19:26:31.159 INFO   [C58B7B\CA3120] Auto-router pass #153 on board '36997738adb7e2c630265395a35e19f3' was completed in 4,05 seconds with the score of 979,29 (17 unrouted), using 306600,12 CPU seconds and 812178 MB memory.
+2026-12-04 19:26:33.280 INFO   [C58B7B\CA3120] Auto-router pass #154 on board '9ab1ada0f72ad8c0cbe3f4a63f5d70ca' was completed in 2,06 seconds with the score of 979,29 (17 unrouted), using 308157,25 CPU seconds and 814195 MB memory.
+2026-12-04 19:26:35.355 INFO   [C58B7B\CA3120] Auto-router pass #155 on board 'b569bdec5d2fd4c096265b2e42f4b284' was completed in 2,02 seconds with the score of 979,29 (17 unrouted), using 309718,38 CPU seconds and 816282 MB memory.
+2026-12-04 19:26:49.243 INFO   [C58B7B\CA3120] Restoring an earlier board that has the score of 979,86 (16 unrouted).
+2026-12-04 19:26:49.243 INFO   [C58B7B\CA3120] Auto-router pass #156 on board 'ed3d07355d7b9bd872dc13f550093e22' was completed in 13,83 seconds with the score of 976,89 (21 unrouted), using 320755,94 CPU seconds and 829493 MB memory.
+2026-12-04 19:26:53.903 INFO   [C58B7B\CA3120] Auto-router pass #157 on board '331c91c798efd4c299ba2661fc41addf' was completed in 4,64 seconds with the score of 979,29 (17 unrouted), using 324744,00 CPU seconds and 834384 MB memory.
+2026-12-04 19:26:56.013 INFO   [C58B7B\CA3120] Auto-router pass #158 on board 'ae90e96268d26c00f68c10baec6d018f' was completed in 2,06 seconds with the score of 979,29 (17 unrouted), using 326346,06 CPU seconds and 836493 MB memory.
+2026-12-04 19:26:58.128 INFO   [C58B7B\CA3120] Auto-router pass #159 on board 'ac085c7ff79d32cda199ff8204e2e039' was completed in 2,06 seconds with the score of 979,29 (17 unrouted), using 327952,06 CPU seconds and 838519 MB memory.
+2026-12-04 19:27:07.464 INFO   [C58B7B\CA3120] Restoring an earlier board that has the score of 979,86 (16 unrouted).
+2026-12-04 19:27:07.465 INFO   [C58B7B\CA3120] Auto-router pass #160 on board '245546edb3e299783946ef4747c945e9' was completed in 9,28 seconds with the score of 979,86 (16 unrouted), using 335227,50 CPU seconds and 847275 MB memory.
+2026-12-04 19:27:10.937 INFO   [C58B7B\CA3120] Auto-router pass #161 on board '331c91c798efd4c299ba2661fc41addf' was completed in 3,45 seconds with the score of 978,63 (18 unrouted), using 337670,00 CPU seconds and 850338 MB memory.
+2026-12-04 19:27:14.316 INFO   [C58B7B\CA3120] Auto-router pass #162 on board 'e728bc85d195c78b31764c218a4755e3' was completed in 3,33 seconds with the score of 977,44 (20 unrouted), using 340940,25 CPU seconds and 854263 MB memory.
+2026-12-04 19:27:17.534 INFO   [C58B7B\CA3120] Auto-router pass #163 on board 'b96a95fd2e1d92ce5bb3f90548c748b3' was completed in 3,16 seconds with the score of 977,68 (20 unrouted), using 343403,38 CPU seconds and 857274 MB memory.
+2026-12-04 19:27:29.705 INFO   [C58B7B\CA3120] Restoring an earlier board that has the score of 979,86 (16 unrouted).
+2026-12-04 19:27:29.706 INFO   [C58B7B\CA3120] Auto-router pass #164 on board 'f021b7206dfe2a5a386dc0cb91f338d2' was completed in 12,12 seconds with the score of 978,04 (19 unrouted), using 353343,72 CPU seconds and 869064 MB memory.
+2026-12-04 19:27:34.323 INFO   [C58B7B\CA3120] Auto-router pass #165 on board 'bd1cb95b78e782ec55e0fda29098c421' was completed in 4,59 seconds with the score of 979,86 (16 unrouted), using 357526,88 CPU seconds and 874029 MB memory.
+2026-12-04 19:27:34.410 WARN   ItemAutorouteInfo.get_expansion_room: p_index out of range
+2026-12-04 19:27:36.396 INFO   [C58B7B\CA3120] Auto-router pass #166 on board '75ce403ed7094c0b90d59e4d8d3ff2b4' was completed in 2,03 seconds with the score of 979,29 (17 unrouted), using 359207,09 CPU seconds and 876163 MB memory.
+2026-12-04 19:27:38.650 INFO   [C58B7B\CA3120] Auto-router pass #167 on board '780fcc55e0479acf67882fd3b41644f3' was completed in 2,20 seconds with the score of 979,29 (17 unrouted), using 360891,25 CPU seconds and 878219 MB memory.
+2026-12-04 19:27:47.543 INFO   [C58B7B\CA3120] Restoring an earlier board that has the score of 979,86 (16 unrouted).
+2026-12-04 19:27:47.543 INFO   [C58B7B\CA3120] Auto-router pass #168 on board '89fcc1987440909874032993d2f73dd3' was completed in 8,84 seconds with the score of 979,86 (16 unrouted), using 368518,62 CPU seconds and 887265 MB memory.
+2026-12-04 19:27:51.762 INFO   [C58B7B\CA3120] Auto-router pass #169 on board 'bd1cb95b78e782ec55e0fda29098c421' was completed in 4,20 seconds with the score of 979,29 (17 unrouted), using 371934,00 CPU seconds and 891185 MB memory.
+2026-12-04 19:27:53.799 INFO   [C58B7B\CA3120] Auto-router pass #170 on board 'e91f2672a7dc270b891e7aab3ae29452' was completed in 1,99 seconds with the score of 979,29 (17 unrouted), using 373647,59 CPU seconds and 893282 MB memory.
+2026-12-04 19:27:55.924 INFO   [C58B7B\CA3120] Auto-router pass #171 on board '3f4abe9b4596d7ca33b4613c4785a42b' was completed in 2,07 seconds with the score of 979,29 (17 unrouted), using 375365,19 CPU seconds and 895465 MB memory.
+2026-12-04 19:28:05.101 INFO   [C58B7B\CA3120] Restoring an earlier board that has the score of 979,86 (16 unrouted).
+2026-12-04 19:28:05.102 INFO   [C58B7B\CA3120] Auto-router pass #172 on board '740d085680b5c70eddf2cb44b0ff5792' was completed in 9,12 seconds with the score of 976,87 (21 unrouted), using 383143,31 CPU seconds and 904191 MB memory.
+2026-12-04 19:28:10.450 INFO   [C58B7B\CA3120] Auto-router pass #173 on board 'bd1cb95b78e782ec55e0fda29098c421' was completed in 5,32 seconds with the score of 977,07 (21 unrouted), using 387498,62 CPU seconds and 908890 MB memory.
+2026-12-04 19:28:15.386 INFO   [C58B7B\CA3120] Auto-router pass #174 on board '111d5f326bc07b0a01a949165fe093a0' was completed in 4,88 seconds with the score of 976,60 (22 unrouted), using 391878,31 CPU seconds and 913962 MB memory.
+2026-12-04 19:28:17.821 INFO   [C58B7B\CA3120] Auto-router pass #175 on board '4c6c915834188ba878f6e4046000964b' was completed in 2,38 seconds with the score of 975,83 (23 unrouted), using 394517,44 CPU seconds and 917179 MB memory.
+2026-12-04 19:28:33.831 INFO   [C58B7B\CA3120] Restoring an earlier board that has the score of 979,86 (16 unrouted).
+2026-12-04 19:28:33.832 INFO   [C58B7B\CA3120] Auto-router pass #176 on board 'd47cd195ea33b3c5744580246dc47d34' was completed in 15,96 seconds with the score of 975,87 (23 unrouted), using 408741,88 CPU seconds and 932692 MB memory.
+2026-12-04 19:28:38.049 INFO   [C58B7B\CA3120] Auto-router pass #177 on board 'bd1cb95b78e782ec55e0fda29098c421' was completed in 4,19 seconds with the score of 978,05 (19 unrouted), using 412337,56 CPU seconds and 936586 MB memory.
+2026-12-04 19:28:40.143 INFO   [C58B7B\CA3120] Auto-router pass #178 on board '7998b58038caaf19e33c5f56281d74bf' was completed in 2,04 seconds with the score of 978,08 (19 unrouted), using 414141,38 CPU seconds and 938833 MB memory.
+2026-12-04 19:28:42.441 INFO   [C58B7B\CA3120] Auto-router pass #179 on board '763488e831f33d5b40c118fc94181f5f' was completed in 2,25 seconds with the score of 978,13 (19 unrouted), using 415949,16 CPU seconds and 941055 MB memory.
+2026-12-04 19:28:55.565 INFO   [C58B7B\CA3120] Restoring an earlier board that has the score of 979,86 (16 unrouted).
+2026-12-04 19:28:55.566 INFO   [C58B7B\CA3120] Auto-router pass #180 on board '287bc1dc6b3e560e4718e49540e3d42d' was completed in 13,08 seconds with the score of 976,75 (21 unrouted), using 427795,53 CPU seconds and 953712 MB memory.
+2026-12-04 19:29:00.139 INFO   [C58B7B\CA3120] Auto-router pass #181 on board '75ce403ed7094c0b90d59e4d8d3ff2b4' was completed in 4,55 seconds with the score of 979,29 (17 unrouted), using 432396,06 CPU seconds and 958816 MB memory.
+2026-12-04 19:29:03.283 INFO   [C58B7B\CA3120] Auto-router pass #182 on board 'e1ab55ad4fbec07ca2bc9791f0bb8fbb' was completed in 3,08 seconds with the score of 979,25 (17 unrouted), using 435168,00 CPU seconds and 961709 MB memory.
+2026-12-04 19:29:05.471 INFO   [C58B7B\CA3120] Auto-router pass #183 on board '9123d990ce27edfb0335853c26684c5c' was completed in 2,13 seconds with the score of 979,27 (17 unrouted), using 437020,91 CPU seconds and 963715 MB memory.
+2026-12-04 19:29:15.319 INFO   [C58B7B\CA3120] Restoring an earlier board that has the score of 979,86 (16 unrouted).
+2026-12-04 19:29:15.320 INFO   [C58B7B\CA3120] Auto-router pass #184 on board 'eaa1634c442967abcb75a17b3dd7ace7' was completed in 9,79 seconds with the score of 979,82 (16 unrouted), using 446344,88 CPU seconds and 973567 MB memory.
+2026-12-04 19:29:19.398 INFO   [C58B7B\CA3120] Auto-router pass #185 on board '75ce403ed7094c0b90d59e4d8d3ff2b4' was completed in 4,06 seconds with the score of 979,36 (17 unrouted), using 450101,97 CPU seconds and 977663 MB memory.
+2026-12-04 19:29:21.604 INFO   [C58B7B\CA3120] Auto-router pass #186 on board '01fed95e9845be07bd7a347a3fdd6cd3' was completed in 2,14 seconds with the score of 979,32 (17 unrouted), using 451986,44 CPU seconds and 979808 MB memory.
+2026-12-04 19:29:23.229 INFO   [C58B7B\CA3120] Auto-router pass #187 on board '45d80aee40e1d0c32f233f8ce9666081' was completed in 1,57 seconds with the score of 979,32 (17 unrouted), using 453874,94 CPU seconds and 982100 MB memory.
+2026-12-04 19:29:32.376 INFO   [C58B7B\CA3120] Restoring an earlier board that has the score of 979,86 (16 unrouted).
+2026-12-04 19:29:32.377 INFO   [C58B7B\CA3120] Auto-router pass #188 on board 'de0c9ed585dfc9c4dbf162c502ffbb83' was completed in 9,09 seconds with the score of 978,74 (18 unrouted), using 462421,88 CPU seconds and 991278 MB memory.
+2026-12-04 19:29:35.857 INFO   [C58B7B\CA3120] Auto-router pass #189 on board '75ce403ed7094c0b90d59e4d8d3ff2b4' was completed in 3,46 seconds with the score of 979,33 (17 unrouted), using 465288,69 CPU seconds and 994317 MB memory.
+2026-12-04 19:29:42.372 INFO   [C58B7B\CA3120] Auto-router pass #190 on board '0c2a3aafc611eb5f93d0bc3ac26691e4' was completed in 6,46 seconds with the score of 977,43 (20 unrouted), using 472012,31 CPU seconds and 1001025 MB memory.
+2026-12-04 19:29:46.082 INFO   [C58B7B\CA3120] Auto-router pass #191 on board '96c3e42bf48f32c6eca4d3caf5ac3cec' was completed in 3,65 seconds with the score of 978,09 (19 unrouted), using 474908,75 CPU seconds and 1004130 MB memory.
+2026-12-04 19:30:02.725 INFO   [C58B7B\CA3120] Restoring an earlier board that has the score of 979,86 (16 unrouted).
+2026-12-04 19:30:02.726 INFO   [C58B7B\CA3120] Auto-router pass #192 on board '4a7ff8938f9046489ea79af143ba97a3' was completed in 16,59 seconds with the score of 979,31 (17 unrouted), using 491489,69 CPU seconds and 1018781 MB memory.
+2026-12-04 19:30:06.851 INFO   [C58B7B\CA3120] Auto-router pass #193 on board '75ce403ed7094c0b90d59e4d8d3ff2b4' was completed in 4,10 seconds with the score of 979,20 (17 unrouted), using 495432,94 CPU seconds and 1022720 MB memory.
+2026-12-04 19:30:10.225 INFO   [C58B7B\CA3120] Auto-router pass #194 on board 'f7f8ca9c9cd2a9c4355a08bbc1c7adb1' was completed in 3,31 seconds with the score of 977,98 (19 unrouted), using 498400,88 CPU seconds and 1025681 MB memory.
+2026-12-04 19:30:12.597 INFO   [C58B7B\CA3120] Auto-router pass #195 on board '4e54422cad91856dcc6a73fb96544efe' was completed in 2,32 seconds with the score of 978,09 (19 unrouted), using 500384,50 CPU seconds and 1027749 MB memory.
+2026-12-04 19:30:25.072 INFO   [C58B7B\CA3120] Restoring an earlier board that has the score of 979,38 (17 unrouted).
+2026-12-04 19:30:25.073 INFO   [C58B7B\CA3120] Auto-router pass #196 on board 'ee4297020b403c39646902fbd9c2acdd' was completed in 12,44 seconds with the score of 978,44 (18 unrouted), using 513373,94 CPU seconds and 1040464 MB memory.
+2026-12-04 19:30:30.121 INFO   [C58B7B\CA3120] Auto-router pass #197 on board '49e9251be7688feb79d42e5af4fa3899' was completed in 5,02 seconds with the score of 978,76 (18 unrouted), using 518414,00 CPU seconds and 1045421 MB memory.
+2026-12-04 19:30:32.514 INFO   [C58B7B\CA3120] Auto-router pass #198 on board '4153ccdc4383a3038b55b211ebc3fcb5' was completed in 2,34 seconds with the score of 979,29 (17 unrouted), using 520436,88 CPU seconds and 1047474 MB memory.
+2026-12-04 19:30:35.340 INFO   [C58B7B\CA3120] Auto-router pass #199 on board 'b6bc4a4ae2514a7e83093a79af3da0eb' was completed in 2,77 seconds with the score of 979,25 (17 unrouted), using 523478,66 CPU seconds and 1050344 MB memory.
+2026-12-04 19:30:45.067 INFO   [C58B7B\CA3120] Restoring an earlier board that has the score of 979,38 (17 unrouted).
+2026-12-04 19:30:45.067 INFO   [C58B7B\CA3120] Auto-router pass #200 on board '12373538e398b8b4df1249e727affd15' was completed in 9,67 seconds with the score of 979,81 (16 unrouted), using 533681,44 CPU seconds and 1060267 MB memory.
+2026-12-04 19:30:48.433 INFO   [C58B7B\CA3120] Auto-router pass #201 on board '49e9251be7688feb79d42e5af4fa3899' was completed in 3,34 seconds with the score of 979,46 (17 unrouted), using 536761,50 CPU seconds and 1063431 MB memory.
+2026-12-04 19:30:51.820 INFO   [C58B7B\CA3120] Auto-router pass #202 on board '1768358f305769e541dcdc0932c7a276' was completed in 3,33 seconds with the score of 978,09 (19 unrouted), using 539850,50 CPU seconds and 1066408 MB memory.
+2026-12-04 19:30:55.587 INFO   [C58B7B\CA3120] Auto-router pass #203 on board 'edaa0b5120702291e571b5094e15539e' was completed in 3,72 seconds with the score of 978,12 (19 unrouted), using 543983,00 CPU seconds and 1070223 MB memory.
+2026-12-04 19:31:05.368 INFO   [C58B7B\CA3120] Restoring an earlier board that has the score of 979,46 (17 unrouted).
+2026-12-04 19:31:05.369 INFO   [C58B7B\CA3120] Auto-router pass #204 on board '41e5b41f728e15098ecd9ea04c7b3f03' was completed in 9,72 seconds with the score of 979,06 (17 unrouted), using 554383,25 CPU seconds and 1079753 MB memory.
+2026-12-04 19:31:09.985 INFO   [C58B7B\CA3120] Auto-router pass #205 on board '1768358f305769e541dcdc0932c7a276' was completed in 4,59 seconds with the score of 978,68 (18 unrouted), using 558570,94 CPU seconds and 1083762 MB memory.
+2026-12-04 19:31:12.176 INFO   [C58B7B\CA3120] Auto-router pass #206 on board '152b5d16b1e219f79df784b7d8620e01' was completed in 2,13 seconds with the score of 978,75 (18 unrouted), using 561722,00 CPU seconds and 1086926 MB memory.
+2026-12-04 19:31:14.367 INFO   [C58B7B\CA3120] Auto-router pass #207 on board '94b17c58b3c780abb16ac8dcdf63fb47' was completed in 2,13 seconds with the score of 979,42 (17 unrouted), using 563827,75 CPU seconds and 1089075 MB memory.

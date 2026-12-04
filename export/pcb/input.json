@@ -1,0 +1,4033 @@
+{
+ "comps": [
+  {
+   "ref": "U5",
+   "value": "2EDGK-2P",
+   "fp": "Connector_Phoenix_MSTB:PhoenixContact_MSTBA_2,5_2-G-5,08_1x02_P5.08mm_Horizontal",
+   "pins": {
+    "1": "GND",
+    "2": "VIN_RAW"
+   },
+   "dnp": false,
+   "part": "TERM2",
+   "mpn": "2EDGK-2P + 2EDGRC başlık",
+   "desc": "12 V DC giriş (takılabilir klemens, 5.08 mm). Pin 2 = +12 V, pin 1 = GND.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "F1",
+   "value": "FSMD150-24R",
+   "fp": "Fuse:Fuse_1812_4532Metric",
+   "pins": {
+    "1": "VIN_RAW",
+    "2": "+12V"
+   },
+   "dnp": false,
+   "part": "PTC",
+   "mpn": "Fuzetec FSMD150-24R",
+   "desc": "Kendinden sıfırlanan sigorta (PTC): kısa devre ve ters polarite (TVS iletir) durumunda akımı keser.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "U28",
+   "value": "SMBJ15A",
+   "fp": "Diode_SMD:D_SMB",
+   "pins": {
+    "1": "+12V",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "TVS",
+   "mpn": "SMBJ15A-HT (Hottech)",
+   "desc": "Aşırı gerilim / ters polarite TVS (katot +12 V). Ters bağlantıda iletip PTC'yi attırır.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "C64",
+   "value": "100µF/35V",
+   "fp": "Capacitor_SMD:CP_Elec_6.3x7.7",
+   "pins": {
+    "1": "+12V",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "CP",
+   "mpn": "MRW-035V101ME077-T/R (100 µF 35 V, Φ6.3×7.7)",
+   "desc": "+12 V ana giriş toplu kondansatörü (klemens yanında).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "C62",
+   "value": "100nF/50V",
+   "fp": "Capacitor_SMD:C_0805_2012Metric",
+   "pins": {
+    "1": "+12V",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "CL21B104KBCNNNC (100 nF 50 V)",
+   "desc": "+12 V HF dekuplajı.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "U29",
+   "value": "LM2596DSADJR4G",
+   "fp": "Package_TO_SOT_SMD:TO-263-5_TabPin3",
+   "pins": {
+    "1": "+12V",
+    "2": "SW_P",
+    "3": "GND",
+    "4": "FB_P",
+    "5": "GND"
+   },
+   "dnp": false,
+   "part": "LM2596ADJ",
+   "mpn": "onsemi LM2596DSADJR4G",
+   "desc": "Anahtarlamalı düşürücü: +12 V → +5.08 V (LM1085 ve AZ1117'yi besler).",
+   "ds": "https://www.onsemi.com/pdf/datasheet/lm2596-d.pdf",
+   "bom": true
+  },
+  {
+   "ref": "C82",
+   "value": "100µF/35V",
+   "fp": "Capacitor_SMD:CP_Elec_6.3x7.7",
+   "pins": {
+    "1": "+12V",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "CP",
+   "mpn": "MRW-035V101ME077-T/R (100 µF 35 V, Φ6.3×7.7)",
+   "desc": "U29 giriş kondansatörü — VIN (pin 1) ile GND (pin 3) arasına, IC'ye en yakın.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "C83",
+   "value": "100nF/50V",
+   "fp": "Capacitor_SMD:C_0805_2012Metric",
+   "pins": {
+    "1": "+12V",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "CL21B104KBCNNNC (100 nF 50 V)",
+   "desc": "U29 VIN HF dekuplajı.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "D16",
+   "value": "SS34",
+   "fp": "Diode_SMD:D_SMA",
+   "pins": {
+    "1": "SW_P",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "DS",
+   "mpn": "SS34-MD (SMA, 40 V 3 A Schottky)",
+   "desc": "U29 serbest dönüş (catch) Schottky diyodu.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "L4",
+   "value": "100µH",
+   "fp": "Inductor_SMD:L_12x12mm_H8mm",
+   "pins": {
+    "1": "SW_P",
+    "2": "+5V0"
+   },
+   "dnp": false,
+   "part": "L",
+   "mpn": "SRI1207-101M (100 µH, 2.9 A, 0.22 Ω)",
+   "desc": "U29 güç bobini (E·T = 19.5 V·µs, ΔI ≈ 0.20 A, CCM).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "C84",
+   "value": "220µF/25V",
+   "fp": "Capacitor_SMD:CP_Elec_8x10.5",
+   "pins": {
+    "1": "+5V0",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "CP",
+   "mpn": "MRW-025V221MF105-T/R (220 µF 25 V, Φ8×10.5)",
+   "desc": "U29 çıkış kondansatörü (düşük ESR elektrolitik).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "C85",
+   "value": "100nF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "+5V0",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "MCF03KTB160104 (100 nF 16 V)",
+   "desc": "+5V0 HF dekuplajı.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R85",
+   "value": "4.7k 1%",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "FB_P",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0603SAF4701T5E (4.7 kΩ %1)",
+   "desc": "U29 geri besleme R1 (FB → GND), 1–5 kΩ aralığında (datasheet).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R86",
+   "value": "10k 1%",
+   "fp": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": "+5V0",
+    "2": "FB_P2"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0805S8F1002T5E (10 kΩ %1 1/8 W)",
+   "desc": "U29 geri besleme R2 üst parçası (R2 = R86 + R87 = 14.7 kΩ).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R87",
+   "value": "4.7k 1%",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "FB_P2",
+    "2": "FB_P"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0603SAF4701T5E (4.7 kΩ %1)",
+   "desc": "U29 geri besleme R2 alt parçası. VOUT = 1.23·(1+14.7/4.7) = 5.08 V.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "L5",
+   "value": "22µH",
+   "fp": "Inductor_SMD:L_10.4x10.4_H4.8",
+   "pins": {
+    "1": "+5V0",
+    "2": "+5V0F"
+   },
+   "dnp": false,
+   "part": "L",
+   "mpn": "SRI1004-220M (22 µH, 3 A, 0.1 Ω)",
+   "desc": "+5V0 LC son filtre bobini (anahtarlama gürültüsünü RF/ECL rayından ayırır).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "C86",
+   "value": "100µF/35V",
+   "fp": "Capacitor_SMD:CP_Elec_6.3x7.7",
+   "pins": {
+    "1": "+5V0F",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "CP",
+   "mpn": "MRW-035V101ME077-T/R (100 µF 35 V, Φ6.3×7.7)",
+   "desc": "LC filtre kondansatörü.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "C87",
+   "value": "4.7µF/50V",
+   "fp": "Capacitor_SMD:C_0805_2012Metric",
+   "pins": {
+    "1": "+5V0F",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "CL21A475KBQNNNE (4.7 µF 50 V X5R)",
+   "desc": "LC filtre HF kondansatörü (elektrolitiğin ESR'sini 150 kHz'te by-pass eder).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "C88",
+   "value": "100nF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "+5V0F",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "MCF03KTB160104 (100 nF 16 V)",
+   "desc": "+5V0F HF dekuplajı.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "U25",
+   "value": "LM1085ISX-ADJ",
+   "fp": "Package_TO_SOT_SMD:TO-263-3_TabPin2",
+   "pins": {
+    "1": "ADJ3",
+    "2": "+3V3",
+    "3": "+5V0F"
+   },
+   "dnp": false,
+   "part": "LM1085ADJ",
+   "mpn": "TI LM1085ISX-ADJ/NOPB",
+   "desc": "RF/ECL/saat +3.3 V rayı (≈0.43 A): Si53361, LVELT20, SY100EP195, LMH7322 VCCO, EPT21, Thevenin'ler, MCP1501/MCP4921.",
+   "ds": "https://www.ti.com/lit/ds/symlink/lm1085.pdf",
+   "bom": true
+  },
+  {
+   "ref": "R53",
+   "value": "120Ω",
+   "fp": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": "+3V3",
+    "2": "ADJ3"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0805S8J0121T5E (120 Ω %5 1/8 W)",
+   "desc": "LM1085 R1 (OUT → ADJ). 1.25 V / 120 Ω = 10.4 mA ≥ min. yük 10 mA.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R54",
+   "value": "82Ω 1%",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "ADJ3",
+    "2": "ADJ_M"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "CRCW060382R0FKEA (82 Ω %1)",
+   "desc": "LM1085 R2 üst parçası (R2 = R54 + R88 = 202 Ω).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R88",
+   "value": "120Ω 1%",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "ADJ_M",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "PS03W4F1200T5E (120 Ω %1 1/4 W)",
+   "desc": "LM1085 R2 alt parçası.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "C66",
+   "value": "10µF/10V",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "ADJ3",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "CL10A106MP8NNNC (10 µF 10 V)",
+   "desc": "ADJ by-pass (ripple rejection ↑). Kural 1/(2π·f·CADJ) ≤ R1: 120 Hz için ≥ 11 µF'a yakın, 150 kHz'te fazlasıyla yeterli.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "C68",
+   "value": "220µF/25V",
+   "fp": "Capacitor_SMD:CP_Elec_8x10.5",
+   "pins": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "CP",
+   "mpn": "MRW-025V221MF105-T/R (220 µF 25 V, Φ8×10.5)",
+   "desc": "LM1085 çıkış kondansatörü (CADJ kullanıldığında ≥150 µF alüminyum şartı).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "C63",
+   "value": "100nF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "MCF03KTB160104 (100 nF 16 V)",
+   "desc": "+3V3 HF dekuplajı.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "D6",
+   "value": "SS34",
+   "fp": "Diode_SMD:D_SMA",
+   "pins": {
+    "1": "+5V0F",
+    "2": "+3V3"
+   },
+   "dnp": false,
+   "part": "DS",
+   "mpn": "SS34-MD (SMA, 40 V 3 A Schottky)",
+   "desc": "LM1085 koruma diyotu (anot OUT, katot IN): giriş kısa devresinde çıkış kondansatörünü boşaltır.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "U7",
+   "value": "AZ1117CH-3.3",
+   "fp": "Package_TO_SOT_SMD:SOT-223-3_TabPin2",
+   "pins": {
+    "1": "GND",
+    "2": "+3V3D",
+    "3": "+5V0F"
+   },
+   "dnp": false,
+   "part": "AZ1117_33",
+   "mpn": "Diodes AZ1117CH-3.3TRG1",
+   "desc": "Dijital +3.3 V (PIC, osilatör, OLED, LVC lojik, potlar).",
+   "ds": "https://www.diodes.com/assets/Datasheets/AZ1117C.pdf",
+   "bom": true
+  },
+  {
+   "ref": "C12",
+   "value": "100nF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "+5V0F",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "MCF03KTB160104 (100 nF 16 V)",
+   "desc": "U7 giriş HF dekuplajı.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "C65",
+   "value": "10µF/50V",
+   "fp": "Capacitor_SMD:CP_Elec_6.3x5.4",
+   "pins": {
+    "1": "+5V0F",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "CP",
+   "mpn": "JCS1H100M063054 (10 µF 50 V, Φ6.3×5.4)",
+   "desc": "U7 giriş kondansatörü.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "C13",
+   "value": "100nF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "+3V3D",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "MCF03KTB160104 (100 nF 16 V)",
+   "desc": "U7 çıkış HF dekuplajı.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "C69",
+   "value": "22µF/16V",
+   "fp": "Capacitor_SMD:CP_Elec_4x5.4",
+   "pins": {
+    "1": "+3V3D",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "CP",
+   "mpn": "JCS1C220M040054 (22 µF 16 V, Φ4×5.4)",
+   "desc": "U7 çıkış kondansatörü (≥10 µF, ESR < 20 Ω şartı: ≤ 12.1 Ω ✓).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "D11",
+   "value": "B5819W",
+   "fp": "Diode_SMD:D_SOD-123",
+   "pins": {
+    "1": "+5V0F",
+    "2": "+3V3D"
+   },
+   "dnp": false,
+   "part": "DS",
+   "mpn": "B5819W (SOD-123, 40 V 1 A Schottky)",
+   "desc": "AZ1117 ters akım koruması (anot OUT, katot IN).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "LED4",
+   "value": "KIRMIZI",
+   "fp": "LED_SMD:LED_0603_1608Metric",
+   "pins": {
+    "1": "LED4_K",
+    "2": "+3V3D"
+   },
+   "dnp": false,
+   "part": "LED",
+   "mpn": "LTST-C190KRKT (0603 kırmızı)",
+   "desc": "+3V3D gösterge LED'i (≈1.5 mA).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R47",
+   "value": "1k",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "LED4_K",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0603SAJ0102T5E (1 kΩ %5 1/10 W)",
+   "desc": "LED4 akım direnci: (3.3−1.8)/1k = 1.5 mA, 2.3 mW.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "LED2",
+   "value": "KIRMIZI",
+   "fp": "LED_SMD:LED_0603_1608Metric",
+   "pins": {
+    "1": "LED2_K",
+    "2": "+3V3"
+   },
+   "dnp": false,
+   "part": "LED",
+   "mpn": "LTST-C190KRKT (0603 kırmızı)",
+   "desc": "+3V3 (RF) gösterge LED'i.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R48",
+   "value": "1k",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "LED2_K",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0603SAJ0102T5E (1 kΩ %5 1/10 W)",
+   "desc": "LED2 akım direnci (≈1.6 mA).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "U12",
+   "value": "L78M05ABDT",
+   "fp": "Package_TO_SOT_SMD:TO-252-2",
+   "pins": {
+    "1": "+12V",
+    "2": "GND",
+    "3": "+5V"
+   },
+   "dnp": false,
+   "part": "L78M05",
+   "mpn": "ST L78M05ABDT-TR",
+   "desc": "+5 V analog: yalnız OPA141 V+ ve LMH7322 VCCIA/VCCIB (≈16 mA).",
+   "ds": "https://www.st.com/resource/en/datasheet/l78m.pdf",
+   "bom": true
+  },
+  {
+   "ref": "C61",
+   "value": "100µF/35V",
+   "fp": "Capacitor_SMD:CP_Elec_6.3x7.7",
+   "pins": {
+    "1": "+12V",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "CP",
+   "mpn": "MRW-035V101ME077-T/R (100 µF 35 V, Φ6.3×7.7)",
+   "desc": "U12 giriş toplu kondansatörü.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "C20",
+   "value": "330nF/50V",
+   "fp": "Capacitor_SMD:C_0805_2012Metric",
+   "pins": {
+    "1": "+12V",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "CL21B334KBFNNNE (330 nF 50 V)",
+   "desc": "U12 giriş kondansatörü (ST: CI = 0.33 µF).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "C19",
+   "value": "100nF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "+5V",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "MCF03KTB160104 (100 nF 16 V)",
+   "desc": "U12 çıkış kondansatörü (ST: CO = 0.1 µF).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "C60",
+   "value": "100µF/35V",
+   "fp": "Capacitor_SMD:CP_Elec_6.3x7.7",
+   "pins": {
+    "1": "+5V",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "CP",
+   "mpn": "MRW-035V101ME077-T/R (100 µF 35 V, Φ6.3×7.7)",
+   "desc": "+5 V toplu kondansatör.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "D12",
+   "value": "B5819W",
+   "fp": "Diode_SMD:D_SOD-123",
+   "pins": {
+    "1": "+12V",
+    "2": "+5V"
+   },
+   "dnp": false,
+   "part": "DS",
+   "mpn": "B5819W (SOD-123, 40 V 1 A Schottky)",
+   "desc": "78M05 koruma diyotu (anot OUT, katot IN).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "LED1",
+   "value": "YEŞİL",
+   "fp": "LED_SMD:LED_0603_1608Metric",
+   "pins": {
+    "1": "LED1_K",
+    "2": "+5V"
+   },
+   "dnp": false,
+   "part": "LED",
+   "mpn": "HL-PST-1608U51GC (0603 yeşil)",
+   "desc": "+5 V gösterge LED'i (≈1 mA).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R45",
+   "value": "2.2k",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "LED1_K",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0603SAJ0222T5E (2.2 kΩ %5)",
+   "desc": "LED1 akım direnci: (5−2.8)/2.2k ≈ 1 mA.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "U14",
+   "value": "LM2596DSADJR4G",
+   "fp": "Package_TO_SOT_SMD:TO-263-5_TabPin3",
+   "pins": {
+    "1": "+12V",
+    "2": "SW_N",
+    "3": "-8V",
+    "4": "FB_N",
+    "5": "-8V"
+   },
+   "dnp": false,
+   "part": "LM2596ADJ",
+   "mpn": "onsemi LM2596DSADJR4G",
+   "desc": "Ters çeviren buck-boost: +12 V → −8.12 V. IC GND (pin 3 + TAB) ve ON/OFF = −8.12 V rayı (sistem GND DEĞİL).",
+   "ds": "https://www.onsemi.com/pdf/datasheet/lm2596-d.pdf",
+   "bom": true
+  },
+  {
+   "ref": "C21",
+   "value": "100µF/35V",
+   "fp": "Capacitor_SMD:CP_Elec_6.3x7.7",
+   "pins": {
+    "1": "+12V",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "CP",
+   "mpn": "MRW-035V101ME077-T/R (100 µF 35 V, Φ6.3×7.7)",
+   "desc": "+12 V giriş toplu kondansatörü (U14 yanında).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "C22",
+   "value": "100nF/50V",
+   "fp": "Capacitor_SMD:C_0805_2012Metric",
+   "pins": {
+    "1": "+12V",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "CL21B104KBCNNNC (100 nF 50 V)",
+   "desc": "U14 VIN HF dekuplajı.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "C89",
+   "value": "100µF/35V",
+   "fp": "Capacitor_SMD:CP_Elec_6.3x7.7",
+   "pins": {
+    "1": "+12V",
+    "2": "-8V"
+   },
+   "dnp": false,
+   "part": "CP",
+   "mpn": "MRW-035V101ME077-T/R (100 µF 35 V, Φ6.3×7.7)",
+   "desc": "Ters çevirici CIN: datasheet Fig. 22'deki gibi +VIN ile IC GND (−VOUT) arasında. Normalde 20.1 V, TVS kenetlemesinde 32.5 V görür → 35 V.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "C24",
+   "value": "4.7µF/50V",
+   "fp": "Capacitor_SMD:C_0805_2012Metric",
+   "pins": {
+    "1": "+12V",
+    "2": "-8V"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "CL21A475KBQNNNE (4.7 µF 50 V X5R)",
+   "desc": "CIN HF kondansatörü (VIN ↔ −VOUT).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "D1",
+   "value": "SS34",
+   "fp": "Diode_SMD:D_SMA",
+   "pins": {
+    "1": "SW_N",
+    "2": "-8V"
+   },
+   "dnp": false,
+   "part": "DS",
+   "mpn": "SS34-MD (SMA, 40 V 3 A Schottky)",
+   "desc": "Serbest dönüş diyotu: katot anahtar düğümünde, anot −VOUT'ta.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "L2",
+   "value": "100µH",
+   "fp": "Inductor_SMD:L_12x12mm_H8mm",
+   "pins": {
+    "1": "SW_N",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "L",
+   "mpn": "SRI1207-101M (100 µH, 2.9 A)",
+   "desc": "Ters çevirici bobini: anahtar düğümü → sistem GND (datasheet aralığı 68–220 µH).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "C25",
+   "value": "220µF/25V",
+   "fp": "Capacitor_SMD:CP_Elec_8x10.5",
+   "pins": {
+    "1": "GND",
+    "2": "-8V"
+   },
+   "dnp": false,
+   "part": "CP",
+   "mpn": "MRW-025V221MF105-T/R (220 µF 25 V, Φ8×10.5)",
+   "desc": "Çıkış kondansatörü: + ucu GND'de, − ucu −8.12 V'ta.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "C23",
+   "value": "100nF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "GND",
+    "2": "-8V"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "MCF03KTB160104 (100 nF 16 V)",
+   "desc": "−8 V HF dekuplajı.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R24",
+   "value": "1k",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "FB_N",
+    "2": "-8V"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0603SAJ0102T5E (1 kΩ %5 1/10 W)",
+   "desc": "FB → IC GND (R1 = 1 kΩ, 1–5 kΩ aralığında).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R25",
+   "value": "5.6k",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "FB_N",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "RM06JTN562 (5.6 kΩ %5)",
+   "desc": "FB → sistem GND (R2). VOUT = −1.23·(1+5.6/1) = −8.12 V.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "L1",
+   "value": "22µH",
+   "fp": "ETS2G:L_KCD43_4.5x4.0",
+   "pins": {
+    "1": "-8V",
+    "2": "-8VF"
+   },
+   "dnp": false,
+   "part": "L",
+   "mpn": "KCD43-220M (22 µH, 0.92 A)",
+   "desc": "LC son filtre bobini (fc = 3.4 kHz).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "C29",
+   "value": "100µF/35V",
+   "fp": "Capacitor_SMD:CP_Elec_6.3x7.7",
+   "pins": {
+    "1": "GND",
+    "2": "-8VF"
+   },
+   "dnp": false,
+   "part": "CP",
+   "mpn": "MRW-035V101ME077-T/R (100 µF 35 V, Φ6.3×7.7)",
+   "desc": "LC filtre kondansatörü (+ ucu GND).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "C26",
+   "value": "100nF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "GND",
+    "2": "-8VF"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "MCF03KTB160104 (100 nF 16 V)",
+   "desc": "−8VF HF dekuplajı.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "C81",
+   "value": "4.7µF/50V",
+   "fp": "Capacitor_SMD:C_0805_2012Metric",
+   "pins": {
+    "1": "GND",
+    "2": "-8VF"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "CL21A475KBQNNNE (4.7 µF 50 V X5R)",
+   "desc": "LC filtre HF kondansatörü: elektrolitiğin ESR'si (≤1.86 Ω) yüzünden 150 kHz'te zayıflatma −21 dB'de kalıyordu.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "U16",
+   "value": "MC79M05CDT",
+   "fp": "Package_TO_SOT_SMD:TO-252-2",
+   "pins": {
+    "1": "GND",
+    "2": "-8VF",
+    "3": "-5V"
+   },
+   "dnp": false,
+   "part": "MC79M05",
+   "mpn": "onsemi MC79M05CDTRKG",
+   "desc": "−5 V: yalnız OPA141 V− ve LMH7322 VEE (≈45 mA). DPAK tab = IN (−8 V).",
+   "ds": "https://www.onsemi.com/pdf/datasheet/mc79m00-d.pdf",
+   "bom": true
+  },
+  {
+   "ref": "D13",
+   "value": "B5819W",
+   "fp": "Diode_SMD:D_SOD-123",
+   "pins": {
+    "1": "-5V",
+    "2": "-8VF"
+   },
+   "dnp": false,
+   "part": "DS",
+   "mpn": "B5819W (SOD-123, 40 V 1 A Schottky)",
+   "desc": "79M05 koruma diyotu: anot IN, katot OUT (giriş GND'ye kısa devre olursa çıkışı korur).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "D14",
+   "value": "B5819W",
+   "fp": "Diode_SMD:D_SOD-123",
+   "pins": {
+    "1": "GND",
+    "2": "-8VF"
+   },
+   "dnp": false,
+   "part": "DS",
+   "mpn": "B5819W (SOD-123, 40 V 1 A Schottky)",
+   "desc": "79M05 giriş ters polarite kenetleme (IN, GND'nin üstüne çıkamaz).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "D15",
+   "value": "B5819W",
+   "fp": "Diode_SMD:D_SOD-123",
+   "pins": {
+    "1": "GND",
+    "2": "-5V"
+   },
+   "dnp": false,
+   "part": "DS",
+   "mpn": "B5819W (SOD-123, 40 V 1 A Schottky)",
+   "desc": "79M05 çıkış kenetleme: +5 V, −5 V'tan önce gelince çıkışın GND üstüne çekilmesini önler (onsemi önerisi).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "C59",
+   "value": "100µF/35V",
+   "fp": "Capacitor_SMD:CP_Elec_6.3x7.7",
+   "pins": {
+    "1": "GND",
+    "2": "-5V"
+   },
+   "dnp": false,
+   "part": "CP",
+   "mpn": "MRW-035V101ME077-T/R (100 µF 35 V, Φ6.3×7.7)",
+   "desc": "79M05 çıkış kondansatörü (+ ucu GND).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "C30",
+   "value": "100nF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "GND",
+    "2": "-5V"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "MCF03KTB160104 (100 nF 16 V)",
+   "desc": "−5 V HF dekuplajı.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "LED3",
+   "value": "YEŞİL",
+   "fp": "LED_SMD:LED_0603_1608Metric",
+   "pins": {
+    "1": "LED3_K",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "LED",
+   "mpn": "HL-PST-1608U51GC (0603 yeşil)",
+   "desc": "−5 V gösterge LED'i (anot GND, katot → R46 → −5 V).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R46",
+   "value": "2.2k",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "LED3_K",
+    "2": "-5V"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0603SAJ0222T5E (2.2 kΩ %5)",
+   "desc": "LED3 akım direnci (≈1 mA).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "RF5",
+   "value": "RF IN",
+   "fp": "ETS2G:SMA_EDGE_KH-SMA-KE8",
+   "pins": {
+    "1": "RF_IN",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "SMA",
+   "mpn": "SMA dişi kenar (end-launch) 180° (Kinghelm KH-SMA-KE8-G eşdeğeri)",
+   "desc": "RF giriş, 50 Ω. Tam ölçek ±6.144 V (π-zayıflatıcı ÷3 → karşılaştırıcıda ±2.048 V).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R70",
+   "value": "200Ω 1/4W",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "RF_IN",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "PS03W4F2000T5E (200 Ω %1 1/4 W, 0603) — Excel dışı, aynı seri",
+   "desc": "π giriş şöntü (2×200 Ω ∥ = 100 Ω). Tam ölçek DC'de 189 mW (%75), sinüste 94 mW (%38).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R71",
+   "value": "200Ω 1/4W",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "RF_IN",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "PS03W4F2000T5E (200 Ω %1 1/4 W)",
+   "desc": "π giriş şöntü (R70 ile paralel).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R74",
+   "value": "33Ω 1/3W",
+   "fp": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": "RF_IN",
+    "2": "RF_MID"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "HP05W3F330JT5E (33 Ω %1 1/3 W)",
+   "desc": "π seri kolu 1/2 (R74 + R78 = 66 Ω). Tam ölçek DC'de 126 mW (%38).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R78",
+   "value": "33Ω 1/3W",
+   "fp": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": "RF_MID",
+    "2": "RF_ATT"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "HP05W3F330JT5E (33 Ω %1 1/3 W)",
+   "desc": "π seri kolu 2/2.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R72",
+   "value": "100Ω 1%",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "RF_ATT",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "WR06X1000FGL (100 Ω %1 1/10 W)",
+   "desc": "π çıkış şöntü (100 Ω). Tam ölçek DC'de 42 mW (%42).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R75",
+   "value": "100Ω 1%",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "RF_ATT",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "WR06X1000FGL (100 Ω %1 1/10 W)",
+   "desc": "50 Ω hat sonlandırma (R75 ∥ R76) — LMH7322 INA+ pinine en yakın. 21–42 mW.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R76",
+   "value": "100Ω 1%",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "RF_ATT",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "WR06X1000FGL (100 Ω %1 1/10 W)",
+   "desc": "50 Ω hat sonlandırma (R75 ile paralel).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "U18",
+   "value": "LMH7322SQ",
+   "fp": "Package_DFN_QFN:WQFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm",
+   "pins": {
+    "1": "+3V3",
+    "2": "LE",
+    "3": "LE_N",
+    "4": "-5V",
+    "5": "+5V",
+    "6": "unconnected-(U18-RHYSA-Pad6)",
+    "7": "VTH",
+    "8": "RF_ATT",
+    "9": "unconnected-(U18-RHREFA-Pad9)",
+    "10": "unconnected-(U18-RHREFB-Pad10)",
+    "11": "INBP",
+    "12": "INBN",
+    "13": "unconnected-(U18-RHYSB-Pad13)",
+    "14": "+5V",
+    "15": "-5V",
+    "16": "LEBN",
+    "17": "LEBP",
+    "18": "+3V3",
+    "19": "unconnected-(U18-~{QB}-Pad19)",
+    "20": "unconnected-(U18-QB-Pad20)",
+    "21": "+3V3",
+    "22": "+3V3",
+    "23": "CMP_P",
+    "24": "CMP_N",
+    "25": "-5V"
+   },
+   "dnp": false,
+   "part": "LMH7322",
+   "mpn": "TI LMH7322SQ/NOPB",
+   "desc": "Örnekleme kapısı: 700 ps karşılaştırıcı + kilit (latch). LE yükselen kenarında örnekler, LE yüksekken tutar. A kanalı kullanılır.",
+   "ds": "https://www.ti.com/lit/ds/symlink/lmh7322.pdf",
+   "bom": true
+  },
+  {
+   "ref": "C34",
+   "value": "100nF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "MCF03KTB160104 (100 nF 16 V)",
+   "desc": "VCCOA (pin 1) Dekuplaj: entegre besleme pinine en yakın, GND viası doğrudan ped yanında",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "C79",
+   "value": "100nF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "MCF03KTB160104 (100 nF 16 V)",
+   "desc": "VCCOA (pin 22) Dekuplaj: entegre besleme pinine en yakın, GND viası doğrudan ped yanında",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "C35",
+   "value": "100nF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "MCF03KTB160104 (100 nF 16 V)",
+   "desc": "VCCOB (pin 21) Dekuplaj: entegre besleme pinine en yakın, GND viası doğrudan ped yanında",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "C80",
+   "value": "100nF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "MCF03KTB160104 (100 nF 16 V)",
+   "desc": "VCCOB (pin 18) Dekuplaj: entegre besleme pinine en yakın, GND viası doğrudan ped yanında",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "C36",
+   "value": "100nF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "+5V",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "MCF03KTB160104 (100 nF 16 V)",
+   "desc": "VCCIA/VCCIB Dekuplaj: entegre besleme pinine en yakın, GND viası doğrudan ped yanında",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "C37",
+   "value": "1µF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "+5V",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "CL10A105KA8NNNC (1 µF 25 V)",
+   "desc": "VCCI toplu dekuplaj.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "C39",
+   "value": "100nF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "-5V",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "MCF03KTB160104 (100 nF 16 V)",
+   "desc": "VEEA/VEEB Dekuplaj: entegre besleme pinine en yakın, GND viası doğrudan ped yanında",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "C38",
+   "value": "1µF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "-5V",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "CL10A105KA8NNNC (1 µF 25 V)",
+   "desc": "VEE toplu dekuplaj.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R66",
+   "value": "1k",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "INBP",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0603SAJ0102T5E (1 kΩ %5 1/10 W)",
+   "desc": "B kanalı INB+ bölücü alt direnci → INB+ = 3.365·1/21 = +0.16 V.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R79",
+   "value": "20k",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "INBP",
+    "2": "+3V3"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0603SAJ0203T5E (20 kΩ %5)",
+   "desc": "B kanalı INB+ bölücü üst direnci.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R67",
+   "value": "10k",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "INBN",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0603SAJ0103T5E (10 kΩ %5)",
+   "desc": "B kanalı INB− → GND.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R38",
+   "value": "10k",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "LEBP",
+    "2": "+3V3"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0603SAJ0103T5E (10 kΩ %5)",
+   "desc": "B kanalı LEB → VCCO (tut).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R39",
+   "value": "10k",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "LEBN",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0603SAJ0103T5E (10 kΩ %5)",
+   "desc": "B kanalı LEB̅ → GND.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R30",
+   "value": "130Ω 1%",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "LE",
+    "2": "+3V3"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0603SAF1300T5E (130 Ω %1 1/10 W)",
+   "desc": "LE (U18 pin 2) Thevenin üst: 130 ∥ 82 = 50.3 Ω @ 1.276 V (≈ VCC−2 V).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R31",
+   "value": "82Ω",
+   "fp": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": "LE",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0805S8J0820T5E (82 Ω %5 1/8 W)",
+   "desc": "LE Thevenin alt (VOH 2.405 V'ta 70 mW → 0805 1/8 W).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R32",
+   "value": "130Ω 1%",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "LE_N",
+    "2": "+3V3"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0603SAF1300T5E (130 Ω %1 1/10 W)",
+   "desc": "LE̅ (U18 pin 3) Thevenin üst.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R33",
+   "value": "82Ω",
+   "fp": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": "LE_N",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0805S8J0820T5E (82 Ω %5 1/8 W)",
+   "desc": "LE̅ Thevenin alt.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R42",
+   "value": "130Ω 1%",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "CMP_P",
+    "2": "+3V3"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0603SAF1300T5E (130 Ω %1 1/10 W)",
+   "desc": "QA → EPT21 D Thevenin üst (alıcı U19 yanında).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R43",
+   "value": "82Ω",
+   "fp": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": "CMP_P",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0805S8J0820T5E (82 Ω %5 1/8 W)",
+   "desc": "QA Thevenin alt.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R40",
+   "value": "130Ω 1%",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "CMP_N",
+    "2": "+3V3"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0603SAF1300T5E (130 Ω %1 1/10 W)",
+   "desc": "QA̅ → EPT21 D̅ Thevenin üst.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R41",
+   "value": "82Ω",
+   "fp": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": "CMP_N",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0805S8J0820T5E (82 Ω %5 1/8 W)",
+   "desc": "QA̅ Thevenin alt.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "U9",
+   "value": "MCP1501-20E/SN",
+   "fp": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+   "pins": {
+    "1": "+3V3",
+    "2": "GND",
+    "3": "+3V3",
+    "4": "GND",
+    "5": "GND",
+    "6": "GND",
+    "7": "VREF",
+    "8": "VREF"
+   },
+   "dnp": false,
+   "part": "MCP1501",
+   "mpn": "Microchip MCP1501-20E/SN",
+   "desc": "2.048 V hassas referans (DAC VREF + OPA141 ofset bölücüsü).",
+   "ds": "https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MCP1501-High-Precision-Buffered-Voltage-Reference-DS20005474G.pdf",
+   "bom": true
+  },
+  {
+   "ref": "C71",
+   "value": "2.2µF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "0603YD225KAT2A (2.2 µF 16 V)",
+   "desc": "MCP1501 VDD dekuplajı (datasheet 2.2 µF).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "C16",
+   "value": "100nF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "MCF03KTB160104 (100 nF 16 V)",
+   "desc": "MCP1501 VDD HF dekuplajı.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "C14",
+   "value": "330pF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "VREF",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "CL10B331KB8NNNC (330 pF 50 V X7R)",
+   "desc": "MCP1501 çıkış kondansatörü (datasheet: 0–1 nF; seri dirençsiz ≤ 10 nF).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "U10",
+   "value": "MCP4921-E/SN",
+   "fp": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+   "pins": {
+    "1": "+3V3",
+    "2": "DAC_CS",
+    "3": "DAC_SCK",
+    "4": "DAC_SDI",
+    "5": "DAC_LDAC",
+    "6": "VREF",
+    "7": "GND",
+    "8": "VDAC"
+   },
+   "dnp": false,
+   "part": "MCP4921",
+   "mpn": "Microchip MCP4921-E/SN",
+   "desc": "12-bit DAC, GA=1 → 0…2.0475 V (0.5 mV/LSB). Yazılımsal SPI (RB0–RB2), LDAC̅ = RC5.",
+   "ds": "https://ww1.microchip.com/downloads/en/DeviceDoc/22248a.pdf",
+   "bom": true
+  },
+  {
+   "ref": "C17",
+   "value": "10µF/10V",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "CL10A106MP8NNNC (10 µF 10 V)",
+   "desc": "DAC VDD toplu dekuplaj.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "C18",
+   "value": "100nF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "MCF03KTB160104 (100 nF 16 V)",
+   "desc": "DAC VDD Dekuplaj: entegre besleme pinine en yakın, GND viası doğrudan ped yanında",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "U17",
+   "value": "OPA141AID",
+   "fp": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+   "pins": {
+    "1": "unconnected-(U17-NC-Pad1)",
+    "2": "OPA_INN",
+    "3": "OPA_INP",
+    "4": "-5V",
+    "5": "unconnected-(U17-NC-Pad5)",
+    "6": "OPA_OUT",
+    "7": "+5V",
+    "8": "unconnected-(U17-NC-Pad8)"
+   },
+   "dnp": false,
+   "part": "OPA141",
+   "mpn": "TI OPA141AIDR",
+   "desc": "Eşik sürücüsü: VTH = 2.048 − 2·VDAC (−2.048 … +2.048 V). Çift geri besleme: DC (R27+R80) VTH düğümünden, AC (C31) op-amp çıkışından.",
+   "ds": "https://www.ti.com/lit/ds/symlink/opa141.pdf",
+   "bom": true
+  },
+  {
+   "ref": "C33",
+   "value": "100nF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "+5V",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "MCF03KTB160104 (100 nF 16 V)",
+   "desc": "OPA141 V+ Dekuplaj: entegre besleme pinine en yakın, GND viası doğrudan ped yanında",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "C32",
+   "value": "100nF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "-5V",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "MCF03KTB160104 (100 nF 16 V)",
+   "desc": "OPA141 V− Dekuplaj: entegre besleme pinine en yakın, GND viası doğrudan ped yanında",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R26",
+   "value": "10k 1%",
+   "fp": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": "VDAC",
+    "2": "OPA_INN"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0805S8F1002T5E (10 kΩ %1 1/8 W)",
+   "desc": "Rin (VDAC → −IN).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R27",
+   "value": "10k 1%",
+   "fp": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": "VTH",
+    "2": "FB_MID"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0805S8F1002T5E (10 kΩ %1 1/8 W)",
+   "desc": "Rf 1/2 (VTH → FB_MID). Rf = R27 + R80 = 20 kΩ → kazanç −2.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R80",
+   "value": "10k 1%",
+   "fp": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": "FB_MID",
+    "2": "OPA_INN"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0805S8F1002T5E (10 kΩ %1 1/8 W)",
+   "desc": "Rf 2/2.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "C31",
+   "value": "100pF C0G",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "OPA_OUT",
+    "2": "OPA_INN"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "CC0603JRNPO9BN101 (100 pF 50 V C0G)",
+   "desc": "AC geri besleme Cf (op-amp çıkışından). Benzetim (OPA141 GBW 10 MHz, Ro 40–150 Ω, Riso 100 Ω, CL 10 nF): faz payı ≈ 90°, kapalı döngüde tepe yok, −3 dB ≈ 110 kHz, 12-bit yerleşme ≈ 13 µs.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R28",
+   "value": "10k 1%",
+   "fp": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": "VREF",
+    "2": "REF_MID"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0805S8F1002T5E (10 kΩ %1 1/8 W)",
+   "desc": "+IN bölücü üst 1/2 (R28 + R81 = 20 kΩ).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R81",
+   "value": "10k 1%",
+   "fp": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": "REF_MID",
+    "2": "OPA_INP"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0805S8F1002T5E (10 kΩ %1 1/8 W)",
+   "desc": "+IN bölücü üst 2/2.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R29",
+   "value": "10k 1%",
+   "fp": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": "OPA_INP",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0805S8F1002T5E (10 kΩ %1 1/8 W)",
+   "desc": "+IN bölücü alt: V+ = 2.048·10/30 = 0.6827 V (OPA141 ortak mod −5.1…+1.5 V içinde).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R36",
+   "value": "100Ω",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "OPA_OUT",
+    "2": "VTH"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "WR06X1000FGL (100 Ω %1 1/10 W)",
+   "desc": "Riso: op-amp'ı 10 nF yükten yalıtır.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "C40",
+   "value": "10nF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "VTH",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "0603B103J500CT (10 nF 50 V)",
+   "desc": "Eşik düğümü HF kondansatörü — LMH7322 INA− (pin 7) dibinde (geri tepme/kickback emici).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "TP25",
+   "value": "PROBE",
+   "fp": "ETS2G:TP_RF_GND",
+   "pins": {
+    "1": "VTH",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "TP2",
+   "mpn": "",
+   "desc": "Ölçüm noktası: VTH — sinyal pedi + 2.0 mm yanında osiloskop probu için GND pedi",
+   "ds": "",
+   "bom": false
+  },
+  {
+   "ref": "RF3",
+   "value": "TRIGGER IN",
+   "fp": "ETS2G:SMA_EDGE_KH-SMA-KE8",
+   "pins": {
+    "1": "TRIG_IN",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "SMA",
+   "mpn": "SMA dişi kenar 180°",
+   "desc": "Harici tetik/saat girişi (LVCMOS/TTL, ≤ 18 MHz en kötü durum). Yüksek empedanslı.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R82",
+   "value": "220Ω",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "TRIG_IN",
+    "2": "TRIG_A"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0603SAF2200T5E (220 Ω %1)",
+   "desc": "Tetik girişi seri koruma: −5 V'luk bir girişte kenetleme akımını 20 mA ile sınırlar (LVC1G17 IIK ≤ 50 mA). 220 Ω · 4.5 pF = 1 ns.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R83",
+   "value": "10k",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "TRIG_A",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0603SAJ0103T5E (10 kΩ %5)",
+   "desc": "Tetik girişi açıkken tanımlı LOW (gürültüyle yanlış tetiği önler).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "TP5",
+   "value": "PROBE",
+   "fp": "ETS2G:TP_RF_GND",
+   "pins": {
+    "1": "TRIG_A",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "TP2",
+   "mpn": "",
+   "desc": "Ölçüm noktası: TRIG_A — sinyal pedi + 2.0 mm yanında osiloskop probu için GND pedi",
+   "ds": "",
+   "bom": false
+  },
+  {
+   "ref": "U1",
+   "value": "SN74LVC1G17DBV",
+   "fp": "Package_TO_SOT_SMD:SOT-23-5",
+   "pins": {
+    "1": "unconnected-(U1-NC-Pad1)",
+    "2": "TRIG_A",
+    "3": "GND",
+    "4": "TRIG_Y",
+    "5": "+3V3D"
+   },
+   "dnp": false,
+   "part": "LVC1G17",
+   "mpn": "TI SN74LVC1G17DBVR",
+   "desc": "Schmitt tampon: tetik kenarlarını keskinleştirir (VT+ 1.48–1.92 V).",
+   "ds": "https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf",
+   "bom": true
+  },
+  {
+   "ref": "C46",
+   "value": "100nF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "+3V3D",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "MCF03KTB160104 (100 nF 16 V)",
+   "desc": "U1 Dekuplaj: entegre besleme pinine en yakın, GND viası doğrudan ped yanında",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R77",
+   "value": "27Ω",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "TRIG_Y",
+    "2": "CLK0"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0603SAF270JT5E (27 Ω %1)",
+   "desc": "Kaynak sonlandırma (≈ 50 Ω − Zout).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "TP6",
+   "value": "PROBE",
+   "fp": "ETS2G:TP_RF_GND",
+   "pins": {
+    "1": "CLK0",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "TP2",
+   "mpn": "",
+   "desc": "Ölçüm noktası: CLK0 — sinyal pedi + 2.0 mm yanında osiloskop probu için GND pedi",
+   "ds": "",
+   "bom": false
+  },
+  {
+   "ref": "U2",
+   "value": "Si53361-B-GM",
+   "fp": "ETS2G:QFN-16-1EP_3x3mm_P0.5mm_EP1.7x1.7mm_ThermalVias_D0.25",
+   "pins": {
+    "1": "GND",
+    "2": "Q1_S",
+    "3": "Q0_S",
+    "4": "+3V3",
+    "5": "CLK0",
+    "6": "+3V3",
+    "7": "CLK1",
+    "8": "CLKSEL",
+    "9": "GND",
+    "10": "CKO7",
+    "11": "CKO6",
+    "12": "+3V3",
+    "13": "CKO5",
+    "14": "CKO4",
+    "15": "CKO3",
+    "16": "Q2_S",
+    "17": "GND"
+   },
+   "dnp": false,
+   "part": "SI53361",
+   "mpn": "Skyworks Si53361-B-GM",
+   "desc": "2:1 MUX + 1:8 LVCMOS dağıtıcı. CLK0 = harici tetik, CLK1 = PIC CLKOUT (RA6). CLK_SEL = RE2 (L → tetik).",
+   "ds": "https://www.skyworksinc.com/-/media/Skyworks/SL/documents/public/data-sheets/si5336x-datasheet.pdf",
+   "bom": true
+  },
+  {
+   "ref": "C49",
+   "value": "1µF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "CL10A105KA8NNNC (1 µF 25 V)",
+   "desc": "Si53361 VDD (pin 4) — datasheet 1.0 µF, pine en yakın.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "C50",
+   "value": "10nF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "0603B103J500CT (10 nF 50 V)",
+   "desc": "Si53361 VDD HF.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "C47",
+   "value": "1µF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "CL10A105KA8NNNC (1 µF 25 V)",
+   "desc": "Si53361 VDDO (pin 12) — datasheet 1.0 µF.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "C48",
+   "value": "10nF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "0603B103J500CT (10 nF 50 V)",
+   "desc": "Si53361 VDDO HF.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R2",
+   "value": "220Ω",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "CKO5",
+    "2": "CLKOUT"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0603SAF2200T5E (220 Ω %1)",
+   "desc": "CLK OUT birleştirici (Q5). 5 × (220+≈17) Ω ∥ ≈ 47 Ω kaynak; 50 Ω yükte ≈1.7 Vpp.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R3",
+   "value": "220Ω",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "CKO4",
+    "2": "CLKOUT"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0603SAF2200T5E (220 Ω %1)",
+   "desc": "CLK OUT birleştirici (Q4).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R4",
+   "value": "220Ω",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "CKO3",
+    "2": "CLKOUT"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0603SAF2200T5E (220 Ω %1)",
+   "desc": "CLK OUT birleştirici (Q3).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R5",
+   "value": "220Ω",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "CKO6",
+    "2": "CLKOUT"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0603SAF2200T5E (220 Ω %1)",
+   "desc": "CLK OUT birleştirici (Q6).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R6",
+   "value": "220Ω",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "CKO7",
+    "2": "CLKOUT"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0603SAF2200T5E (220 Ω %1)",
+   "desc": "CLK OUT birleştirici (Q7).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "TP4",
+   "value": "PROBE",
+   "fp": "ETS2G:TP_RF_GND",
+   "pins": {
+    "1": "CLKOUT",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "TP2",
+   "mpn": "",
+   "desc": "Ölçüm noktası: CLKOUT — sinyal pedi + 2.0 mm yanında osiloskop probu için GND pedi",
+   "ds": "",
+   "bom": false
+  },
+  {
+   "ref": "RF4",
+   "value": "CLOCK OUT",
+   "fp": "ETS2G:SMA_EDGE_KH-SMA-KE8",
+   "pins": {
+    "1": "CLKOUT",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "SMA",
+   "mpn": "SMA dişi kenar 180°",
+   "desc": "Ölçülen devreyi (DUT) süren saat çıkışı (seçili saat ile aynı faz).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R90",
+   "value": "33Ω",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "Q1_S",
+    "2": "COMP_CLK"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0603SAF330JT5E (33 Ω %1)",
+   "desc": "Q1 → COMP_CLK kaynak sonlandırma (datasheet Rs = 33 Ω).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "TP18",
+   "value": "PROBE",
+   "fp": "ETS2G:TP_RF_GND",
+   "pins": {
+    "1": "COMP_CLK",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "TP2",
+   "mpn": "",
+   "desc": "Ölçüm noktası: COMP_CLK — sinyal pedi + 2.0 mm yanında osiloskop probu için GND pedi",
+   "ds": "",
+   "bom": false
+  },
+  {
+   "ref": "R7",
+   "value": "33Ω",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "Q2_S",
+    "2": "ELT_D"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0603SAF330JT5E (33 Ω %1)",
+   "desc": "Q2 → LVELT20 kaynak sonlandırma.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "TP3",
+   "value": "PROBE",
+   "fp": "ETS2G:TP_RF_GND",
+   "pins": {
+    "1": "ELT_D",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "TP2",
+   "mpn": "",
+   "desc": "Ölçüm noktası: ELT_D — sinyal pedi + 2.0 mm yanında osiloskop probu için GND pedi",
+   "ds": "",
+   "bom": false
+  },
+  {
+   "ref": "R91",
+   "value": "33Ω",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "Q0_S",
+    "2": "T1CKI"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0603SAF330JT5E (33 Ω %1)",
+   "desc": "Q0 → PIC RC0/T1CKI kaynak sonlandırma.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "U3",
+   "value": "MC100LVELT20",
+   "fp": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+   "pins": {
+    "1": "unconnected-(U3-NC-Pad1)",
+    "2": "DLY_IN",
+    "3": "DLY_INN",
+    "4": "unconnected-(U3-NC-Pad4)",
+    "5": "GND",
+    "6": "unconnected-(U3-NC-Pad6)",
+    "7": "ELT_D",
+    "8": "+3V3"
+   },
+   "dnp": false,
+   "part": "MC100LVELT20",
+   "mpn": "onsemi MC100LVELT20DR2G",
+   "desc": "LVCMOS → LVPECL çevirici (gecikme hattını diferansiyel sürer).",
+   "ds": "https://www.onsemi.com/pdf/datasheet/mc100lvelt20-d.pdf",
+   "bom": true
+  },
+  {
+   "ref": "C51",
+   "value": "100nF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "MCF03KTB160104 (100 nF 16 V)",
+   "desc": "U3 Dekuplaj: entegre besleme pinine en yakın, GND viası doğrudan ped yanında",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R9",
+   "value": "130Ω 1%",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "DLY_IN",
+    "2": "+3V3"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0603SAF1300T5E (130 Ω %1 1/10 W)",
+   "desc": "EP195 IN Thevenin üst (alıcı U8 yanında). Datasheet Fig. 9-1 ile aynı.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R8",
+   "value": "82Ω",
+   "fp": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": "DLY_IN",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0805S8J0820T5E (82 Ω %5 1/8 W)",
+   "desc": "EP195 IN Thevenin alt.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R10",
+   "value": "130Ω 1%",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "DLY_INN",
+    "2": "+3V3"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0603SAF1300T5E (130 Ω %1 1/10 W)",
+   "desc": "EP195 I̅N̅ Thevenin üst.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R11",
+   "value": "82Ω",
+   "fp": "Resistor_SMD:R_0805_2012Metric",
+   "pins": {
+    "1": "DLY_INN",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0805S8J0820T5E (82 Ω %5 1/8 W)",
+   "desc": "EP195 I̅N̅ Thevenin alt.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "U8",
+   "value": "SY100EP195VTG",
+   "fp": "Package_QFP:TQFP-32_7x7mm_P0.8mm",
+   "pins": {
+    "1": "DLY_D8",
+    "2": "DLY_D9",
+    "3": "unconnected-(U8-D10-Pad3)",
+    "4": "DLY_IN",
+    "5": "DLY_INN",
+    "6": "unconnected-(U8-VBB-Pad6)",
+    "7": "unconnected-(U8-VEF-Pad7)",
+    "8": "unconnected-(U8-VCF-Pad8)",
+    "9": "GND",
+    "10": "DLY_LEN",
+    "11": "DLY_SMIN",
+    "12": "DLY_SMAX",
+    "13": "+3V3",
+    "14": "unconnected-(U8-~{C}~{A}~{S}~{C}~{A}~{D}~{E}-Pad14)",
+    "15": "unconnected-(U8-CASCADE-Pad15)",
+    "16": "DLY_EN",
+    "17": "unconnected-(U8-NC-Pad17)",
+    "18": "+3V3",
+    "19": "+3V3",
+    "20": "LE_N",
+    "21": "LE",
+    "22": "+3V3",
+    "23": "DLY_D0",
+    "24": "GND",
+    "25": "DLY_D1",
+    "26": "DLY_D2",
+    "27": "DLY_D3",
+    "28": "GND",
+    "29": "DLY_D4",
+    "30": "DLY_D5",
+    "31": "DLY_D6",
+    "32": "DLY_D7"
+   },
+   "dnp": false,
+   "part": "SY100EP195",
+   "mpn": "Microchip SY100EP195VTG",
+   "desc": "10-bit programlanabilir gecikme (2.07 + 0…8.69 ns, ≈8.5 ps/adım). Q/Q̅ → LMH7322 LE/LE̅ (örnekleme anı).",
+   "ds": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/SY100EP195V-3-3V-5V-1-6GHz-Programmable-Delay-DS20006194A.pdf",
+   "bom": true
+  },
+  {
+   "ref": "C44",
+   "value": "10nF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "0603B103J500CT (10 nF 50 V)",
+   "desc": "EP195 VCC (pin 13) — datasheet 0.1 µF + 0.01 µF.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "C45",
+   "value": "100nF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "MCF03KTB160104 (100 nF 16 V)",
+   "desc": "EP195 VCC (pin 13).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "C42",
+   "value": "100nF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "MCF03KTB160104 (100 nF 16 V)",
+   "desc": "EP195 VCC (pin 18/19/22, çıkış katı).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "C43",
+   "value": "10nF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "0603B103J500CT (10 nF 50 V)",
+   "desc": "EP195 VCC (pin 18/19/22) HF.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R18",
+   "value": "4.7k",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "DLY_LEN",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0603SAF4701T5E (4.7 kΩ %1)",
+   "desc": "LEN = 0 → D latch şeffaf (kod anında geçerli).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R19",
+   "value": "4.7k",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "DLY_SMIN",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0603SAF4701T5E (4.7 kΩ %1)",
+   "desc": "SETMIN = 0.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R20",
+   "value": "4.7k",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "DLY_SMAX",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0603SAF4701T5E (4.7 kΩ %1)",
+   "desc": "SETMAX = 0.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R21",
+   "value": "4.7k",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "DLY_EN",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0603SAF4701T5E (4.7 kΩ %1)",
+   "desc": "E̅N̅ = 0 → çıkış etkin.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "U19",
+   "value": "MC100EPT21",
+   "fp": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+   "pins": {
+    "1": "unconnected-(U19-NC-Pad1)",
+    "2": "CMP_P",
+    "3": "CMP_N",
+    "4": "unconnected-(U19-VBB-Pad4)",
+    "5": "GND",
+    "6": "unconnected-(U19-NC-Pad6)",
+    "7": "EPT_Q",
+    "8": "+3V3"
+   },
+   "dnp": false,
+   "part": "MC100EPT21",
+   "mpn": "onsemi MC100EPT21DR2G",
+   "desc": "RSPECL (LMH7322 QA/QA̅) → LVCMOS çevirici.",
+   "ds": "https://www.onsemi.com/pdf/datasheet/mc100ept21-d.pdf",
+   "bom": true
+  },
+  {
+   "ref": "C41",
+   "value": "100nF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "+3V3",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "MCF03KTB160104 (100 nF 16 V)",
+   "desc": "U19 Dekuplaj: entegre besleme pinine en yakın, GND viası doğrudan ped yanında",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R52",
+   "value": "22Ω",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "EPT_Q",
+    "2": "DFF_D"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "RC0603FR-22R (22 Ω %1)",
+   "desc": "Kaynak sonlandırma (EPT21 → DFF D).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "U23",
+   "value": "SN74LVC1G04DCK",
+   "fp": "Package_TO_SOT_SMD:SOT-353_SC-70-5",
+   "pins": {
+    "1": "unconnected-(U23-NC-Pad1)",
+    "2": "COMP_CLK",
+    "3": "GND",
+    "4": "DFF_CLK",
+    "5": "+3V3D"
+   },
+   "dnp": false,
+   "part": "LVC1G04",
+   "mpn": "TI SN74LVC1G04DCKR",
+   "desc": "Saat tersleyici: DFF, saatin DÜŞEN kenarında (T/2) yakalar — karşılaştırıcı o anda örneği tutmaktadır.",
+   "ds": "https://www.ti.com/lit/ds/symlink/sn74lvc1g04.pdf",
+   "bom": true
+  },
+  {
+   "ref": "C55",
+   "value": "100nF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "+3V3D",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "MCF03KTB160104 (100 nF 16 V)",
+   "desc": "U23 Dekuplaj: entegre besleme pinine en yakın, GND viası doğrudan ped yanında",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "C56",
+   "value": "1µF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "+3V3D",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "CL10A105KA8NNNC (1 µF 25 V)",
+   "desc": "U23 toplu dekuplaj.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "U24",
+   "value": "SN74LVC1G79DCK",
+   "fp": "Package_TO_SOT_SMD:SOT-353_SC-70-5",
+   "pins": {
+    "1": "DFF_D",
+    "2": "DFF_CLK",
+    "3": "GND",
+    "4": "SAMPLE",
+    "5": "+3V3D"
+   },
+   "dnp": false,
+   "part": "LVC1G79",
+   "mpn": "TI SN74LVC1G79DCKR",
+   "desc": "Örnek bitini yakalar (yükselen kenar) ve bir saat periyodu boyunca PIC RB3 için tutar.",
+   "ds": "https://www.ti.com/lit/ds/symlink/sn74lvc1g79.pdf",
+   "bom": true
+  },
+  {
+   "ref": "C57",
+   "value": "100nF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "+3V3D",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "MCF03KTB160104 (100 nF 16 V)",
+   "desc": "U24 Dekuplaj: entegre besleme pinine en yakın, GND viası doğrudan ped yanında",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "C58",
+   "value": "1µF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "+3V3D",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "CL10A105KA8NNNC (1 µF 25 V)",
+   "desc": "U24 toplu dekuplaj.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "U6",
+   "value": "PIC16F1939-I/PT",
+   "fp": "Package_QFP:TQFP-44_10x10mm_P0.8mm",
+   "pins": {
+    "1": "PIC_RX",
+    "2": "DLY_D4",
+    "3": "DLY_D5",
+    "4": "DLY_D6",
+    "5": "DLY_D7",
+    "6": "GND",
+    "7": "+3V3D",
+    "8": "DAC_CS",
+    "9": "DAC_SCK",
+    "10": "DAC_SDI",
+    "11": "SAMPLE",
+    "12": "unconnected-(U6-NC-Pad12)",
+    "13": "unconnected-(U6-NC-Pad13)",
+    "14": "unconnected-(U6-RB4-Pad14)",
+    "15": "unconnected-(U6-RB5-Pad15)",
+    "16": "PGC",
+    "17": "PGD",
+    "18": "MCLR",
+    "19": "POT1",
+    "20": "POT2",
+    "21": "unconnected-(U6-RA2-Pad21)",
+    "22": "unconnected-(U6-RA3-Pad22)",
+    "23": "LED5_A",
+    "24": "unconnected-(U6-RA5-Pad24)",
+    "25": "DLY_D8",
+    "26": "DLY_D9",
+    "27": "CLKSEL",
+    "28": "+3V3D",
+    "29": "GND",
+    "30": "OSC_IN",
+    "31": "CLKOUT_MCU",
+    "32": "T1CKI",
+    "33": "unconnected-(U6-NC-Pad33)",
+    "34": "unconnected-(U6-NC-Pad34)",
+    "35": "OLED_RES_MCU",
+    "36": "unconnected-(U6-RC2-Pad36)",
+    "37": "SCL",
+    "38": "DLY_D0",
+    "39": "DLY_D1",
+    "40": "DLY_D2",
+    "41": "DLY_D3",
+    "42": "SDA",
+    "43": "DAC_LDAC",
+    "44": "PIC_TX"
+   },
+   "dnp": false,
+   "part": "PIC16F1939",
+   "mpn": "Microchip PIC16F1939-I/PT",
+   "desc": "Kontrol: gecikme kodu (RD0–7, RE0–1), DAC (RB0–2 + RC5), örnek okuma (RB3), saat sayma (RC0/T1CKI), OLED (MSSP I²C), UART, potlar (AN0/AN1).",
+   "ds": "https://ww1.microchip.com/downloads/en/DeviceDoc/40001574C.pdf",
+   "bom": true
+  },
+  {
+   "ref": "C53",
+   "value": "100nF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "+3V3D",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "MCF03KTB160104 (100 nF 16 V)",
+   "desc": "PIC VDD (pin 7) Dekuplaj: entegre besleme pinine en yakın, GND viası doğrudan ped yanında",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "C54",
+   "value": "100nF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "+3V3D",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "MCF03KTB160104 (100 nF 16 V)",
+   "desc": "PIC VDD (pin 28) Dekuplaj: entegre besleme pinine en yakın, GND viası doğrudan ped yanında",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "U20",
+   "value": "CB3LV-3I-8M0000",
+   "fp": "Oscillator:Oscillator_SMD_EuroQuartz_XO91-4Pin_7.0x5.0mm",
+   "pins": {
+    "1": "+3V3D",
+    "2": "GND",
+    "3": "OSC_IN",
+    "4": "+3V3D"
+   },
+   "dnp": false,
+   "part": "CB3LV",
+   "mpn": "CTS CB3LV-3I-8M0000",
+   "desc": "8 MHz HCMOS osilatör → PIC CLKIN (ECH + PLL = 32 MHz).",
+   "ds": "https://www.ctscorp.com/wp-content/uploads/2016.12.15-CB3_CB3LV.pdf",
+   "bom": true
+  },
+  {
+   "ref": "C52",
+   "value": "10nF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "+3V3D",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "0603B103J500CT (10 nF 50 V)",
+   "desc": "Osilatör dekuplajı (datasheet CBYPASS ≥ 0.01 µF).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R89",
+   "value": "33Ω",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "CLKOUT_MCU",
+    "2": "CLK1"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0603SAF330JT5E (33 Ω %1)",
+   "desc": "PIC CLKOUT (FOSC/4 = 8 MHz) → Si53361 CLK1 seri sonlandırma.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "TP19",
+   "value": "PROBE",
+   "fp": "ETS2G:TP_RF_GND",
+   "pins": {
+    "1": "OSC_IN",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "TP2",
+   "mpn": "",
+   "desc": "Ölçüm noktası: OSC_IN — sinyal pedi + 2.0 mm yanında osiloskop probu için GND pedi",
+   "ds": "",
+   "bom": false
+  },
+  {
+   "ref": "TP20",
+   "value": "PROBE",
+   "fp": "ETS2G:TP_RF_GND",
+   "pins": {
+    "1": "T1CKI",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "TP2",
+   "mpn": "",
+   "desc": "Ölçüm noktası: T1CKI — sinyal pedi + 2.0 mm yanında osiloskop probu için GND pedi",
+   "ds": "",
+   "bom": false
+  },
+  {
+   "ref": "U11",
+   "value": "MPLAB SNAP",
+   "fp": "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical",
+   "pins": {
+    "1": "MCLR",
+    "2": "+3V3D",
+    "3": "GND",
+    "4": "PGD",
+    "5": "PGC",
+    "6": "unconnected-(U11-Pad6)",
+    "7": "unconnected-(U11-Pad7)",
+    "8": "unconnected-(U11-Pad8)"
+   },
+   "dnp": false,
+   "part": "HDR8",
+   "mpn": "1×8 erkek pin başlık 2.54 mm",
+   "desc": "MPLAB Snap (PG164100) ICSP başlığı: 1 MCLR/VPP, 2 VDD (hedef gerilim algılama), 3 GND, 4 PGD, 5 PGC, 6–8 boş. Snap yalnız LVP programlar (PIC16F1939 LVP=1 fabrika ayarı).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R44",
+   "value": "10k",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "MCLR",
+    "2": "+3V3D"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0603SAJ0103T5E (10 kΩ %5)",
+   "desc": "MCLR pull-up (Snap kılavuzu: 10 kΩ, kondansatör YOK).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "TP13",
+   "value": "PROBE",
+   "fp": "ETS2G:TP_RF_GND",
+   "pins": {
+    "1": "MCLR",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "TP2",
+   "mpn": "",
+   "desc": "Ölçüm noktası: MCLR — sinyal pedi + 2.0 mm yanında osiloskop probu için GND pedi",
+   "ds": "",
+   "bom": false
+  },
+  {
+   "ref": "TP14",
+   "value": "PROBE",
+   "fp": "ETS2G:TP_RF_GND",
+   "pins": {
+    "1": "PGC",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "TP2",
+   "mpn": "",
+   "desc": "Ölçüm noktası: PGC — sinyal pedi + 2.0 mm yanında osiloskop probu için GND pedi",
+   "ds": "",
+   "bom": false
+  },
+  {
+   "ref": "TP15",
+   "value": "PROBE",
+   "fp": "ETS2G:TP_RF_GND",
+   "pins": {
+    "1": "PGD",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "TP2",
+   "mpn": "",
+   "desc": "Ölçüm noktası: PGD — sinyal pedi + 2.0 mm yanında osiloskop probu için GND pedi",
+   "ds": "",
+   "bom": false
+  },
+  {
+   "ref": "U22",
+   "value": "CP2102 HW-598",
+   "fp": "Connector_PinSocket_2.54mm:PinSocket_1x05_P2.54mm_Vertical",
+   "pins": {
+    "1": "unconnected-(U22-Pad1)",
+    "2": "UART_TXD",
+    "3": "UART_RXD",
+    "4": "GND",
+    "5": "unconnected-(U22-Pad5)"
+   },
+   "dnp": false,
+   "part": "HDR5",
+   "mpn": "1×5 dişi soket 2.54 mm",
+   "desc": "CP2102 USB-TTL (HW-598) başlığı — modülün fiziksel sırası: 1 3V3, 2 TXD, 3 RXD, 4 GND, 5 +5V. Modülün 3V3/+5V çıkışları karta BAĞLANMAZ.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R51",
+   "value": "1k",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "UART_TXD",
+    "2": "PIC_RX"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0603SAJ0102T5E (1 kΩ %5 1/10 W)",
+   "desc": "Modül TXD → PIC RX (RC7) seri koruma.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R50",
+   "value": "1k",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "PIC_TX",
+    "2": "UART_RXD"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0603SAJ0102T5E (1 kΩ %5 1/10 W)",
+   "desc": "PIC TX (RC6) → modül RXD seri koruma.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "TP16",
+   "value": "PROBE",
+   "fp": "ETS2G:TP_RF_GND",
+   "pins": {
+    "1": "UART_RXD",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "TP2",
+   "mpn": "",
+   "desc": "Ölçüm noktası: UART_RXD — sinyal pedi + 2.0 mm yanında osiloskop probu için GND pedi",
+   "ds": "",
+   "bom": false
+  },
+  {
+   "ref": "TP17",
+   "value": "PROBE",
+   "fp": "ETS2G:TP_RF_GND",
+   "pins": {
+    "1": "UART_TXD",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "TP2",
+   "mpn": "",
+   "desc": "Ölçüm noktası: UART_TXD — sinyal pedi + 2.0 mm yanında osiloskop probu için GND pedi",
+   "ds": "",
+   "bom": false
+  },
+  {
+   "ref": "H1",
+   "value": "OLED 2.42\"",
+   "fp": "Connector_PinSocket_2.54mm:PinSocket_1x07_P2.54mm_Vertical",
+   "pins": {
+    "1": "GND",
+    "2": "OLED_VCC",
+    "3": "OLED_SCL",
+    "4": "OLED_SDA",
+    "5": "OLED_RES",
+    "6": "GND",
+    "7": "GND"
+   },
+   "dnp": false,
+   "part": "HDR7",
+   "mpn": "1×7 dişi soket 2.54 mm",
+   "desc": "2.42\" 128×64 SSD1309 OLED (I²C modu, adres 0x3C): 1 GND, 2 VCC, 3 SCK/SCL, 4 SDA, 5 RES, 6 DC = GND, 7 CS = GND.",
+   "ds": "",
+   "bom": false
+  },
+  {
+   "ref": "L3",
+   "value": "BLM18AG102",
+   "fp": "Inductor_SMD:L_0603_1608Metric",
+   "pins": {
+    "1": "+3V3D",
+    "2": "OLED_VCC"
+   },
+   "dnp": false,
+   "part": "FB",
+   "mpn": "Murata BLM18AG102SN1D",
+   "desc": "OLED besleme ferriti (dijital gürültü ayrımı).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "C72",
+   "value": "100nF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "OLED_VCC",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "MCF03KTB160104 (100 nF 16 V)",
+   "desc": "OLED VCC dekuplajı.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "C73",
+   "value": "4.7µF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "OLED_VCC",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "MCF03KTX100475 (4.7 µF 10 V)",
+   "desc": "OLED VCC toplu dekuplaj.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R55",
+   "value": "4.7k",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "SCL",
+    "2": "+3V3D"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0603SAF4701T5E (4.7 kΩ %1)",
+   "desc": "I²C SCL pull-up.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R56",
+   "value": "4.7k",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "SDA",
+    "2": "+3V3D"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0603SAF4701T5E (4.7 kΩ %1)",
+   "desc": "I²C SDA pull-up.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R58",
+   "value": "100Ω",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "SCL",
+    "2": "OLED_SCL"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "WR06X1000FGL (100 Ω %1 1/10 W)",
+   "desc": "SCL seri koruma.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R57",
+   "value": "100Ω",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "SDA",
+    "2": "OLED_SDA"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "WR06X1000FGL (100 Ω %1 1/10 W)",
+   "desc": "SDA seri koruma.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R84",
+   "value": "220Ω",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "OLED_RES_MCU",
+    "2": "OLED_RES"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0603SAF2200T5E (220 Ω %1)",
+   "desc": "RES seri direnç: RC1, 200 nF'ı (C74 + modüldeki 100 nF) doğrudan boşaltmasın.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R59",
+   "value": "10k",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "OLED_RES",
+    "2": "+3V3D"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0603SAJ0103T5E (10 kΩ %5)",
+   "desc": "RES pull-up.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "C74",
+   "value": "100nF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "OLED_RES",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "MCF03KTB160104 (100 nF 16 V)",
+   "desc": "RES açılış gecikmesi (≥3 µs LOW).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "U26",
+   "value": "B10K SEC/DIV",
+   "fp": "Potentiometer_THT:Potentiometer_Alps_RK09K_Single_Vertical",
+   "pins": {
+    "1": "+3V3D",
+    "2": "POT1_W",
+    "3": "GND"
+   },
+   "dnp": false,
+   "part": "POT",
+   "mpn": "B10K 9 mm dikey pot (Excel'de yok)",
+   "desc": "SEC/DIV ayarı (AN0).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R68",
+   "value": "1k",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "POT1_W",
+    "2": "POT1"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0603SAJ0102T5E (1 kΩ %5 1/10 W)",
+   "desc": "Pot 1 RC filtre direnci.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "C78",
+   "value": "100nF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "POT1",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "MCF03KTB160104 (100 nF 16 V)",
+   "desc": "Pot 1 RC filtre (τ = 0.1 ms) + ADC örnekleme kapasitesi.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "U27",
+   "value": "B10K VOLTS/DIV",
+   "fp": "Potentiometer_THT:Potentiometer_Alps_RK09K_Single_Vertical",
+   "pins": {
+    "1": "+3V3D",
+    "2": "POT2_W",
+    "3": "GND"
+   },
+   "dnp": false,
+   "part": "POT",
+   "mpn": "B10K 9 mm dikey pot (Excel'de yok)",
+   "desc": "VOLTS/DIV ayarı (AN1).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R69",
+   "value": "1k",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "POT2_W",
+    "2": "POT2"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0603SAJ0102T5E (1 kΩ %5 1/10 W)",
+   "desc": "Pot 2 RC filtre direnci.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "C77",
+   "value": "100nF",
+   "fp": "Capacitor_SMD:C_0603_1608Metric",
+   "pins": {
+    "1": "POT2",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "C",
+   "mpn": "MCF03KTB160104 (100 nF 16 V)",
+   "desc": "Pot 2 RC filtre.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "LED5",
+   "value": "KIRMIZI",
+   "fp": "LED_SMD:LED_0603_1608Metric",
+   "pins": {
+    "1": "LED5_K",
+    "2": "LED5_A"
+   },
+   "dnp": false,
+   "part": "LED",
+   "mpn": "LTST-C190KRKT (0603 kırmızı)",
+   "desc": "Durum LED'i (RA4, aktif yüksek, ≈1.2 mA).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "R49",
+   "value": "1k",
+   "fp": "Resistor_SMD:R_0603_1608Metric",
+   "pins": {
+    "1": "LED5_K",
+    "2": "GND"
+   },
+   "dnp": false,
+   "part": "R",
+   "mpn": "0603SAJ0102T5E (1 kΩ %5 1/10 W)",
+   "desc": "LED5 akım direnci.",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "SCREW1",
+   "value": "M3",
+   "fp": "MountingHole:MountingHole_3.2mm_M3_Pad_Via",
+   "pins": {
+    "1": "GND"
+   },
+   "dnp": false,
+   "part": "MH",
+   "mpn": "M3 vida + aralayıcı",
+   "desc": "M3 montaj deliği — kaplamalı, GND'ye bağlı (şasi/ekran sürekliliği).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "SCREW2",
+   "value": "M3",
+   "fp": "MountingHole:MountingHole_3.2mm_M3_Pad_Via",
+   "pins": {
+    "1": "GND"
+   },
+   "dnp": false,
+   "part": "MH",
+   "mpn": "M3 vida + aralayıcı",
+   "desc": "M3 montaj deliği — kaplamalı, GND'ye bağlı (şasi/ekran sürekliliği).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "SCREW3",
+   "value": "M3",
+   "fp": "MountingHole:MountingHole_3.2mm_M3_Pad_Via",
+   "pins": {
+    "1": "GND"
+   },
+   "dnp": false,
+   "part": "MH",
+   "mpn": "M3 vida + aralayıcı",
+   "desc": "M3 montaj deliği — kaplamalı, GND'ye bağlı (şasi/ekran sürekliliği).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "SCREW4",
+   "value": "M3",
+   "fp": "MountingHole:MountingHole_3.2mm_M3_Pad_Via",
+   "pins": {
+    "1": "GND"
+   },
+   "dnp": false,
+   "part": "MH",
+   "mpn": "M3 vida + aralayıcı",
+   "desc": "M3 montaj deliği — kaplamalı, GND'ye bağlı (şasi/ekran sürekliliği).",
+   "ds": "",
+   "bom": true
+  },
+  {
+   "ref": "SCREW5",
+   "value": "M3",
+   "fp": "MountingHole:MountingHole_3.2mm_M3_Pad_Via",
+   "pins": {
+    "1": "GND"
+   },
+   "dnp": false,
+   "part": "MH",
+   "mpn": "M3 vida + aralayıcı",
+   "desc": "M3 montaj deliği — kaplamalı, GND'ye bağlı (şasi/ekran sürekliliği).",
+   "ds": "",
+   "bom": true
+  }
+ ],
+ "nets": [
+  {
+   "name": "GND",
+   "cls": "GND",
+   "imax": 0
+  },
+  {
+   "name": "VIN_RAW",
+   "cls": "PWRHI",
+   "imax": 1
+  },
+  {
+   "name": "+12V",
+   "cls": "PWRHI",
+   "imax": 1
+  },
+  {
+   "name": "SW_P",
+   "cls": "PWRHI",
+   "imax": 1.5
+  },
+  {
+   "name": "FB_P",
+   "cls": "ANA",
+   "imax": 0
+  },
+  {
+   "name": "+5V0",
+   "cls": "PWRHI",
+   "imax": 1
+  },
+  {
+   "name": "FB_P2",
+   "cls": "ANA",
+   "imax": 0
+  },
+  {
+   "name": "+5V0F",
+   "cls": "PWR",
+   "imax": 0.8
+  },
+  {
+   "name": "ADJ3",
+   "cls": "ANA",
+   "imax": 0
+  },
+  {
+   "name": "+3V3",
+   "cls": "PWR",
+   "imax": 0.6
+  },
+  {
+   "name": "ADJ_M",
+   "cls": "ANA",
+   "imax": 0
+  },
+  {
+   "name": "+3V3D",
+   "cls": "PWR",
+   "imax": 0.2
+  },
+  {
+   "name": "LED4_K",
+   "cls": "DIG",
+   "imax": 0
+  },
+  {
+   "name": "LED2_K",
+   "cls": "DIG",
+   "imax": 0
+  },
+  {
+   "name": "+5V",
+   "cls": "PWR",
+   "imax": 0.1
+  },
+  {
+   "name": "LED1_K",
+   "cls": "DIG",
+   "imax": 0
+  },
+  {
+   "name": "-8V",
+   "cls": "NEG",
+   "imax": 0.5
+  },
+  {
+   "name": "SW_N",
+   "cls": "PWRHI",
+   "imax": 1
+  },
+  {
+   "name": "FB_N",
+   "cls": "ANA",
+   "imax": 0
+  },
+  {
+   "name": "-8VF",
+   "cls": "NEG",
+   "imax": 0.2
+  },
+  {
+   "name": "-5V",
+   "cls": "NEG",
+   "imax": 0.2
+  },
+  {
+   "name": "LED3_K",
+   "cls": "NEG",
+   "imax": 0
+  },
+  {
+   "name": "RF_IN",
+   "cls": "RF50",
+   "imax": 0
+  },
+  {
+   "name": "RF_MID",
+   "cls": "RF50",
+   "imax": 0
+  },
+  {
+   "name": "RF_ATT",
+   "cls": "RF50",
+   "imax": 0
+  },
+  {
+   "name": "VTH",
+   "cls": "ANA",
+   "imax": 0
+  },
+  {
+   "name": "LE",
+   "cls": "RF50",
+   "imax": 0
+  },
+  {
+   "name": "LE_N",
+   "cls": "RF50",
+   "imax": 0
+  },
+  {
+   "name": "INBP",
+   "cls": "ANA",
+   "imax": 0
+  },
+  {
+   "name": "INBN",
+   "cls": "ANA",
+   "imax": 0
+  },
+  {
+   "name": "LEBP",
+   "cls": "DIG",
+   "imax": 0
+  },
+  {
+   "name": "LEBN",
+   "cls": "DIG",
+   "imax": 0
+  },
+  {
+   "name": "CMP_P",
+   "cls": "RF50",
+   "imax": 0
+  },
+  {
+   "name": "CMP_N",
+   "cls": "RF50",
+   "imax": 0
+  },
+  {
+   "name": "VREF",
+   "cls": "ANA",
+   "imax": 0
+  },
+  {
+   "name": "DAC_CS",
+   "cls": "DIG",
+   "imax": 0
+  },
+  {
+   "name": "DAC_SCK",
+   "cls": "DIG",
+   "imax": 0
+  },
+  {
+   "name": "DAC_SDI",
+   "cls": "DIG",
+   "imax": 0
+  },
+  {
+   "name": "DAC_LDAC",
+   "cls": "DIG",
+   "imax": 0
+  },
+  {
+   "name": "VDAC",
+   "cls": "ANA",
+   "imax": 0
+  },
+  {
+   "name": "OPA_INP",
+   "cls": "ANA",
+   "imax": 0
+  },
+  {
+   "name": "OPA_INN",
+   "cls": "ANA",
+   "imax": 0
+  },
+  {
+   "name": "OPA_OUT",
+   "cls": "ANA",
+   "imax": 0
+  },
+  {
+   "name": "FB_MID",
+   "cls": "ANA",
+   "imax": 0
+  },
+  {
+   "name": "REF_MID",
+   "cls": "ANA",
+   "imax": 0
+  },
+  {
+   "name": "TRIG_IN",
+   "cls": "FAST",
+   "imax": 0
+  },
+  {
+   "name": "TRIG_A",
+   "cls": "FAST",
+   "imax": 0
+  },
+  {
+   "name": "TRIG_Y",
+   "cls": "FAST",
+   "imax": 0
+  },
+  {
+   "name": "CLK0",
+   "cls": "FAST",
+   "imax": 0
+  },
+  {
+   "name": "CLK1",
+   "cls": "FAST",
+   "imax": 0
+  },
+  {
+   "name": "CLKSEL",
+   "cls": "DIG",
+   "imax": 0
+  },
+  {
+   "name": "Q0_S",
+   "cls": "FAST",
+   "imax": 0
+  },
+  {
+   "name": "Q1_S",
+   "cls": "FAST",
+   "imax": 0
+  },
+  {
+   "name": "Q2_S",
+   "cls": "FAST",
+   "imax": 0
+  },
+  {
+   "name": "CKO3",
+   "cls": "FAST",
+   "imax": 0
+  },
+  {
+   "name": "CKO4",
+   "cls": "FAST",
+   "imax": 0
+  },
+  {
+   "name": "CKO5",
+   "cls": "FAST",
+   "imax": 0
+  },
+  {
+   "name": "CKO6",
+   "cls": "FAST",
+   "imax": 0
+  },
+  {
+   "name": "CKO7",
+   "cls": "FAST",
+   "imax": 0
+  },
+  {
+   "name": "CLKOUT",
+   "cls": "RF50",
+   "imax": 0
+  },
+  {
+   "name": "COMP_CLK",
+   "cls": "FAST",
+   "imax": 0
+  },
+  {
+   "name": "ELT_D",
+   "cls": "FAST",
+   "imax": 0
+  },
+  {
+   "name": "T1CKI",
+   "cls": "FAST",
+   "imax": 0
+  },
+  {
+   "name": "DLY_IN",
+   "cls": "RF50",
+   "imax": 0
+  },
+  {
+   "name": "DLY_INN",
+   "cls": "RF50",
+   "imax": 0
+  },
+  {
+   "name": "DLY_D0",
+   "cls": "DIG",
+   "imax": 0
+  },
+  {
+   "name": "DLY_D1",
+   "cls": "DIG",
+   "imax": 0
+  },
+  {
+   "name": "DLY_D2",
+   "cls": "DIG",
+   "imax": 0
+  },
+  {
+   "name": "DLY_D3",
+   "cls": "DIG",
+   "imax": 0
+  },
+  {
+   "name": "DLY_D4",
+   "cls": "DIG",
+   "imax": 0
+  },
+  {
+   "name": "DLY_D5",
+   "cls": "DIG",
+   "imax": 0
+  },
+  {
+   "name": "DLY_D6",
+   "cls": "DIG",
+   "imax": 0
+  },
+  {
+   "name": "DLY_D7",
+   "cls": "DIG",
+   "imax": 0
+  },
+  {
+   "name": "DLY_D8",
+   "cls": "DIG",
+   "imax": 0
+  },
+  {
+   "name": "DLY_D9",
+   "cls": "DIG",
+   "imax": 0
+  },
+  {
+   "name": "DLY_LEN",
+   "cls": "DIG",
+   "imax": 0
+  },
+  {
+   "name": "DLY_SMIN",
+   "cls": "DIG",
+   "imax": 0
+  },
+  {
+   "name": "DLY_SMAX",
+   "cls": "DIG",
+   "imax": 0
+  },
+  {
+   "name": "DLY_EN",
+   "cls": "DIG",
+   "imax": 0
+  },
+  {
+   "name": "EPT_Q",
+   "cls": "FAST",
+   "imax": 0
+  },
+  {
+   "name": "DFF_D",
+   "cls": "FAST",
+   "imax": 0
+  },
+  {
+   "name": "DFF_CLK",
+   "cls": "FAST",
+   "imax": 0
+  },
+  {
+   "name": "SAMPLE",
+   "cls": "DIG",
+   "imax": 0
+  },
+  {
+   "name": "MCLR",
+   "cls": "DIG",
+   "imax": 0
+  },
+  {
+   "name": "OSC_IN",
+   "cls": "FAST",
+   "imax": 0
+  },
+  {
+   "name": "CLKOUT_MCU",
+   "cls": "FAST",
+   "imax": 0
+  },
+  {
+   "name": "POT1",
+   "cls": "ANA",
+   "imax": 0
+  },
+  {
+   "name": "POT2",
+   "cls": "ANA",
+   "imax": 0
+  },
+  {
+   "name": "LED5_A",
+   "cls": "DIG",
+   "imax": 0
+  },
+  {
+   "name": "OLED_RES_MCU",
+   "cls": "DIG",
+   "imax": 0
+  },
+  {
+   "name": "SCL",
+   "cls": "DIG",
+   "imax": 0
+  },
+  {
+   "name": "SDA",
+   "cls": "DIG",
+   "imax": 0
+  },
+  {
+   "name": "PIC_TX",
+   "cls": "DIG",
+   "imax": 0
+  },
+  {
+   "name": "PIC_RX",
+   "cls": "DIG",
+   "imax": 0
+  },
+  {
+   "name": "PGC",
+   "cls": "DIG",
+   "imax": 0
+  },
+  {
+   "name": "PGD",
+   "cls": "DIG",
+   "imax": 0
+  },
+  {
+   "name": "UART_TXD",
+   "cls": "DIG",
+   "imax": 0
+  },
+  {
+   "name": "UART_RXD",
+   "cls": "DIG",
+   "imax": 0
+  },
+  {
+   "name": "OLED_VCC",
+   "cls": "PWR",
+   "imax": 0
+  },
+  {
+   "name": "OLED_SCL",
+   "cls": "DIG",
+   "imax": 0
+  },
+  {
+   "name": "OLED_SDA",
+   "cls": "DIG",
+   "imax": 0
+  },
+  {
+   "name": "OLED_RES",
+   "cls": "DIG",
+   "imax": 0
+  },
+  {
+   "name": "POT1_W",
+   "cls": "ANA",
+   "imax": 0
+  },
+  {
+   "name": "POT2_W",
+   "cls": "ANA",
+   "imax": 0
+  },
+  {
+   "name": "LED5_K",
+   "cls": "DIG",
+   "imax": 0
+  },
+  {
+   "name": "unconnected-(U1-NC-Pad1)",
+   "cls": "NC",
+   "imax": 0
+  },
+  {
+   "name": "unconnected-(U3-NC-Pad1)",
+   "cls": "NC",
+   "imax": 0
+  },
+  {
+   "name": "unconnected-(U3-NC-Pad4)",
+   "cls": "NC",
+   "imax": 0
+  },
+  {
+   "name": "unconnected-(U3-NC-Pad6)",
+   "cls": "NC",
+   "imax": 0
+  },
+  {
+   "name": "unconnected-(U6-NC-Pad12)",
+   "cls": "NC",
+   "imax": 0
+  },
+  {
+   "name": "unconnected-(U6-NC-Pad13)",
+   "cls": "NC",
+   "imax": 0
+  },
+  {
+   "name": "unconnected-(U6-NC-Pad33)",
+   "cls": "NC",
+   "imax": 0
+  },
+  {
+   "name": "unconnected-(U6-NC-Pad34)",
+   "cls": "NC",
+   "imax": 0
+  },
+  {
+   "name": "unconnected-(U6-RA2-Pad21)",
+   "cls": "NC",
+   "imax": 0
+  },
+  {
+   "name": "unconnected-(U6-RA3-Pad22)",
+   "cls": "NC",
+   "imax": 0
+  },
+  {
+   "name": "unconnected-(U6-RA5-Pad24)",
+   "cls": "NC",
+   "imax": 0
+  },
+  {
+   "name": "unconnected-(U6-RB4-Pad14)",
+   "cls": "NC",
+   "imax": 0
+  },
+  {
+   "name": "unconnected-(U6-RB5-Pad15)",
+   "cls": "NC",
+   "imax": 0
+  },
+  {
+   "name": "unconnected-(U6-RC2-Pad36)",
+   "cls": "NC",
+   "imax": 0
+  },
+  {
+   "name": "unconnected-(U8-CASCADE-Pad15)",
+   "cls": "NC",
+   "imax": 0
+  },
+  {
+   "name": "unconnected-(U8-D10-Pad3)",
+   "cls": "NC",
+   "imax": 0
+  },
+  {
+   "name": "unconnected-(U8-NC-Pad17)",
+   "cls": "NC",
+   "imax": 0
+  },
+  {
+   "name": "unconnected-(U8-VBB-Pad6)",
+   "cls": "NC",
+   "imax": 0
+  },
+  {
+   "name": "unconnected-(U8-VCF-Pad8)",
+   "cls": "NC",
+   "imax": 0
+  },
+  {
+   "name": "unconnected-(U8-VEF-Pad7)",
+   "cls": "NC",
+   "imax": 0
+  },
+  {
+   "name": "unconnected-(U8-~{C}~{A}~{S}~{C}~{A}~{D}~{E}-Pad14)",
+   "cls": "NC",
+   "imax": 0
+  },
+  {
+   "name": "unconnected-(U11-Pad6)",
+   "cls": "NC",
+   "imax": 0
+  },
+  {
+   "name": "unconnected-(U11-Pad7)",
+   "cls": "NC",
+   "imax": 0
+  },
+  {
+   "name": "unconnected-(U11-Pad8)",
+   "cls": "NC",
+   "imax": 0
+  },
+  {
+   "name": "unconnected-(U17-NC-Pad1)",
+   "cls": "NC",
+   "imax": 0
+  },
+  {
+   "name": "unconnected-(U17-NC-Pad5)",
+   "cls": "NC",
+   "imax": 0
+  },
+  {
+   "name": "unconnected-(U17-NC-Pad8)",
+   "cls": "NC",
+   "imax": 0
+  },
+  {
+   "name": "unconnected-(U18-QB-Pad20)",
+   "cls": "NC",
+   "imax": 0
+  },
+  {
+   "name": "unconnected-(U18-RHREFA-Pad9)",
+   "cls": "NC",
+   "imax": 0
+  },
+  {
+   "name": "unconnected-(U18-RHREFB-Pad10)",
+   "cls": "NC",
+   "imax": 0
+  },
+  {
+   "name": "unconnected-(U18-RHYSA-Pad6)",
+   "cls": "NC",
+   "imax": 0
+  },
+  {
+   "name": "unconnected-(U18-RHYSB-Pad13)",
+   "cls": "NC",
+   "imax": 0
+  },
+  {
+   "name": "unconnected-(U18-~{QB}-Pad19)",
+   "cls": "NC",
+   "imax": 0
+  },
+  {
+   "name": "unconnected-(U19-NC-Pad1)",
+   "cls": "NC",
+   "imax": 0
+  },
+  {
+   "name": "unconnected-(U19-NC-Pad6)",
+   "cls": "NC",
+   "imax": 0
+  },
+  {
+   "name": "unconnected-(U19-VBB-Pad4)",
+   "cls": "NC",
+   "imax": 0
+  },
+  {
+   "name": "unconnected-(U22-Pad1)",
+   "cls": "NC",
+   "imax": 0
+  },
+  {
+   "name": "unconnected-(U22-Pad5)",
+   "cls": "NC",
+   "imax": 0
+  },
+  {
+   "name": "unconnected-(U23-NC-Pad1)",
+   "cls": "NC",
+   "imax": 0
+  }
+ ]
+}

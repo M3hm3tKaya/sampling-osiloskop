@@ -1,0 +1,58 @@
+OPA141AIDR
+LMH7322SQ/NOPB
+SY100EP195VTG
+SI53361-B-GM
+MC100LVELT20DR2G
+MC100EPT21DR2G
+MCP1501-20E/SN
+SN74LVC1G17DBVR
+MCP4921-E/SN
+SN74LVC1G04DCKR
+SN74LVC1G79DCKR
+MC79M05CDTRKG
+L78M05ABDT-TR
+AZ1117CH-3.3TRG1
+PIC16F1939-I/PT
+CB3LV-3I-8M0000
+SRI1207-101M
+MRW-025V221MF105-T/R
+MRW-035V101ME077-T/R
+SS34-MD
+LM2596DSADJR4G
+SMA EDGE 180° PCB Konnektör
+LTST-C190KRKT
+LM1085ISX-ADJ/NOPB
+PG164100 Microchip MPLAB
+i2c, 2.42inch OLED
+SS14-MD
+SMBJ15A-HT
+FSMD150-24R
+B5819W
+L-KLS7-TS6604-5.5-180-B
+CP2102 USB 2.0 UART TTL HW-598
+
+
+
+burda kullanmanı istediğim tvs diyot,ptc pylaştım bunalrı girişt +12vye dorğudan ptc ve de çıkışını tvs ters poalrkaa üstüdnen gndye bağlamanı siityroum , ksıa devre eşik votlajı aşma durmudan koruam ve de ters poalrite koruam için
+
+ ve schottkyler bunalr gneel oalrak koruma amaçlı regüaltr ksımdıan yer almalı
+regülatör ksımının alüminyum kapasitör ve , filtre oarak kullanamnaı istediğim 22uh ve negatif votlaj üreten devrede de 100uh part noları belirttim
+
+2 adet part nosunu payalştığım 3.3v regüaltör, bunun girişine adj lineer regüaltör lm1085li olan ve bunun girişi +12v beslemeye
++5v regüaltör dorğudan +12v giriş
+-5v girişe ise -8.12v üretmek için lm2596 converteri bağla ancak burda lm2596dan gelecek anahatrlam gürltüüs kesilemsi için eğer ugyjun görüyrosun partno paylaşştığım 22uh ve ordan çıkışını gndye bağlaaycak 100uf ve 100nf ile filtre olutrulmalı 7905 girmeden önce
+
+tüm kompoennt yandaın kullanıcalk 100nf,10n,1uf gibi decoupling kaapsitörlerde kılfıalrda 0603 kullan genel aorlak eğer aln sıkıntısı yaaşsan 0402 kulalanbilrsin
+
+translator,clock sinyal gibi ksısalrda aht sonaldnırma oalrak 50r direnç olmalı ben buralarda 130r ve 82r thevenein çifti kullandım burda bunalrın eşdeğer empedansı hem 50r empdeasna uyyor hemde alcıı verici tarafalrda sinyaklerin uyuşmasıan belki bir aktkısı oalbilri emin değilim
+
+verdiğim parçalarda sinayllerde uyuşmazlık var mıdır ve bunalr genel oalrka açık meitter yapılı bu yzüden de 50r hat sonlandırmaya alternatif aolrak kullandığım 130-82r bağlantısıs akım çekip sinyalin oluasına aktkı sağalr
+
+dac,opa141,vref iel hedefleen : picten gelen 12 bti veriyi 0-2.048v olarak dac çıkıştan almak bruda 0-4095 bit yani 4096 bit 2.048vye denk gedliğiden her bti artışdaın dacden 0.5mv artış olmalı, burda bu 0-2.048v opa141e sağlanan +-5v ile ve de uygun feedback bağalntısı iel akznacı 2ye ayarlayıp çıkışta bu 0-2.048v yerine +-2.048v olmalı vedde bu devrenin comparator olan lmh7322nin ina- girişien verilmeli ve bu da ölçülcek rf sinyali +-2.048v ile sınrıalr çünkü burdna yollana referans votlajı bu ayarda dolaysıyal
+rf sinyali dorğduan lmh7322 ina+ verek yerien araya bir 9.54db yani 3 kat zayıflatan pi bağalntılı bri attenautor tasarlaman lazım böylece ölülcek rf sinyal +-6.144vp ye sahip oalbilr
+onun dışdaın lmh7322 2 kanalı bir comaprator biz a kanalı kullanıcaz dolasyıyal a kanalının latch pinleirend e bağalntıyı delay lien entergemiz oaln sy100epten alamlısın burd d auygun hat sonaldırma direnci ve sinaylleirn uyutuğdaun mein olalıyız ve lh7322 kullanılmayn b kanalı iel igli pinler eğer gerekiyrosa botşa brıkaılamlıv eaygerekiyrosa uygun dirençlerle seir baağlntıalrı yapılıp uygun votlajlarla besneöli boşta kalan pinin grültü yapm ihtimalien karşı
+
+devrede +-5v sadece lmh7322 simetrik besme oalrak giriş besleme pinelirdne ve opa141 beslme pinelirdne olcauk onun dışıdna devrede her eyrde +3.3v ile beslme salanıcak 
+
+ve de lm2596dan gelecek beslmede aradaki filtenin bu anahtarlama gürltüsünü sönümlediğiden emin olalıyzı çünkü +5v hattıdna bir anhatrlam yok eğer -5v hattıdan nhatarlam gürltüsü olrusa simterik ebslene  entegreelrde ölçüm hassasşyeti bozualbilr
+Lmh7322 çıkışında 3.3v ile besledim sinyal açsısıdna uyuşmaıs için 

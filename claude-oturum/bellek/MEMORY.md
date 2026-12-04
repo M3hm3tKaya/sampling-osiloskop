@@ -1,0 +1,3 @@
+- [Kullanıcı profili](user-profile.md) — Türkçe, RF/donanım tasarımcısı, maksimum titizlik + sürekli doğrulama ister
+- [Kurulum yetkisi](install-permission.md) — gerekli araçları sormadan kurma yetkisi; CLI ile bağımsız doğrulama tercih
+- [ETS-2G proje yapısı](ets2g-project-structure.md) — rev2 (kullanıcı şeması), design.js tek kaynak, npm run all(:route), KiCad modal-diyalog tuzakları, EasyEDA CLI sınırları

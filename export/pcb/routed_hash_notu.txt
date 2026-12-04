@@ -1,0 +1,5 @@
+2026-12-05: routed_hash 00f39ee1d2cfb464 olarak güncellendi (yeniden yönlendirme yapılmadı).
+Neden: SMA pedleri kenar açıklığı için 4.5 → 3.8 mm kısaltıldı (merkez aynı). Hazırlık kartındaki tek fark
+SMA toprak pedlerinin GND fanout saplamaları/viaları ile ardışık GND fanout via konumları (18 öğe, hepsi GND).
+Ped konum/netleri birebir aynı. GND Freerouting'de yok sayılır. Doğrulama: son kartta KiCad DRC
+(--refill-zones --schematic-parity) 0 hata, 0 uyarı, 0 bağlantısız, 0 eşlik sorunu.

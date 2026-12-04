@@ -1,0 +1,87 @@
+2026-12-04 21:17:30.860 INFO   Freerouting v2.6.0 (build-date: 2026-11-25)
+2026-12-04 21:17:31.133 INFO   Hardware: 12 CPU cores, 612 CPU score, 7976 MB RAM
+2026-12-04 21:17:31.137 WARN   GUI is disabled and you don't have a console available, so the only feedback from Freerouting is in the log.
+2026-12-04 21:17:32.242 WARN   The '-inc' command-line flag is deprecated and will be removed in a future release; use '--router.autorouter.ignore_net_classes' instead.
+2026-12-04 21:17:32.535 INFO   [FDBF21\9D539E] Loading board file 'ETS-2G.dsn'...
+2026-12-04 21:17:32.558 WARN   Non-ansi character 'Ω' found at position 4123 just after '10k 1%'.
+2026-12-04 21:17:32.558 WARN   Non-ansi character 'Ω' found at position 4455 just after '10.0k 0.1%'.
+2026-12-04 21:17:32.559 WARN   Non-ansi character 'Ω' found at position 5312 just after '470µF/25V lowESR'.
+2026-12-04 21:17:32.559 WARN   Non-ansi character 'Ω' found at position 5414 just after '470µF/25V lowESR'.
+2026-12-04 21:17:32.559 WARN   Non-ansi character 'Ω' found at position 5466 just after '470µF/25V lowESR'.
+2026-12-04 21:17:32.559 WARN   Non-ansi character 'Ω' found at position 5517 just after '470µF/25V lowESR'.
+2026-12-04 21:17:32.559 WARN   Non-ansi character 'Ω' found at position 5569 just after '470µF/25V lowESR'.
+2026-12-04 21:17:32.560 WARN   Non-ansi character 'Ω' found at position 5620 just after '470µF/25V lowESR'.
+2026-12-04 21:17:32.560 WARN   Non-ansi character 'Ω' found at position 5672 just after '470µF/25V lowESR'.
+2026-12-04 21:17:32.560 WARN   Non-ansi character 'Ω' found at position 5779 just after '470µF/25V lowESR'.
+2026-12-04 21:17:32.560 WARN   Non-ansi character 'Ω' found at position 6474 just after '470µF/25V lowESR'.
+2026-12-04 21:17:32.560 WARN   Non-ansi character 'Ω' found at position 6812 just after '100Ω 1% 0.25W'.
+2026-12-04 21:17:32.560 WARN   Non-ansi character 'Ω' found at position 6862 just after '100Ω 1% 0.25W'.
+2026-12-04 21:17:32.560 WARN   Non-ansi character 'Ω' found at position 6911 just after '100Ω 1% 0.25W'.
+2026-12-04 21:17:32.560 WARN   Non-ansi character 'Ω' found at position 6962 just after '100Ω 1% 0.25W'.
+2026-12-04 21:17:32.560 WARN   Non-ansi character 'Ω' found at position 7012 just after '100Ω 1% 0.25W'.
+2026-12-04 21:17:32.561 WARN   Non-ansi character 'Ω' found at position 7061 just after '100Ω 1% 0.25W'.
+2026-12-04 21:17:32.561 WARN   Non-ansi character 'Ω' found at position 7111 just after '100Ω 1% 0.25W'.
+2026-12-04 21:17:32.561 WARN   Non-ansi character 'Ω' found at position 7160 just after '100Ω 1% 0.25W'.
+2026-12-04 21:17:32.561 WARN   Non-ansi character 'Ω' found at position 7211 just after '100Ω 1% 0.25W'.
+2026-12-04 21:17:32.561 WARN   Non-ansi character 'Ω' found at position 10016 just after '10nF C0G'.
+2026-12-04 21:17:32.562 WARN   Non-ansi character 'Ω' found at position 10066 just after '10nF C0G'.
+2026-12-04 21:17:32.562 WARN   Non-ansi character 'Ω' found at position 10116 just after '10nF C0G'.
+2026-12-04 21:17:32.562 WARN   Non-ansi character 'Ω' found at position 10228 just after '49.9Ω 1%'.
+2026-12-04 21:17:32.563 WARN   Non-ansi character 'Ω' found at position 10329 just after '49.9Ω 1%'.
+2026-12-04 21:17:32.563 WARN   Non-ansi character 'Ω' found at position 10380 just after '49.9Ω 1%'.
+2026-12-04 21:17:32.563 WARN   Non-ansi character 'Ω' found at position 10430 just after '49.9Ω 1%'.
+2026-12-04 21:17:32.563 WARN   Non-ansi character 'Ω' found at position 10481 just after '49.9Ω 1%'.
+2026-12-04 21:17:32.563 WARN   Non-ansi character 'Ω' found at position 10531 just after '49.9Ω 1%'.
+2026-12-04 21:17:32.563 WARN   Non-ansi character 'Ω' found at position 10581 just after '49.9Ω 1%'.
+2026-12-04 21:17:32.563 WARN   Non-ansi character 'Ω' found at position 10631 just after '49.9Ω 1%'.
+2026-12-04 21:17:32.564 WARN   Non-ansi character 'Ω' found at position 10682 just after '49.9Ω 1%'.
+2026-12-04 21:17:32.564 WARN   Non-ansi character 'Ω' found at position 10733 just after '49.9Ω 1%'.
+2026-12-04 21:17:32.564 WARN   Non-ansi character 'Ω' found at position 13883 just after 'Package_TO_SOT_THT:TO-220-3_Vertical'.
+2026-12-04 21:17:32.736 WARN   Removed 12 board keepout(s) enclosing routable SMD pin center(s) (likely KiCad copper-pour-only keepout exported as generic keepout).
+2026-12-04 21:17:32.792 INFO   4 multi-pin net-tie cluster(s) identified and indexed.
+2026-12-04 21:17:32.795 INFO   Auto-detected differential pair: CK (CK_P, CK_N)
+2026-12-04 21:17:32.795 INFO   Auto-detected differential pair: CLKOUT (CLKOUT_P, CLKOUT_N)
+2026-12-04 21:17:32.795 INFO   Auto-detected differential pair: CLK1 (CLK1_P, CLK1_N)
+2026-12-04 21:17:32.795 INFO   Auto-detected differential pair: CMP (CMP_P, CMP_N)
+2026-12-04 21:17:32.795 INFO   Auto-detected differential pair: CLK0 (CLK0_P, CLK0_N)
+2026-12-04 21:17:32.799 INFO   [FDBF21\9D539E] Job 'FDBF21\9D539E' started at 2026-12-04T18:17:32.799792200Z.
+2026-12-04 21:17:32.892 WARN   Design Warning: Board has 55 pre-existing clearance violation(s) in the loaded design (before routing):
+  - 55 unfixable violation(s) (cannot be resolved by Freerouting):
+      * 55 fixed trace/via clearance violations (first 5 shown):
+          - U9.25 [net -5V] <-> FixedVia#2180 [net -5V]
+          - U9.25 [net -5V] <-> FixedVia#2179 [net -5V]
+          - U9.25 [net -5V] <-> FixedVia#2178 [net -5V]
+          - U9.25 [net -5V] <-> FixedVia#2177 [net -5V]
+          - U9.25 [net -5V] <-> FixedVia#2176 [net -5V]
+          ... and 50 more
+  - 0 potentially fixable violations
+Notice: Freerouting does not modify component placement, board outlines, or fixed items.
+Resolving these 55 unfixable violation(s) is the responsibility of the board author in their EDA tool (e.g. KiCad).
+2026-12-04 21:17:32.956 INFO   [FDBF21\9D539E] Pipeline thread limits: autorouter pass is single-threaded, optimizer.max_threads=6.
+2026-12-04 21:17:33.022 INFO   [FDBF21\9D539E] Auto-routing stage started on board 'b37da01db67ed6a613f375e2a2af0e65' with baseline score 84.72 for 419 unrouted items.
+2026-12-04 21:17:33.403 INFO   [FDBF21\9D539E] Auto-routing pass #1 on board 'b37da01db67ed6a613f375e2a2af0e65' was completed in 0.35 seconds with score 125.00 (390 unrouted and 55 violations).
+2026-12-04 21:17:33.472 INFO   [FDBF21\9D539E] Auto-routing pass #2 on board '2363bd4fde0b237d1ed2ec3f22620c39' was completed in 0.04 seconds with score 126.39 (389 unrouted and 55 violations).
+2026-12-04 21:17:33.506 INFO   [FDBF21\9D539E] Auto-routing pass #3 on board '30441bb2c91d15ea10a51224c99e665c' was completed in 0.01 seconds with score 126.39 (389 unrouted and 55 violations).
+2026-12-04 21:17:33.559 INFO   [FDBF21\9D539E] Routing fallback: the default configuration stopped at completed with 389 unrouted, 0 new violations (55 total), score 126.39; trying 1 alternative strategy.
+2026-12-04 21:17:33.651 INFO   [FDBF21\9D539E] Pipeline thread limits: autorouter pass is single-threaded, optimizer.max_threads=6.
+2026-12-04 21:17:33.688 INFO   [FDBF21\9D539E] Auto-routing stage started on board 'b37da01db67ed6a613f375e2a2af0e65' with baseline score 84.72 for 419 unrouted items.
+2026-12-04 21:17:33.806 INFO   Necked retry routed net 'VIN_SW' at 150.0 um trace width.
+2026-12-04 21:17:33.914 INFO   [FDBF21\9D539E] Auto-routing pass #1 [continue-auto-neck] on board 'b37da01db67ed6a613f375e2a2af0e65' was completed in 0.21 seconds with score 126.39 (389 unrouted and 55 violations), using 0.89 CPU seconds and the job allocated 0.40 GB of memory so far.
+2026-12-04 21:17:33.953 INFO   [FDBF21\9D539E] Auto-routing pass #2 [continue-auto-neck] on board 'e3a0d4316d98756b721ab5085bd311b3' was completed in 0.01 seconds with score 126.39 (389 unrouted and 55 violations), using 0.89 CPU seconds and the job allocated 0.40 GB of memory so far.
+2026-12-04 21:17:33.978 INFO   [FDBF21\9D539E] Start necked: 2 connection(s) of nets that needed the neck before routed at the neck width without a class-width search, 0 did not route.
+2026-12-04 21:17:34.002 INFO   [FDBF21\9D539E] Routing fallback 'continue-auto-neck': 389 unrouted, 0 new violations (55 total), score 126.39 after completed.
+2026-12-04 21:17:34.006 INFO   [FDBF21\9D539E] Routing fallback chose 'default': 389 unrouted, 0 new violations (55 total), score 126.39.
+2026-12-04 21:17:34.019 INFO   [FDBF21\9D539E] Auto-routing stage completed: started with 419 unrouted nets, completed in 1.05 seconds, final score: 126.39 (389 unrouted and 55 violations), using 0.89 total CPU seconds, 0.40 GB total allocated, and 122.6 MB peak heap usage.
+2026-12-04 21:17:34.091 INFO   [FDBF21\9D539E] Optimization stage started on board '30441bb2c91d15ea10a51224c99e665c'. Baseline router score: 126.39, optimizer score: 736.58, incomplete connections: 389, clearance violations: 55.
+2026-12-04 21:17:34.091 INFO   [FDBF21\9D539E] Optimizer improvement threshold appears to be specified as a fraction (0.0100). Auto-scaling to percentage (1.00%).
+2026-12-04 21:17:34.806 INFO   [FDBF21\9D539E] Optimizer pass #1 on board '60a316b7cad66e2ca54c11c3fc3f2e2a' was completed in 0.67 seconds with the score of 736.58 (389 unrouted and 55 violations).
+2026-12-04 21:17:34.814 INFO   [FDBF21\9D539E] Optimizer pass #1 candidate rejected: OPTIMIZER_SCORE_NOT_IMPROVED. Restoring incumbent (optimizer score 736.58, incomplete connections: 389, clearance violations: 55).
+2026-12-04 21:17:34.871 INFO   [FDBF21\9D539E] Optimizer pass #1: optimizer score 736.58 -> 736.58 (UNCHANGED, 0.0000%), router score: 126.39, incomplete connections: 389, clearance violations: 55.
+2026-12-04 21:17:35.421 INFO   [FDBF21\9D539E] Optimizer pass #2 on board 'a3a2c83f08f0c8eba5a85597acc6d659' was completed in 0.51 seconds with the score of 739.93 (389 unrouted and 55 violations).
+2026-12-04 21:17:35.469 INFO   [FDBF21\9D539E] Optimizer pass #2: optimizer score 736.58 -> 739.93 (IMPROVED, 0.4556%), router score: 126.39, incomplete connections: 389, clearance violations: 55.
+2026-12-04 21:17:35.469 INFO   [FDBF21\9D539E] Stopping optimizer because the improvement in this pass (0.4556%) is below the threshold (1.00%).
+2026-12-04 21:17:35.493 INFO   [FDBF21\9D539E] Step slide: 0 of 0 tried moves kept in 0 passes, trace length 645.82 -> 645.82 mm, bends 39 -> 39, vias 155 -> 155, incomplete connections 389 -> 389, clearance violations 55 -> 55, in 0.01 seconds using 0.00 CPU seconds.
+2026-12-04 21:17:35.502 INFO   [FDBF21\9D539E] Optimization stage completed:. Baseline router score: 126.39, baseline optimizer score: 736.58, final router score: 126.39, final optimizer score: 739.93, completed in 1.40 seconds, using 5.58 total CPU seconds, 4.29 GB total allocated, and 527.9 MB peak heap usage.
+2026-12-04 21:17:35.509 INFO   [FDBF21\9D539E] Job 'FDBF21\9D539E' finished with state: COMPLETED (elapsed: 2.71 seconds, finished at UTC: 2026-12-04T18:17:35.508052500Z).
+2026-12-04 21:17:35.527 INFO   Saving output file 'D:\CODE-PROJECTS\sampling_osiloskop\export\pcb\ETS-2G_p.ses' (SES)...
+2026-12-04 21:17:35.529 INFO   Successfully saved output file 'D:\CODE-PROJECTS\sampling_osiloskop\export\pcb\ETS-2G_p.ses' (19659 bytes).

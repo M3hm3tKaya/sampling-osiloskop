@@ -1,0 +1,37 @@
+2026-12-04 19:35:32.333 [main] INFO  Freerouting v1.9.0 (build-date: 2023-10-30)
+2026-12-04 19:35:33.586 [main] INFO  Opening 'ETS-2G.dsn'...
+2026-12-04 19:35:34.044 [main] WARN  Non-ansi character 'Ω' found at position 2004 just after 'R37'.
+2026-12-04 19:35:34.047 [main] WARN  Non-ansi character 'Ω' found at position 2059 just after 'R38'.
+2026-12-04 19:35:34.049 [main] WARN  Non-ansi character 'Ω' found at position 2109 just after 'R43'.
+2026-12-04 19:35:34.052 [main] WARN  Non-ansi character 'Ω' found at position 2160 just after 'R36'.
+2026-12-04 19:35:34.054 [main] WARN  Non-ansi character 'Ω' found at position 2211 just after 'R40'.
+2026-12-04 19:35:34.057 [main] WARN  Non-ansi character 'Ω' found at position 2322 just after 'R39'.
+2026-12-04 19:35:34.058 [main] WARN  Non-ansi character 'Ω' found at position 2422 just after 'R41'.
+2026-12-04 19:35:34.058 [main] WARN  Non-ansi character 'Ω' found at position 2473 just after 'R42'.
+2026-12-04 19:35:34.059 [main] WARN  Non-ansi character 'Ω' found at position 3543 just after 'R65'.
+2026-12-04 19:35:34.060 [main] WARN  Non-ansi character 'Ω' found at position 3982 just after 'R63'.
+2026-12-04 19:35:34.060 [main] WARN  Non-ansi character 'Ω' found at position 4222 just after 'R47'.
+2026-12-04 19:35:34.061 [main] WARN  Non-ansi character 'Ω' found at position 4275 just after 'R52'.
+2026-12-04 19:35:34.061 [main] WARN  Non-ansi character 'Ω' found at position 4325 just after 'R56'.
+2026-12-04 19:35:34.062 [main] WARN  Non-ansi character 'Ω' found at position 4375 just after 'R58'.
+2026-12-04 19:35:34.062 [main] WARN  Non-ansi character 'Ω' found at position 4425 just after 'R49'.
+2026-12-04 19:35:34.063 [main] WARN  Non-ansi character 'Ω' found at position 4475 just after 'R46'.
+2026-12-04 19:35:34.063 [main] WARN  Non-ansi character 'Ω' found at position 4524 just after 'R23'.
+2026-12-04 19:35:34.064 [main] WARN  Non-ansi character 'Ω' found at position 4574 just after 'R61'.
+2026-12-04 19:35:34.064 [main] WARN  Non-ansi character 'Ω' found at position 4623 just after 'R57'.
+2026-12-04 19:35:34.065 [main] WARN  Non-ansi character 'Ω' found at position 4673 just after 'R54'.
+2026-12-04 19:35:34.065 [main] WARN  Non-ansi character 'Ω' found at position 4724 just after 'R34'.
+2026-12-04 19:35:34.066 [main] WARN  Non-ansi character 'Ω' found at position 4773 just after 'R53'.
+2026-12-04 19:35:34.066 [main] WARN  Non-ansi character 'Ω' found at position 4823 just after 'R51'.
+2026-12-04 19:35:34.067 [main] WARN  Non-ansi character 'Ω' found at position 4872 just after 'R59'.
+2026-12-04 19:35:34.067 [main] WARN  Non-ansi character 'Ω' found at position 4921 just after 'R50'.
+2026-12-04 19:35:34.068 [main] WARN  Non-ansi character 'Ω' found at position 4970 just after 'R33'.
+2026-12-04 19:35:34.068 [main] WARN  Non-ansi character 'Ω' found at position 5020 just after 'R22'.
+2026-12-04 19:35:34.069 [main] WARN  Non-ansi character 'Ω' found at position 5070 just after 'R60'.
+2026-12-04 19:35:34.069 [main] WARN  Non-ansi character 'Ω' found at position 5125 just after 'R48'.
+2026-12-04 19:35:34.070 [main] WARN  Non-ansi character 'Ω' found at position 5174 just after 'R55'.
+2026-12-04 19:35:34.071 [main] WARN  Non-ansi character 'Ω' found at position 11132 just after 'R30'.
+2026-12-04 19:35:34.072 [main] WARN  Non-ansi character 'Ω' found at position 14398 just after 'FB1'.
+2026-12-04 19:35:34.072 [main] WARN  Non-ansi character 'Ω' found at position 14606 just after 'R25'.
+2026-12-04 19:35:34.073 [main] WARN  Non-ansi character 'Ω' found at position 14658 just after 'R24'.
+2026-12-04 19:35:34.121 [ForkJoinPool.commonPool-worker-1] INFO  New version available: v2.6.0

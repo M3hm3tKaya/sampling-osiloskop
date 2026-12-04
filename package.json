@@ -1,0 +1,16 @@
+{
+  "name": "ets-2g-sampling-scope",
+  "version": "1.0.0",
+  "description": "ETS-2G: 2 GHz Equivalent-Time Sampling Oscilloscope - interaktif devre, PCB ve doğrulama ortamı",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "verify": "node tools/verify.mjs",
+    "sch-check": "node tools/sch-check.mjs",
+    "export": "node tools/export-kicad.mjs",
+    "all": "node tools/build-all.mjs",
+    "all:route": "node tools/build-all.mjs --route",
+    "all:sch": "node tools/build-all.mjs --skip-pcb"
+  }
+}

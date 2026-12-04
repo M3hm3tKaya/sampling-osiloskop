@@ -1,0 +1,20 @@
+▶ Tasarım kontrolleri (ERC + seviye + güç + zamanlama) … ✓ 85 OK, 1 uyarı, 0 hata, 2 bilgi
+▶ Şema motoru (tel/etiket kısa devresi, sarkık uç) … ✓ 6 sayfa, 206 sembol, 0 hata
+▶ KiCad 6 şema dosyası (EasyEDA Pro uyumlu) … ✓ ETS-2G.kicad_sch
+▶ KiCad netlisti ↔ tasarım netlisti (pin pin) … ✓ KiCad 83 net / tasarım 83 net, 516 pin — birebir eşleşme
+▶ KiCad ERC … ✓ 0 mesaj, 0 hata, 0 uyarı
+▶ Şema PDF … ✓ ETS-2G_sema.pdf
+▶ PCB yerleşim (KiCad pcbnew, resmi footprint'ler) … ✓ courtyard çakışması: 0
+▶ Ön-yönlendirme (RF hattı, EP, GND fanout) + DSN … ✓ GND fanout 119, başarısız []
+▶ Güç katı izlerini kilitle (DSN-A) … ✓ 84 iz kilitlendi, ECLTOP alt kat/via 0, 0 B.Cu koridoru, daralmış güç izi 0
+▶ Kritik izleri kilitle + altlarına B.Cu yasak koridoru (DSN-B) … ✓ 76 iz kilitlendi, ECLTOP alt kat/via 0, 76 B.Cu koridoru, daralmış güç izi 0
+▶ Yönlendirme ↔ hazırlık kartı tutarlılığı (parmak izi) … ✓ eşleşiyor (d94ae7eedc3283f0)
+▶ SES içe aktarma + GND dökümü + via çiti + dikiş viaları … ✓ via çiti 42, dikiş 958
+▶ KiCad DRC (döküm yeniden doldurularak + şema eşliği) … ✓ 0 hata (bağlanmamış 0), 0 uyarı, şema eşliği sorunları 0 · 
+▶ Gerber + delik dosyaları … ✓ 10 dosya → ETS-2G_gerber.zip
+▶ Dizgi (pick-and-place) dosyası … ✓ ETS-2G_pos.csv
+▶ BOM CSV … ✓ 98 kalem
+▶ EasyEDA Pro / KiCad proje paketi (zip) … ✓ ETS-2G.kicad_pcb, ETS-2G.kicad_pro, ETS-2G.kicad_sch, ETS-2G_BOM.csv, ETS-2G_sema.pdf, ETS2G.kicad_sym, ETS2G.pretty, fp-lib-table, sym-lib-table
+▶ EasyEDA Pro içe aktarma testi (EasyEDA dönüştürücüsü) + .epro … ✓ hata 0 · PCB: 206/206 parça, 1230/1230 via, 993/993 iz, 3 döküm · şema 385 tel · kodlanamayan sembol şekli 6 (PWR_FLAG, yalnız KiCad ERC) → ETS-2G.epro
+
+18/18 adım başarılı
