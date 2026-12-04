@@ -15,6 +15,11 @@ Tasarım, kullanıcının kendi şeması (`sampling/SCH_Schematic1_2026-12-04.pd
 | `claude-oturum/` | Claude Code sohbet geçmişi + proje belleği (başka PC'de devam etmek için) |
 
 ## Başka bir bilgisayarda kurulum
+**Tek komut** (PowerShell; klasör yolunu kendinize göre yazın). Klasörün içine indirir, araçları kurar, Claude sohbetini tanıtır (sonra açık Claude'da /resume):
+```powershell
+$env:ETS2G_HEDEF="C:\Users\emreb\OneDrive\Masaüstü\proje"; irm https://raw.githubusercontent.com/M3hm3tKaya/sampling-osiloskop/main/yeni-pc.ps1 | iex
+```
+Elle kurulum:
 1. Gerekenler: **Git**, **Node.js 20+**, **KiCad 10** (varsayılan kullanıcı kurulumu; 3D modeller seçili). İsteğe bağlı: **EasyEDA Pro**, **Claude Code**.
 2. Repoyu klonlayın:
    ```powershell
