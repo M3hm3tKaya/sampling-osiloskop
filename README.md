@@ -16,9 +16,9 @@ Tasarım, kullanıcının kendi şeması (`sampling/SCH_Schematic1_2026-12-04.pd
 
 ## Başka bir bilgisayarda kurulum
 1. Gerekenler: **Git**, **Node.js 20+**, **KiCad 10** (varsayılan kullanıcı kurulumu; 3D modeller seçili). İsteğe bağlı: **EasyEDA Pro**, **Claude Code**.
-2. Repoyu klonlayın (özel repo: aynı GitHub hesabıyla oturum açık olmalı — `gh auth login`):
+2. Repoyu klonlayın:
    ```powershell
-   git clone <repo-bağlantısı> D:\CODE-PROJECTS\sampling_osiloskop
+   git clone https://github.com/M3hm3tKaya/sampling-osiloskop.git D:\CODE-PROJECTS\sampling_osiloskop
    cd D:\CODE-PROJECTS\sampling_osiloskop
    powershell -ExecutionPolicy Bypass -File kurulum.ps1
    ```
@@ -32,7 +32,7 @@ claude --resume                         # listeden oturumu seçin
 ```
 Proje talimatları `CLAUDE.md`'de; oturum içe aktarılmasa da yeni bir Claude oturumu bunları otomatik okur.
 Bu PC'de sohbet ilerledikten sonra geçmişi güncellemek için (ilk bilgisayarda): `node claude-oturum/oturum.mjs disa`, ardından `git add -A && git commit -m "oturum güncellendi" && git push`.
-Not: dışa aktarımda e-posta adresleri maskelenir; sohbet dosyası yerel klasör yollarını içerir. Repo **özel** tutulmalıdır (datasheet'ler üretici telif hakkı altındadır).
+Not: dışa aktarımda e-posta adresleri maskelenir; sohbet dosyası yerel klasör yollarını içerir. `sampling/sampling_datasheets/` içindeki datasheet'ler üreticilerin telifli belgeleridir; repo kalıcı olarak herkese açık kalacaksa bu klasörü çıkarıp yalnız bağlantılarını bırakmak daha doğru olur.
 
 ## Doğrulama durumu (son derleme)
 19/19 adım başarılı: tasarım kontrolleri 0 hata · KiCad ERC 0 · KiCad netlisti ↔ tasarım birebir (105 net, 551 pin) · KiCad DRC 0 hata / 0 uyarı / 0 bağlantısız / şema eşliği 0 · EasyEDA Pro dönüştürme 0 hata.
